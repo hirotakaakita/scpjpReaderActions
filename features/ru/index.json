@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Разумное × Биологическое",
+      "introduction": "Изучите тему «Разумное × Биологическое» и сравните общие черты и различия этих аномалий.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "SCP-682 - Живучая рептилия",
+          "blurb": "SCP-682 - крупное рептилообразное существо неизвестного происхождения.По-видимому, оно чрезвычайно разумно, было замечено его сложное общение с [SCP-079] во время их непродолжительного контакта.",
+          "url": "https://scpfoundation.net/scp-682",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-8999",
+          "title": "SCP-8999 - Кормя троллей",
+          "blurb": "Зрительного контакта с SCP-8999 установлено не было, однако Фонд задокументировал их существование в ходе обширной коммуникации.",
+          "url": "https://scpfoundation.net/scp-8999",
+          "imageUrl": "http://scpfoundation.net/local--files/scp-5175/warning.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-6599",
+          "title": "SCP-6599 - СВИНОЙ ЛОМОТЬ",
+          "blurb": "SCP-6599 присутствует на 68% всех сайтов, поддерживающих создание учетных записей.",
+          "url": "https://scpfoundation.net/scp-6599",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-6599/4386553053_c654e4e85d_b.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3199",
+          "title": "SCP-3199 - Двуногие без перьев",
+          "blurb": "Особи SCP-3199 лишены волосяного покрова, покрыты тонким слоем альбумина и имеют средний рост 2.9 метров.",
+          "url": "https://scpfoundation.net/scp-3199",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-3199/resized.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-082",
+          "title": "SCP-082 - Каннибал Фернанд",
+          "blurb": "Объект SCP-082 генетически представляет из себя человека; тем не менее, из-за неопределённых процессов (химических, горм…",
+          "url": "https://scpfoundation.net/scp-082",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-082/SCP-082-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1867",
+          "title": "SCP-1867 - Джентльмен",
+          "blurb": "SCP-1867 представляет собой голожаберного моллюска вида Nembrotha kubaryana (слизень неоновый переменчивый) с длиной тела 11,7 см.Физически SCP-1867 ничем не отличается от других представителей своего вида.",
+          "url": "https://scpfoundation.net/scp-1867",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-1867/scp-1867.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-4975",
+          "title": "SCP-4975 - Время вышло",
+          "blurb": "Тело объекта в целом вытянутое и худое, а его конечности сужаются в бесформенные отростки без ярко выраженных пальцев.",
+          "url": "https://scpfoundation.net/scp-4975",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-4975/4975.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1875",
+          "title": "SCP-1875 - Старый шахматный компьютер",
+          "blurb": "SCP-1875 - шахматная машина викторианской эпохи footnote См.статью от 6 ноября 1905 года по ссылке: Scientific American Suppl.",
+          "url": "https://scpfoundation.net/scp-1875",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-1875/1875-1-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Consciente × Biológico",
+      "introduction": "Explora el tema «Consciente × Biológico» y compara las semejanzas y diferencias de estas anomalías.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "Reptil Difícil de Destruir",
+          "blurb": "Aparentemente es extremadamente inteligente, y ha sido observado manteniendo una compleja comunicación con SCP-079 durante su corto tiempo de exposición.",
+          "url": "http://lafundacionscp.wikidot.com/scp-682",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-682/SCP-682.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1000",
+          "title": "Pie Grande",
+          "blurb": "Las instancias adultas alcanzan un rango de altura de entre 1.5 a 3 m (5 - 10 pies), y un peso de entre 90 a 270 kg (200 - 600 libras).",
+          "url": "http://lafundacionscp.wikidot.com/scp-1000",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-1000/scp-1000.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-es-090",
+          "title": "Emisaria de Nueve Luces",
+          "blurb": "SCP-ES-090 sufre de eventos involuntarios teratomórficos a intervalos aleatorios, transmutando su apariencia física a la de un Orcytolagus cuniculus2 marrón.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-090",
+          "imageUrl": "http://lafundacionscp.wdfiles.com/local--files/scp-es-090/conejo.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-es-299",
+          "title": "Un Filo Sin Destino, o; Soy Un Guerrero y Todavía Respiro, o; El Sonido Sibilante de un Pueblo que Regresa",
+          "blurb": "SCP-ES-299-α es una estructura ubicada en el centro del Ártico, enterrada por el hielo y posee una única entrada.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-299",
+          "imageUrl": "http://lafundacionscp.wdfiles.com/local--files/fragment%3Ascp-es-299-0/north1.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "La Niña",
+          "blurb": "SCP-053 parece ser una pequeña niña de 3 años de edad.Es capaz de decir lo básico y parece ser ligeramente superior en su desarrollo mental.",
+          "url": "http://lafundacionscp.wikidot.com/scp-053",
+          "imageUrl": "http://lafundacionscp.wdfiles.com/local--files/scp-053/SCP-053.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3199",
+          "title": "Humanos, Refutados",
+          "blurb": "Los ejemplares SCP-3199 no tienen vello, están teñidos con una fina capa de albúmina y miden en promedio 2,9 metros.",
+          "url": "http://lafundacionscp.wikidot.com/scp-3199",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-3199/resized.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-105",
+          "title": "\"Iris\"",
+          "blurb": "SCP-105 (antes conocida como Iris Thompson) es una mujer humana de origen europeo.Los archivos indican que SCP-105 nació en ████, haciéndola que tenga ██ años al mismo tiempo de la adquisición.",
+          "url": "http://lafundacionscp.wikidot.com/scp-105",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-105/scp-105.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-es-160",
+          "title": "El Jardín de los Condenados",
+          "blurb": "SCP-ES-160 consiste de una sección de selva amazónica de 1.4 km2 ubicada en el estado de [CENSURADO], al norte de Brasil.Los ejemplares animales se clasifican como SCP-ES-160-A y los de la flora como SCP-ES-160-B.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-160",
+          "imageUrl": "http://lafundacionscp.wdfiles.com/local--files/scp-es-160/tronco2.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

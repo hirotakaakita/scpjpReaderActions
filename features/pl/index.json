@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Świadomy × Biologiczny",
+      "introduction": "Poznaj temat „Świadomy × Biologiczny” i porównaj podobieństwa oraz różnice między tymi anomaliami.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "Gad Trudny-Do-Zniszczenia",
+          "blurb": "SCP-682 to duże, gado-podobne stworzenie o nieznanym pochodzeniu.",
+          "url": "http://scp-pl.wikidot.com/scp-682",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1000",
+          "title": "Wielka Stopa",
+          "blurb": "Wzrost dorosłych osobników oscyluje pomiędzy 1,5 a 3 [m] (5 do 10 stóp), a waga — pomiędzy 90 i 270 [kg] (200—600 funtów).",
+          "url": "http://scp-pl.wikidot.com/scp-1000",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1000/bigfoot_patterson01-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-105",
+          "title": "\"Iris\"",
+          "blurb": "SCP-105 (znana jako Iris Thompson) Iris, jest kobietą pochodzenia europejskiego.Dokumentacja wskazuje, że SCP-105 urodziła się w ████, przez co miała ██ lat w momencie pozyskania.",
+          "url": "http://scp-pl.wikidot.com/scp-105",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-105/2014-07-18%2022.41.47-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1875",
+          "title": "Antyczny komputer szachowy",
+          "blurb": "SCP-1875 to automat do gry w szachy1 pochodzący z ery wiktoriańskiej.Składa się z czterech głównych elementów, oznaczonych jako: SCP-1875-1, SCP-1875-2, SCP-1875-3 oraz SCP-1875-4.",
+          "url": "http://scp-pl.wikidot.com/scp-1875",
+          "imageUrl": "https://scp-wiki.wikidot.com/local--files/scp-1875/1875-3.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5464",
+          "title": "Odponiedźwiedzialność, którą nosimy",
+          "blurb": "Podczas swojej \"nieaktywności\", SCP-5464 nie posiada anomalnych cech i zachowuje się w identyczny sposób, jak przeciętny przedstawiciel jego gatunku.",
+          "url": "http://scp-pl.wikidot.com/scp-5464",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--resized-images/scp-5464/wojtek/medium.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-4444",
+          "title": "Bush v. Gore",
+          "blurb": "Istota jest niewidoczna gołym okiem, ale pojawia się w podczerwieni jako długa, smukła, półprzezroczysta, sześciokątna piramida z sześcioma trójkątnymi otworami2, jeden na szczycie każdej z jego sześciu twarzy, wyłaniaj…",
+          "url": "http://scp-pl.wikidot.com/scp-4444",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-4444/september.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1867",
+          "title": "Dżentelmen",
+          "blurb": "SCP-1867 jest ślimakiem gatunku Nembrotha kubaryana, którego długość ciała wynosi 11,7 [cm].Nie zauważono jakichkolwiek fizycznych różnic między SCP-1867 a innymi przedstawicielami tego gatunku.",
+          "url": "http://scp-pl.wikidot.com/scp-1867",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1867/Nudibranch_Nembrotha_kubaryana.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3199",
+          "title": "Ludzie, obaleni",
+          "blurb": "SCP-3199 odnosi się do gatunku rozumnych bytów biologicznych kategorii 5, których pochodzenie jest obecnie nieokreślone, chociaż próbki tkanek wykazują obecność DNA jedwabnego kurczaka1, szympansa2, gronostaja3, małża4,…",
+          "url": "http://scp-pl.wikidot.com/scp-3199",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-3199/resized.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

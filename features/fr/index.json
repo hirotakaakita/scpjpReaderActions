@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Intelligent × Biologique",
+      "introduction": "Explorez le thème « Intelligent × Biologique » et comparez les points communs et les différences de ces anomalies.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "Reptile difficile à détruire",
+          "blurb": "SCP-682 est une grande créature vaguement reptilienne d'origine inconnue.Elle semble être extrêmement intelligente, et a été observée discutant de manière complexe avec SCP-079 au cours de leur bref contact.",
+          "url": "http://fondationscp.wikidot.com/scp-682",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-682/682new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-999",
+          "title": "Le Monstre chatouilleur",
+          "blurb": "La taille et la forme du sujet changent constamment, bien que la plupart du temps, sa forme ait la taille d’un grand fauteuil pouf.",
+          "url": "http://fondationscp.wikidot.com/scp-999",
+          "imageUrl": "https://raw.githubusercontent.com/FondationSCP/module-de-credit/main/img/blank.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-073",
+          "title": "\"Caïn\"",
+          "blurb": "Les bras, jambes, colonne vertébrale et omoplates du sujet semblent avoir été remplacés par des versions artificielles en métal de facture inconnue.",
+          "url": "http://fondationscp.wikidot.com/scp-073",
+          "imageUrl": "https://raw.githubusercontent.com/FondationSCP/module-de-credit/main/img/blank.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1000",
+          "title": "Bigfoot",
+          "blurb": "SCP-1000 est un singe nocturne et omnivore, classé dans la branche des Hominini, avec les genres Pan et Homo.La taille des adultes varie de 1,5 à 3 m de hauteur, et ils pèsent entre 90 et 270 kg.",
+          "url": "http://fondationscp.wikidot.com/scp-1000",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-1000/bigfoot_patterson01-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5031",
+          "title": "Encore un autre monstre meurtrier",
+          "blurb": "Lorsqu'il est observé directement, SCP-5031 cesse temporairement d'exister jusqu'à ce que l'observateur ne regarde plus l'espace où se trouvait SCP-5031 auparavant.",
+          "url": "http://fondationscp.wikidot.com/scp-5031",
+          "imageUrl": "https://raw.githubusercontent.com/FondationSCP/module-de-credit/main/img/blank.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-105",
+          "title": "\"Iris\"",
+          "blurb": "Des enregistrements indiquent que SCP-105 est née en ████, et était donc âgée de ██ ans à l'époque de sa récupération.",
+          "url": "http://fondationscp.wikidot.com/scp-105",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-105/2014-07-18%2022.41.47-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-239",
+          "title": "L'Enfant sorcière",
+          "blurb": "SCP-239 semble être une petite fille d'environ 8 ans, mesurant 1 mètre de hauteur et pesant 20,4 kg.Le sujet a de longs cheveux blonds.",
+          "url": "http://fondationscp.wikidot.com/scp-239",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-239/SCP-239.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1440",
+          "title": "Le Vieil Homme de nulle part",
+          "blurb": "SCP-1440 est un homme d'origine ethnique et d’âge inconnu.",
+          "url": "http://fondationscp.wikidot.com/scp-1440",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-1440/Leo_Tolstoy_1897.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

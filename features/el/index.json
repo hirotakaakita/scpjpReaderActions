@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Νοημοσύνη × Βιολογία",
+      "introduction": "Εξερευνήστε το θέμα «Νοημοσύνη × Βιολογία» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "Το ερπετό που δεν μπορεί να καταστραφεί",
+          "blurb": "Το SCP-682 φαίνεται πως μισεί κάθε είδος ζωής, το οποίο έχει εκφράσει σε αρκετές συνομιλίες κατά τη διάρκεια του περιορισμού του. (Βλέπε Συμπληρωματικό Έγγραφο 682-B).",
+          "url": "https://scp-el.wikidot.com/scp-682",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-527",
+          "title": "Κυρ. Ψάρι",
+          "blurb": "Το SCP-527 δεν εμφανίζει άλλες ανώμαλες ιδιότητες.",
+          "url": "https://scp-el.wikidot.com/scp-527",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-527/fish.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-831",
+          "title": "Tinkerbug",
+          "blurb": "Οι οργανισμοί φαίνεται να είναι ικανοί να τρέφονται με το μεγαλύτερο μέρος του οργανικού υλικού, με προτίμηση στην κυτταρίνη και τα σάκχαρα.",
+          "url": "https://scp-el.wikidot.com/scp-831",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-831/termite-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-745",
+          "title": "Οι προβολείς",
+          "blurb": "Το SCP-745 είναι ένα δίποδο νυκτόβιο αρπακτικό.Το κεφάλι είναι ένας φουσκωμένος σάκος από διαφανές δέρμα που δεν έχει ορατά αισθητήρια όργανα ή κρανίο.",
+          "url": "https://scp-el.wikidot.com/scp-745",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-745/745.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-042",
+          "title": "Ένα πρώην φτερωτό άλογο",
+          "blurb": "Το SCP-042 είναι ένα ζώο που πιστεύεται ότι ανήκει στο γένος Equus.Η γούνα τους είναι λευκή με ένα μικρό καφέ σημείο.",
+          "url": "https://scp-el.wikidot.com/scp-042",
+          "imageUrl": "https://scp-el.wdfiles.com/local--files/scp-042/SCP-042.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-632",
+          "title": "Ενοχλητικές Αραχνοειδείς Σκέψεις",
+          "blurb": "Το SCP-632 είναι ένα τύπο αραχνιδίου που αναπαράγεται με μη συμβατικά μέσα.Οι ώριμες περιπτώσεις έχουν μήκος 10-15 mm και είναι πολύ κοινωνικές, ζουν σε αποικίες που με έως και 500 οντότητες.",
+          "url": "https://scp-el.wikidot.com/scp-632",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-632/spodernew.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-746",
+          "title": "Ψευδο-Πτηνό",
+          "blurb": "Το SCP-746 είναι ένα ευφυές ανθρωποειδές πτηνό, ύψους 1,3 μέτρων και βάρους 38 κιλών.Το πρόσωπο της οντότητας φαίνεται γερασμένο και έχει βαθύ κόκκινο χρώμα με μύτη που μοιάζει με ράμφος μήκους 28 εκατοστών.",
+          "url": "https://scp-el.wikidot.com/scp-746",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-746/Tengu2.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-857",
+          "title": "Οικοσύστημα με βάση τον άνθρωπο",
+          "blurb": "Τα φυτά που είναι ιθαγενή στην περιοχή αναπτύσσονται κανονικά σε αυτή την περιοχή, αλλά τα ζώα φαίνεται να την αποφεύγουν ενστικτωδώς.",
+          "url": "https://scp-el.wikidot.com/scp-857",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-857/rainforestscp.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

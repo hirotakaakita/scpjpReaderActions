@@ -177,6 +177,101 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Értelem × Biológia",
+      "introduction": "Fedezze fel a(z) „Értelem × Biológia” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-019",
+          "title": "A Szörnyfazék",
+          "blurb": "SCP-019 egy nagy agyagváza kinézetével rendelkezik, szájának átmérője 1.8 m, magassága pedig 2.4 m.Amennyiben sikerül egy erre alkalmas módszert felfedezni, SCP-019 maradéktalanul kerüljön megsemmisítésre.",
+          "url": "https://scp-hu.wikidot.com/scp-019",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-019/scp-019-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-682",
+          "title": "Nehezen Elpusztítható Hüllő",
+          "blurb": "SCP-682 egy nagy, hüllőszerű, ismeretlen eredetű lény.Rendkívül intelligens, és SCP-079-el töltött rövid ideje alatt megfigyelhetően komplex kommunikációt folytatott azzal.",
+          "url": "https://scp-hu.wikidot.com/scp-682",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-105",
+          "title": "\"Írisz\"",
+          "blurb": "SCP-105 (korábban Iris Thompson) egy európai származású emberi nő.Feljegyzések szerint SCP-105 ████-ben született, mely alapján az alany ██ éves volt a begyűjtésekor.",
+          "url": "https://scp-hu.wikidot.com/scp-105",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-105/2014-07-18%2022.41.47-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1000",
+          "title": "Nagyláb",
+          "blurb": "SCP-1000 egy éjszakai, mindenevő majom, amely a Hominini ágba tartozik, a Pan és Homo nemzetségekkel együtt.Intelligenciájuk megegyezik a Pan troglodytes (a közönséges csimpánz) intelligenciájával.",
+          "url": "https://scp-hu.wikidot.com/scp-1000",
+          "imageUrl": "https://scp-hu.wdfiles.com/local--files/scp-1000/bigfoot_patterson01-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-049",
+          "title": "Pestisdoktor",
+          "blurb": "SCP-049 egy 1,9 méter magas humanoid lény, mely külalakja hasonlít egy középkori pestisdoktoréhoz.Ennek ellenére röngtenfelvételek tanulsága szerint SCP-049 humanoid csontvázzal rendelkezik.",
+          "url": "https://scp-hu.wikidot.com/scp-049",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--resized-images/scp-049/SCP-049/medium.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-082",
+          "title": "\"Fernand\" A Kannibál",
+          "blurb": "Körülbelül 2,4 méter magas (nagyjából 8 láb) és több mint 310 kiló (nagyjából 700 font) nehéz, továbbá SCP-082 fizikai jellemzői durván aránytalanok.",
+          "url": "https://scp-hu.wikidot.com/scp-082",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-114",
+          "title": "Konfliktushozó",
+          "blurb": "SCP-114 egy afgán származású Pashtun nő, ki körülbelül 40 éves és 160 cm magas.Az SCP-114-es önkénytelenül elősegíti és fokozza a közelében lévő összes egyén közötti erőszakos konfliktusokat.",
+          "url": "https://scp-hu.wikidot.com/scp-114",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-076",
+          "title": "\"Ábel\"",
+          "blurb": "SCP-076 két elemből áll: egy kőkockából (SCP-076-1) és egy abban elzárt humanoid teremtményből (SCP-076-2).SCP-076-1 egy 3 m-es, fekete foltos, metamorf kőből készült kocka.",
+          "url": "https://scp-hu.wikidot.com/scp-076",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

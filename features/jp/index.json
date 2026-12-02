@@ -176,6 +176,104 @@
       ],
       "publishedAt": "2026-11-25T10:00:00.000Z",
       "editorialVersion": 1
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "こちらを見返す生命",
+      "introduction": "動物や微生物だと思って観察していた。その向こう側にも、こちらを測る知性があるのかもしれない。",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "不死身の爬虫類",
+          "blurb": "SCP-682は巨大な爬虫類のような生物で起源は不明です。高い知能を有しているとみられ、SCP-079との限られた接触の間、高度なコミュニケーションを行ったことが確認されています。",
+          "url": "http://scp-jp.wikidot.com/scp-682",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-818",
+          "title": "えらいねぇ～",
+          "blurb": "SCP-818-JPは佐賀県█山に存在する50平方メートルの空き地内で発生する異常現象です。SCP-818-JPの影響範囲内の中心には異常性のない高さ約1mほどの社が存在します。",
+          "url": "http://scp-jp.wikidot.com/scp-818-jp",
+          "imageUrl": "https://scp-jp-storage.wikidot.com/local--files/file:7450069-328-zw19/2276581355_60d5505a20_o.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1000",
+          "title": "ビッグフット",
+          "blurb": "SCP-1000は夜行性の雑食性類人猿で、チンパンジー属 (Pan) やヒト属 (Homo) と共にヒト族 (Hominini) に分類されています。知性はPan troglodytes(チンパンジー)の平均程度です。",
+          "url": "http://scp-jp.wikidot.com/scp-1000",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-1000/bigfoot_patterson01-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-1883",
+          "title": "過保護",
+          "blurb": "SCP-1883-JPは視覚障害者誘導用ブロック(点字ブロック)に酷似した外観を有する生物群の総称です。",
+          "url": "http://scp-jp.wikidot.com/scp-1883-jp",
+          "imageUrl": "https://scp-jp.wikidot.com/local--files/scp-1883-jp/%E7%82%B9%E5%AD%97%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-4999",
+          "title": "アトランティックシティにやってきた時代遅れの田舎者",
+          "blurb": "SCP-4999-JPは17世紀ごろの記録にて散見される海賊船と同様の様相をしており、特徴が多く一致しています。",
+          "url": "http://scp-jp.wikidot.com/scp-4999-jp",
+          "imageUrl": "https://scp-jp-storage.wdfiles.com/local--files/file:8831435-11-cr1g/IMG_5889.jpeg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-3801",
+          "title": "おっぱいのんで、ねんねしな",
+          "blurb": "SCP-3801-JPは頭部を模した簡易的な装飾が施されている、筒状の模型です。母乳を1ヵ月ほど習慣的に摂取した動物には摂取以前と比較して論理的思考力や記憶力などの明確な成長が見られ、脳構造や骨格構造などにも変異が確認されました。",
+          "url": "http://scp-jp.wikidot.com/scp-3801-jp",
+          "imageUrl": "https://scp-jp-storage.wdfiles.com/local--files/file%3A2579233-112-an3p/Nature_of_Love_Wire_and_cloth_mother_surrogates.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-2419",
+          "title": "笑う人たち",
+          "blurb": "SCP-2419は、アメリカ合衆国コロラド州サマー・スプリングスから北に75kmの場所に位置する製油所および廃棄物処理施設です。当施設は1954年、有害な廃棄物(主に医療廃棄物)の焼却と長期保管を目的として財団に建設されました。",
+          "url": "http://scp-jp.wikidot.com/scp-2419",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-2419/site.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-239",
+          "title": "ちいさな魔女",
+          "blurb": "SCP-239の見た目は8歳の少女で、身長は1メートル、体重は20キログラムです。要するに対象は、基底意識レベルで本当にしたいと思ったらなんでもできるのです、目覚めている限りは。",
+          "url": "http://scp-jp.wikidot.com/scp-239",
+          "imageUrl": "https://scp-jp-storage.wdfiles.com/local--files/file%3A2081491-378-bajf/SCP-239.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

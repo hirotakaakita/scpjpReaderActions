@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Có tri giác × Sinh học",
+      "introduction": "Khám phá chủ đề «Có tri giác × Sinh học» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-6670",
+          "title": "\"Mẹ ơi?\"",
+          "blurb": "SCP-6670 chỉ có thể tiếp cận được thông qua cửa chính dẫn vào phòng ngủ mà hiện tại đã bị đối tượng chủ động cản trở.",
+          "url": "https://scp-vn.wikidot.com/scp-6670",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6670/ecronak_image_flesh.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-682",
+          "title": "Bò Sát Bất Diệt",
+          "blurb": "SCP-682 là một loài bò sát rất lớn không rõ nguồn gốc.Nó cho thấy hành động cực kì thông minh, và cho thấy khả năng suy nghĩ khi giao tiếp với SCP-079 trong một khoảng thời gian giới hạn mà chúng tiếp xúc.",
+          "url": "https://scp-vn.wikidot.com/scp-682",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3171",
+          "title": "Câu Chuyện Về Việc Tổ Chức Trở Thành Đường Dây Bán Dâm Qua Điện Thoại",
+          "blurb": "SCP-3171 là một loài cây không diệp lục thuộc họ Hydnora.Một cá thể điển hình của SCP-3171 có thân dài khoảng 4-5 mét với bốn quả phát triển xung quanh thân cây.",
+          "url": "https://scp-vn.wikidot.com/scp-3171",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-3171/Cephalocereus.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-4812",
+          "title": "Phẫn Nộ",
+          "blurb": "SCP-4812 là mã định danh dành cho ba thực thể, SCP-4812-S, -E, và -K, và một chuỗi các tài liệu được thu hồi (SCP-4812-1) mô tả chúng.",
+          "url": "https://scp-vn.wikidot.com/scp-4812",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-4812/skeleton.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-8000",
+          "title": "Hải Cẩu Chứng Nhận",
+          "blurb": "Chiều dài chính xác của SCP-8000 vẫn chưa được xác định vì chưa xác định được đuôi của nó; tuy nhiên, ước tính dị thể có chiều dài lên tới 150 mét.",
+          "url": "https://scp-vn.wikidot.com/scp-8000",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8000/seal.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3812",
+          "title": "Giọng Nói Đằng Sau Ta",
+          "blurb": "SCP-3812 là một thực thể biến đổi thực tại.Do sự ảnh hưởng âm ỉ của SCP-3812 lên thực tại, việc mô tả SCP-3812 một cách chính xác là gần như bất khả thi.",
+          "url": "https://scp-vn.wikidot.com/scp-3812",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3812/RAE.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5004",
+          "title": "MEGALOMANIA",
+          "blurb": "SCP-5004 là tổ hợp hiện tượng dị thường ảnh hưởng đến cơ quan hành pháp của Chính phủ Hoa Kỳ.",
+          "url": "https://scp-vn.wikidot.com/scp-5004",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Donald_Trump_at_Hershey_PA_on_12_15_2016_Victory_Tour_x_02.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-4007",
+          "title": "Ẩn Sĩ",
+          "blurb": "SCP-4007 là một định danh chung cho 5 cá thể dị thường, còn được gọi là “Ngũ Đại Bình Phong,” họ thành lập một lực lượng…",
+          "url": "https://scp-vn.wikidot.com/scp-4007",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-4007/Pingfang-6.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

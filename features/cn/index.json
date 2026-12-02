@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "智能 × 生物",
+      "introduction": "围绕“智能 × 生物”，对比这些异常的共同点与差异。",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-1277",
+          "title": "沙漠景象",
+          "blurb": "SCP-1277为一株位于智利阿塔卡马沙漠某一偏远位置的成年Carnegiea gigantea（巨人柱仙人掌）。根据其尺寸，SCP-1277看起来应至少有125岁。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-1277",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1277/saguaro1.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5365",
+          "title": "你不认识血中的抗体",
+          "blurb": "SCP-5365指343名圣路加小学的7-12岁学生，分别编号为SCP-5365-0至SCP-5365-342。2017年2月起，这些学生均感染了一种异常疾病，其编号为SCP-5365-ζ。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-5365",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-5365/CircleCircleDotDot.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-082",
+          "title": "食人者“费尔南德”",
+          "blurb": "SCP-082在基因方面是一个人类；然而通过某些手段（化学，激素，癌性或超自然手段），SCP-082成长出了巨大的体型。因为其肌肉组织的极高密度大部分X光都很难透过，但是扫描显示在SCP-082的体内嵌着无数子弹以及一些匕首和刀刃。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-082",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-082/SCP-082-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3017",
+          "title": "嫌疑人",
+          "blurb": "SCP-3017曾是Frasier Melbrook，收容时为一名25岁男性。SCP-3017的次要异常表现为其逃离长期监禁的能力。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-3017",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-3017/unfortunate.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-4855",
+          "title": "如钢铁陷阱般的心灵",
+          "blurb": "SCP-4855为一名74岁非裔美籍女性，其法定名称为Ms.Edwina Drake，先前居住于北达科他州██████████。受到标准化学基础记忆消除即可完全移除其最近记忆中关于异常信息的部分，但模因基础记忆消除无法达到目的。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-4855",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-4855/SCP-4855-ver%202",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-238",
+          "title": "垂死的建筑",
+          "blurb": "SCP-238为一个庞大的地下隧道和密室网络，在理论上存在于我们基准现实以外的一个口袋维度内。迄今为止，SCP-238唯一已知的入口是于俄罗斯施密特岛的一个洞穴中发现的一个有复杂雕刻的石头结构。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-238",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-238/cave_001.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-6204",
+          "title": "灭绝蛋",
+          "blurb": "SCP-6204是一只成年雌性Aptenodytes forsteri (帝企鹅)，1997年从伦敦动物园发现。孵化出的个体（编为SCP-6204-A）的行为方式符合现行古生物学的认识理解。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-6204",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-6204/444px-Emperor_Penguin_Manchot_empereur.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-7724",
+          "title": "不思议之小仔Jack Waltzer",
+          "blurb": "SCP-7724是一种滑稽危害1，影响着SCP-7724-1、初级研究员Jack Waltzer。每当有人编出一个以身高笑话来嘲弄他，SCP-7724-1便会缩小大约1毫米。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-7724",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-7724/marshall.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

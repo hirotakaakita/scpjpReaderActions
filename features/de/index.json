@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Intelligent × Biologisch",
+      "introduction": "Entdecke das Thema „Intelligent × Biologisch“ und vergleiche Gemeinsamkeiten und Unterschiede dieser Anomalien.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "Schwer zu zerstörendes Reptil",
+          "blurb": "SCP-682 ist eine große, entfernt reptilienartige Kreatur unbekannter Herkunft.Es scheint extrem intelligent zu sein und begann während ihrem kurzen Zusammentreffen eine komplexe Kommunikation mit SCP-079.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-682",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-de-148",
+          "title": "Blauer Schleim [Level 25]",
+          "blurb": "SCP-148-DE ist ein unerforschter Organismus, welches aus einer bläulich, viskosen Masse besteht.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-148-de",
+          "imageUrl": "http://c2.peakpx.com/wallpaper/493/559/609/gel-blue-damp-moisture-wet-product-wallpaper-preview.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-de-255",
+          "title": "Das Perfekte Maskottchen",
+          "blurb": "Nach den gesicherten Dokumenten von GoI-665-DE handelt es sich bei SCP-255-DE um den Prototyp eines autonomen und empfindungsfähigen Kostüms.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-255-de",
+          "imageUrl": "http://scp-wiki-de.wdfiles.com/local--files/scp-255-de/SCP-255-DE-Art-1",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Das Junge Mädchen",
+          "blurb": "SCP-053 scheint ein kleines 3-jähriges Mädchen zu sein.Sie ist grundlegend in der Lage zu sprechen und scheint in ihrer geistigen Entwicklung ein wenig über dem Durchschnitt zu liegen.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-053",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-de-133",
+          "title": "Die Rattenkönigin",
+          "blurb": "SCP-133-DE ist eine 1.8 Meter große Lebensform, die mehrheitlich einer zentraleuropäischen Frau gleicht.SCP-133-DEs Körper ist von einem grauen Flaum bedeckt.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-133-de",
+          "imageUrl": "http://scp-wiki-de.wdfiles.com/local--files/scp-133-de/SCP-133-DE-A2",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-082",
+          "title": "\"Fernand\", der Kannibale",
+          "blurb": "Zirka 2,4 Meter (ungefähr 8 Fuß) groß und über 310 kg (ungefähr 700 Pfund) schwer, sind SCP-082's physische Charakteristika überproportional.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-082",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-082/SCP-082-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1440",
+          "title": "Der alte Mann aus dem Nichts",
+          "blurb": "SCP-1440 ist ein Mann unbekannten Alters und Volkszugehörigkeit.Wenn das Subjekt nach seinem Namen, dem Ort oder der Zeit seiner Geburt gefragt, weigert sich SCP-1440 zu antworten.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-1440",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1440/1440",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5655",
+          "title": "Genau die Art von Genie, die man in einer leeren Dose Billig-Spam erwarten würde",
+          "blurb": "Champ1, die beim Schütteln oder Umdrehen SCP-5655-1 manifestiert.SCP-5655-1 ist ein 7,5 cm großer, durchscheinend roter Humanoid mit realitätsbeugenden Fähigkeiten.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-5655",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-5655/spam.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

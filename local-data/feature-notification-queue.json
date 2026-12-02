@@ -5,8 +5,8 @@
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-003",
-          "titleJP": "使ってはいけない日用品"
+          "itemId": "weekly-004",
+          "titleJP": "こちらを見返す生命"
         }
       ]
     },
@@ -14,8 +14,8 @@
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-003",
-          "titleJP": "Artifact"
+          "itemId": "weekly-004",
+          "titleJP": "Sentient × Biological"
         }
       ]
     },
@@ -23,37 +23,62 @@
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-003",
-          "titleJP": "物品"
+          "itemId": "weekly-004",
+          "titleJP": "智能 × 生物"
         }
       ]
     },
     "cs": {
       "lastSentWindow": "2026-11-25",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-004",
+          "titleJP": "Vědomé × Biologické"
+        }
+      ]
     },
     "de": {
       "lastSentWindow": "2026-11-25",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-004",
+          "titleJP": "Intelligent × Biologisch"
+        }
+      ]
     },
     "es": {
       "lastSentWindow": "2026-11-25",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-004",
+          "titleJP": "Consciente × Biológico"
+        }
+      ]
     },
     "fr": {
       "lastSentWindow": "2026-11-25",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-004",
+          "titleJP": "Intelligent × Biologique"
+        }
+      ]
     },
     "it": {
       "lastSentWindow": "2026-11-25",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-004",
+          "titleJP": "Senziente × Biologico"
+        }
+      ]
     },
     "ko": {
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-003",
-          "titleJP": "물품"
+          "itemId": "weekly-004",
+          "titleJP": "지성 × 생물"
         }
       ]
     },
@@ -61,21 +86,26 @@
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-003",
-          "titleJP": "Предмет"
+          "itemId": "weekly-004",
+          "titleJP": "Разумное × Биологическое"
         }
       ]
     },
     "pl": {
       "lastSentWindow": "2026-11-25",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-004",
+          "titleJP": "Świadomy × Biologiczny"
+        }
+      ]
     },
     "pt": {
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-003",
-          "titleJP": "Artefato"
+          "itemId": "weekly-004",
+          "titleJP": "Senciente × Biológico"
         }
       ]
     },
@@ -83,8 +113,8 @@
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-003",
-          "titleJP": "วัตถุ"
+          "itemId": "weekly-004",
+          "titleJP": "มีสติปัญญา × ชีวภาพ"
         }
       ]
     },
@@ -92,8 +122,8 @@
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-003",
-          "titleJP": "Артефакт"
+          "itemId": "weekly-004",
+          "titleJP": "Розумне × Біологічне"
         }
       ]
     },
@@ -101,8 +131,8 @@
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-003",
-          "titleJP": "Vật thể"
+          "itemId": "weekly-004",
+          "titleJP": "Có tri giác × Sinh học"
         }
       ]
     },
@@ -110,8 +140,8 @@
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-003",
-          "titleJP": "物品"
+          "itemId": "weekly-004",
+          "titleJP": "智能 × 生物"
         }
       ]
     },
@@ -119,40 +149,55 @@
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-003",
-          "titleJP": "Αντικείμενα"
+          "itemId": "weekly-004",
+          "titleJP": "Νοημοσύνη × Βιολογία"
         }
       ]
     },
     "sv": {
       "lastSentWindow": "2026-11-25",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-004",
+          "titleJP": "Intelligens × Biologi"
+        }
+      ]
     },
     "tr": {
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-003",
-          "titleJP": "Nesneler"
+          "itemId": "weekly-004",
+          "titleJP": "Zekâ × Biyoloji"
         }
       ]
     },
     "hu": {
       "lastSentWindow": "2026-11-25",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-004",
+          "titleJP": "Értelem × Biológia"
+        }
+      ]
     },
     "pig": {
       "lastSentWindow": null,
       "items": [
         {
-          "itemId": "weekly-003",
-          "titleJP": "Artifact"
+          "itemId": "weekly-004",
+          "titleJP": "Sentient × Biological"
         }
       ]
     },
     "sl": {
       "lastSentWindow": "2026-11-25",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-004",
+          "titleJP": "Inteligenca × Biologija"
+        }
+      ]
     }
   },
   "updatedAt": "2026-11-25T18:43:28.292Z"

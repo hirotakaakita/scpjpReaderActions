@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Vědomé × Biologické",
+      "introduction": "Prozkoumejte téma „Vědomé × Biologické“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-2337",
+          "title": "\"Dr. Spanko\"",
+          "blurb": "SCP-2337 je samec druhu chřástal polní2.Je vědomé, vnímavé a schopné řeči.",
+          "url": "http://scp-cs.wikidot.com/scp-2337",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-2337/corncrake2.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3199",
+          "title": "Lidé, Zvrácení",
+          "blurb": "SCP-3199 je vnímající humanoidní druh Kategorie-5 momentálně neodhadnutelného biologického původu.",
+          "url": "http://scp-cs.wikidot.com/scp-3199",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3199/resized.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1000",
+          "title": "Bigfoot",
+          "blurb": "SCP-1000 je noční, všežravý lidoop klasifikovaný jako větev Hominini spolu s rody Pan a Homo.Dospělci jsou 1,5 až 3 metry vysocí a váží mezi 90 a 270 kg.",
+          "url": "http://scp-cs.wikidot.com/scp-1000",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1000/bigfoot_patterson01-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-682",
+          "title": "Těžce zničitelný plaz",
+          "blurb": "SCP-682 je velký neurčitý plaz neznámého původu.Zdá se být extrémně inteligentní a prokázal schopnosti komplexní komunikace při svém krátkém střetnutí s SCP-079.",
+          "url": "http://scp-cs.wikidot.com/scp-682",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3740",
+          "title": "Bůh je Hlupák",
+          "blurb": "SCP-3740 je schopno libovolně manipulovat se vzdušnými proudy, komunikovat s létavými zvířaty a regulovat tlak a teplotu vzduchu.",
+          "url": "http://scp-cs.wikidot.com/scp-3740",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3740/Ashur.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-105",
+          "title": "\"Iris\"",
+          "blurb": "SCP-105 (dříve známá jako Iris Thompsonová) je žena evropského původu.Záznamy tvrdí, že SCP-105 byla narozena v ████ a byla v době získání Nadací stará ██ let.",
+          "url": "http://scp-cs.wikidot.com/scp-105",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-105/2014-07-18%2022.41.47-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1440",
+          "title": "Starý Muž Odnikud",
+          "blurb": "SCP-1440 je muž neznámé etnické skupiny a věku.Přestože subjekt má vzhled osmdesátníka, nevykázal žádné známky stárnutí po dobu padesáti (50) let od doby, kdy poprvé upoutal pozornost Nadace.",
+          "url": "http://scp-cs.wikidot.com/scp-1440",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1440/1440",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-4975",
+          "title": "Čas vypršel",
+          "blurb": "Tělesná struktura SCP-4975 je celkově velmi tenká a dlouhá, končetiny SCP-4975 jsou beztvaré, zdánlivě bezprsté a zužují se.",
+          "url": "http://scp-cs.wikidot.com/scp-4975",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-4975/4975.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

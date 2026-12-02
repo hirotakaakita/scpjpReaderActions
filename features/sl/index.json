@@ -165,6 +165,91 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Inteligenca × Biologija",
+      "introduction": "Raziščite temo »Inteligenca × Biologija« in primerjajte podobnosti ter razlike med temi anomalijami.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-031",
+          "title": "Kaj je ljubezen?",
+          "blurb": "SCP-031 je amorfni organizem, z maso 75 kg.SCP-031 je sposoben reproducirati človeškega govora v vsakem igrišču ali ton, čeprav je trenutno ni znano, kako SCP-031 biologijo proizvaja njih.",
+          "url": "https://scp-slovenija.wikidot.com/scp-031",
+          "imageUrl": "https://scp-slovenija.wdfiles.com/local--files/scp-031/medium.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-745",
+          "title": "Žarometi",
+          "blurb": "SCP-745 je dvonožni nočni plenilec.Glava je napihnjena vreča čiste kože, ki nima vidnih senzoričnih organov ali lobanje.",
+          "url": "https://scp-slovenija.wikidot.com/scp-745",
+          "imageUrl": "https://scp-slovenija.wdfiles.com/local--files/scp-745/745.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-019",
+          "title": "Pošastna Vaza",
+          "blurb": "SCP-019 je zelo velika keramična vaza s premerom 1,8 m v ustih in višino 2,4 m.Če se odkrije uspešna metoda, je treba SCP-019 uničiti brez predsodkov.",
+          "url": "https://scp-slovenija.wikidot.com/scp-019",
+          "imageUrl": "https://scp-slovenija.wdfiles.com/local--files/scp-019/scp-019.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-039",
+          "title": "Inženirji Proboscis",
+          "blurb": "SCP-039 je sestavljen iz triindvajset (23) primerov Nasalis larvatus, ali sura opica, ki so bili predmet radikalno anatomske spremembe.Oči in usta SCP-039 so odsotna, obraz pa ostane gol, razen nosu in nosnih kanalov.",
+          "url": "https://scp-slovenija.wikidot.com/scp-039",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-039/monkey-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-049",
+          "title": "Doktor od kuga",
+          "blurb": "SCP-049 je humanoidno bitje, približno 1,9 metra višine, ki nosi videz srednjeveškega zdravnika kuge.Rentgenski posnetki kažejo, da ima SCP-049 pod zunanjo plastjo humanoidno okostje.",
+          "url": "https://scp-slovenija.wikidot.com/scp-049",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--resized-images/scp-049/SCP-049/medium.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-999",
+          "title": "Žgečkljiva Pošast",
+          "blurb": "SCP-999 se zdi, da je velik, amorfne, želatinasta masa oranžna prosojno sluzi, tehta približno 54 kg (120 kg), z doslednostjo, ki je podoben arašidovo maslo.",
+          "url": "https://scp-slovenija.wikidot.com/scp-999",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-016",
+          "title": "Čuteči Mikroorganizem",
+          "blurb": "Rana se je okužila s premogovim prahom iz rudnika, morda je okužila delavca s spečimi sporami.",
+          "url": "https://scp-slovenija.wikidot.com/scp-016",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

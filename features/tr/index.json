@@ -266,6 +266,93 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Zekâ × Biyoloji",
+      "introduction": "“Zekâ × Biyoloji” temasını keşfedin ve bu anomalilerin benzerliklerini ve farklarını karşılaştırın.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "Yok Edilmesi Zor Sürüngen",
+          "blurb": "SCP-682 kaynağı bilinmeyen, büyük ve belirsiz türden bir sürüngene benzeyen bir yaşam formudur.Son derece akıllıdır ve SCP-079 ile birbirlerine maruz kaldıklarında karmaşık konuşmalara girdikleri görülmüştür.",
+          "url": "https://scpvakfi.wikidot.com/scp-682",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1000",
+          "title": "Kocaayak",
+          "blurb": "Yetişkinlerin boyları 1,5 ila 3 m (5 ila 10 ft) arasında değişir ve ağırlıkları 90 ila 270 kg (200 - 600 lbs) arasındadır.",
+          "url": "https://scpvakfi.wikidot.com/scp-1000",
+          "imageUrl": "https://scpvakfi.wdfiles.com/local--files/scp-1000/bigfoot_patterson01-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-031",
+          "title": "Aşk Nedir?",
+          "blurb": "SCP-031'in merkezi kütlesinden yayılan uzantılar otelin bütün 105 katlarına tesisat ve kanal hatlarından yayılmıştır.",
+          "url": "https://scpvakfi.wikidot.com/scp-031",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-031/scp-031rev.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-082",
+          "title": "Yamyam \"Fernand\"",
+          "blurb": "Yaklaşık 2.4 metre boyunda (yaklaşık 8 fit) ve 310 kg (yaklaşık 700 lb) ağırlığında olan SCP-082'nin fiziksel özellikleri büyük ölçüde orantısızdır.",
+          "url": "https://scpvakfi.wikidot.com/scp-082",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-082/SCP-082-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1440",
+          "title": "The Old Man from Nowhere",
+          "blurb": "SCP-1440, etnik kökeni ve yaşı bilinmeyen bir adamdır.Öznenin görünüşü seksen yaşında bir görünüme sahip olsa da, Vakfın ilk dikkatini çeken elli (50) yılda herhangi bir yaşlanma belirtisi göstermedi.",
+          "url": "https://scpvakfi.wikidot.com/scp-1440",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1440/Leo_Tolstoy_1897.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1867",
+          "title": "A Gentleman",
+          "blurb": "SCP-1867, Nembrotha kubaryana türüne ait bir deniz salyangozudur (neon salyangozu). 11,7 cm uzunluğundadır.SCP-1687 ile türün diğer üyeleri arasında herhangi bir fiziksel farklılık yoktur.",
+          "url": "https://scpvakfi.wikidot.com/scp-1867",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1867/Nudibranch_Nembrotha_kubaryana.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-105",
+          "title": "\"Iris\"",
+          "blurb": "SCP-105 (eski adıyla Iris Thompson), Avrupa kökenli bir kadındır.Kayıtlar, SCP-105'in ████'de doğduğunu ve █ yaşındayken elde edinildiğini gösteriyor.",
+          "url": "https://scpvakfi.wikidot.com/scp-105",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-105/2014-07-18%2022.41.47-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

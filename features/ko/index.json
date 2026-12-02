@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "지성 × 생물",
+      "introduction": "「지성 × 생물」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "죽일 수 없는 파충류",
+          "blurb": "SCP-682는 대략 파충류와 유사한 거대한 생물로, 기원은 불명이다.매우 높은 지능을 가진 것으로 보이며, SCP-079와 노출된 제한적인 시간 동안 복잡한 의사소통을 취한 것이 관찰된 바 있다.",
+          "url": "https://scpko.wikidot.com/scp-682",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-8999",
+          "title": "트롤에게 먹이주기",
+          "blurb": "SCP-8999는 스웨덴 칼마르의 복음주의 루터교회인 오비 교회 35미터 아래의 커다란 지하 동굴에 서식하는 것으로 추정되는 알 수 없는 수의 독립체를 가리킨다.SCP-8999를 직접 관찰한 적은 없으나, 그들의 존재는 SCP 재단과 대화한 수많은 기록으로 입증된다.",
+          "url": "https://scpko.wikidot.com/scp-8999",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%C3%85by_church_Kalmar_Sweden_001.JPG",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-ko-1192",
+          "title": "\"티미\"의 제안",
+          "blurb": "SCP-1192-KO는 인간과 유사한 지성을 가진 수컷 강강앵무새다. 2014년 여름에 발견되었을 당시 약 6세에서 8세 사이 인간 유아와 지능이 유사한 것으로 밝혀졌다.대상은 발견 당시 키가 약 33.5cm였으나, 현재는 약 36cm 정도로 성장했다.",
+          "url": "https://scpko.wikidot.com/scp-1192-ko",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-1192-ko/timmy.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-ko-536",
+          "title": "7인의 설민석",
+          "blurb": "SCP-536-KO는 대한민국에서 역사 강사로 활동 중인 설민석이다.SCP-536-KO는 1921년부터 활동한 인간형 지적 독립체로, 서적 상에서는 '역사를 삼키는 자' 등으로 은연중에 지칭되곤 한다.",
+          "url": "https://scpko.wikidot.com/scp-536-ko",
+          "imageUrl": "https://scpko.wdfiles.com/local--resized-images/scp-536-ko/SMS/medium.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-ko-944",
+          "title": "이거 구석으로 좀 치우면 안 돼?",
+          "blurb": "SCP-944-KO는 제77K기지에 비치된 차이나 돌1(Radermachera sinica)이 심어진 하얀색의 도자기 화분이다.대상은 3시간마다 제77K기지 실내의 무작위적인 위치로 순간이동하는데, 그 위치는 항상 모퉁이의 안쪽, 구석인 부분인 것으로 관찰된다.",
+          "url": "https://scpko.wikidot.com/scp-944-ko",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-944-ko/tree.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-8000",
+          "title": "네 삶의 보증해표",
+          "blurb": "SCP-8000은 거대한 점박이물범(Phoca vitulina)을 닮은 뱀 형태 독립체로, 제322기지 내에 거주한다.SCP-8000의 정확한 길이는 불명인데, 이는 대상의 꼬리를 발견하지 못했기 때문이다.",
+          "url": "https://scpko.wikidot.com/scp-8000",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8000/greatsealthumbnail.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5004",
+          "title": "자의식과잉",
+          "blurb": "SCP-5004는 미국 행정부에 영향을 미치는 변칙적 현상을 한데 묶어 지칭하는 것이다.소환 의식의 목적은 휴즈 대법관이 우드로 윌슨 대통령에 맞선 자신의 선거 운동을 조력하는 것이었다.",
+          "url": "https://scpko.wikidot.com/scp-5004",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-5004/hughes.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1000",
+          "title": "빅풋",
+          "blurb": "성체의 크기는 1.5에서 3 m (5에서 10 ft)의 키에, 체중 90에서 270 kg (200에서 600 lb) 정도이다.",
+          "url": "https://scpko.wikidot.com/scp-1000",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1000/bigfoot_patterson01-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

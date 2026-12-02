@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "智能 × 生物",
+      "introduction": "圍繞「智能 × 生物」，對比這些異常的共同點與差異。",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "不滅孽蜥",
+          "blurb": "SCP-682 是一隻帶有部分蜥蜴特徵而來源不明的大型生物。SCP-682在收容期間的數次訪談中表露自身對一切生命體的憎惡（見附錄 682-B）。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-682",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-7795",
+          "title": "Ð是「一三」（Ðirteen）",
+          "blurb": "SCP-7795是12歲的米亞．██████。2在該員死後隔日，SCP-7795將會在自家床上出現並復活，項目的肉體年齡將回退一歲，並仍保有過去一年的記憶；這導致了年復一年的循環效應。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-7795",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-049",
+          "title": "瘟疫醫生",
+          "blurb": "SCP-049是一個類人形生物，身高約1.9公尺，外表類似於中世紀的瘟疫醫生。儘管如此，X光表明在項目外層組織下確實具有人形的骨骼結構。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-049",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-049/049xray.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-6059",
+          "title": "你試過在球池裏啓蒙過嗎？",
+          "blurb": "SCP-6059是一個無定形的生物，該個體大小約為一個平均人類幼童；由塑料、嘔吐物、披薩醬料和微量糞便及尿液組成。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-6059",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/B%C3%A4llebad_%289572452124%29.jpg/1920px-B%C3%A4llebad_%289572452124%29.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5004",
+          "title": "狂妄之徒",
+          "blurb": "SCP-5004是一系列影響美國行政機構的異常現象集合編號。其目的應是為了幫助Hughes大法官在大選能夠對抗準備連任的Woodrow Wilson伍德羅·威爾遜總統。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-5004",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-5004/hughes.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-4380",
+          "title": "最初至要",
+          "blurb": "SCP-001是一名 一歲的人類，具有模因、資訊危害、官僚危害與符號危害等異常屬性。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-4380",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-4444",
+          "title": "布希大戰高爾",
+          "blurb": "SCP-4444是一個無形體的超維度實體，推估自1998年起便與美國前總統Albert Arnold Gore Jr.身體共棲。除此之外SCP-4444似乎還有多種異常性質4，使其成為資訊洩露可能危機的長久威脅。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-4444",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-4444/bushvgore.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-231",
+          "title": "特殊人員需求",
+          "blurb": "在一次警方破獲猩紅之王的幼子們這一組織所控制的倉庫後，從████████████回收了SCP-231-1至7（參閱████████████ ██████報紙在██-██-████刊載的報導《警方破獲撒旦式性愛邪教，救出七名受害者》。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-231",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

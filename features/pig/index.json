@@ -154,6 +154,90 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Sentient × Biological",
+      "introduction": "Explore Sentient × Biological: compare what these SCPs have in common and how their anomalies differ.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "Ardhay-otay-Estroyday Eptileray",
+          "blurb": "Ityay appearsyay otay ebay extremelyyay intelligentyay, andyay asway observedyay otay engageyay inyay omplexcay ommunicationcay ithway SCP-079 uringday eirthay imitedlay imetay ofyay exposureyay.",
+          "url": "https://scp-pig.wikidot.com/scp-682",
+          "imageUrl": "https://scp-pig.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Oungyay Irlgay",
+          "blurb": "SCP-053 appearsyay otay ebay ayay allsmay 3-earyay-oldyay irlgay.Eshay isyay apablecay ofyay asicbay eechspay andyay appearsyay otay ebay ightlyslay aboveyay averageyay inyay entalmay evelopmentday.",
+          "url": "https://scp-pig.wikidot.com/scp-053",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1000",
+          "title": "Igfootbay",
+          "blurb": "Adultsyay angeray inyay izesay omfray 1.5 otay 3 m (5 otay 10 ft) inyay eighthay, andyay eighway etweenbay 90 andyay 270 kg (200 - 600 lbs).",
+          "url": "https://scp-pig.wikidot.com/scp-1000",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1000/bigfoot_patterson01-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-049",
+          "title": "Agueplay Octorday",
+          "blurb": "SCP-049 isyay ayay umanoidhay entityyay, oughlyray 1.9 etersmay inyay eighthay, ichwhay earsbay ethay appearanceyay ofyay ayay edievalmay agueplay octorday.",
+          "url": "https://scp-pig.wikidot.com/scp-049",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-049/049xray.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1007",
+          "title": "Mr. Ifelay andyay Mr. Eathday",
+          "blurb": "Ethay ubjectsay agesyay atyay ayay ateray ofyay approximatelyyay oneyay earyay erpay inutemay.",
+          "url": "https://scp-pig.wikidot.com/scp-1007",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-999",
+          "title": "Ethay Ickletay Onstermay",
+          "blurb": "Ubject’ssay izesay andyay apeshay isyay easilyyay alleablemay andyay ancay angechay apeshay atyay illway, oughthay enwhay atyay estray, SCP-999 ecomesbay ayay oundedray, oblateyay omeday oughlyray 2 etersmay ideway andy…",
+          "url": "https://scp-pig.wikidot.com/scp-999",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1006",
+          "title": "Iderspay Oletariatpray",
+          "blurb": "Ethay originalyay assmay ofyay SCP-1006 asway iscoveredday onyay 4/1/19██ ybay ayay ikinghay ouplecay, owhay alertedyay arkpay authoritiesyay.",
+          "url": "https://scp-pig.wikidot.com/scp-1006",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

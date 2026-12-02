@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Senziente × Biologico",
+      "introduction": "Esplora il tema «Senziente × Biologico» e confronta somiglianze e differenze di queste anomalie.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "Rettile Difficile da Distruggere",
+          "blurb": "Sembra essere estremamente intelligente ed è stata osservata intraprendere una complessa interazione con SCP-079 durante il poco tempo in cui sono stati a contatto.",
+          "url": "http://fondazionescp.wikidot.com/scp-682",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1000",
+          "title": "Bigfoot",
+          "blurb": "Gli adulti raggiungono una taglia che varia dai 1,5 ai 3 metri (dai 5 ai 10 piedi) d'altezza e un peso compreso tra i 90 e i 270 chili (tra le 200 e le 600 libbre).",
+          "url": "http://fondazionescp.wikidot.com/scp-1000",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1000/bigfoot_patterson01-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-031",
+          "title": "Cos'è l'Amore?",
+          "blurb": "SCP-031 è un organismo amorfo con una massa di oltre 7,500 kg che si è infiltrato nei condotti e nelle infrastrutture di manutenzione dell'edificio.",
+          "url": "http://fondazionescp.wikidot.com/scp-031",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-031/scp-031rev.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-105",
+          "title": "\"Iris\"",
+          "blurb": "SCP-105, nota in precedenza come Iris Thompson, è una ragazza caucasica.SCP-105 non possiede alcun tratto fisico anomalo e sembra, a tutti gli effetti, un essere umano di sesso femminile normale e in salute.",
+          "url": "http://fondazionescp.wikidot.com/scp-105",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-105/2014-07-18%2022.41.47-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-it-160",
+          "title": "Salto di Specie",
+          "blurb": "SCP-160-IT è una specie animale chimerica, che comprende al momento 14 13 esemplari noti.",
+          "url": "http://fondazionescp.wikidot.com/scp-160-it",
+          "imageUrl": "http://scpsandboxit.wdfiles.com/local--files/dr-zeno/Hepatitis_A_virus_02.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1440",
+          "title": "Il Vecchio da Nessun Luogo",
+          "blurb": "SCP-1440 è un uomo di età ed etnia sconosciute.",
+          "url": "http://fondazionescp.wikidot.com/scp-1440",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-1440/1440/medium.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-019",
+          "title": "Il Vaso dei Mostri",
+          "blurb": "SCP-019 ha l'aspetto di un vaso di ceramica di grandi dimensioni, la cui bocca misura 1,8 m in diametro e dall'altezza di 2,4 m.",
+          "url": "http://fondazionescp.wikidot.com/scp-019",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-019/scp-019-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Giovane Ragazza",
+          "blurb": "In generale, ha una personalità piacevole, si arrabbia molto di rado e sembra agitarsi solo in presenza di gruppi di persone.",
+          "url": "http://fondazionescp.wikidot.com/scp-053",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -236,6 +236,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Intelligens × Biologi",
+      "introduction": "Utforska temat Intelligens × Biologi och jämför likheter och skillnader mellan dessa anomalier.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-527",
+          "title": "Herr Fisk",
+          "blurb": "SCP-527 är en manlig humanoid, 1,67m lång, som är biologiskt icke-anomal, med undantag för dess huvud, som är av en Puntius semifasciolatus, eller guldbarbfisk.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-527",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-527/flapper-up.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-060",
+          "title": "Infernaliskt Ockult Skelett",
+          "blurb": "SCP-060 är en lund med sjutton vita ekar (Quercus alba).Lunden sträcker sig över cirka 3,2 hektar på landsbygden i nordöstra Minnesota.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-060",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-060/not-firewood-small.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-134",
+          "title": "Stjärnögt Barn",
+          "blurb": "Subjektet verkar normalt i de flesta avseenden och har alla biologiska krav som ett mänskligt barn har (mat, sömn, etc.).",
+          "url": "https://scp-nd.wikidot.com/sv:scp-134",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-134/SCP-134.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Ung Tjej",
+          "blurb": "SCP-053 verkar vara en liten treårig flicka.Hon kan grundläggande tal och verkar vara något över genomsnittet i mental utveckling.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-053",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-208",
+          "title": "\"Bes\"",
+          "blurb": "SCP-208 verkar vara en kort, kraftig man av egyptiskt arv, med mycket hår över stora delar av kroppen.Längs hans panna finns en man som liknar ett lejons i form och färg, och som växer ner till ett betydande skägg.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-208",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-208/scp208.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-239",
+          "title": "Häxbarnet",
+          "blurb": "SCP-239 verkar vara en 8-årig flicka, 1 meter lång och väger 20 kilogram.Subjektet har axellångt blont hår.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-239",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-239/SCP-239",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-682",
+          "title": "Svårförintad Reptil",
+          "blurb": "SCP-682 är en stor, vagt reptilliknande varelse av okänt ursprung.Den verkar vara extremt intelligent och observerades delta i komplex kommunikation med SCP-079 under deras begränsade tid av exponering.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-682",
+          "imageUrl": "https://scp-nd.wdfiles.com/local--files/sv:scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-042",
+          "title": "En Tidigare Bevingad Häst",
+          "blurb": "SCP-042 är ett djur som tros vara medlem av släktet Equus.Dess päls är vit med några små bruna fläckar.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-042",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-042/SCP-042-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

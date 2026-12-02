@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Senciente × Biológico",
+      "introduction": "Explore o tema «Senciente × Biológico» e compare as semelhanças e diferenças entre estas anomalias.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "O Réptil Difícil de Destruir",
+          "blurb": "Ele aparenta ser extremamente inteligente, e já foi observado se envolvendo em uma comunicação complexa com SCP-079 durante seus pequenos tempos de exposição.",
+          "url": "http://scp-pt-br.wikidot.com/scp-682",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1000",
+          "title": "Pé Grande",
+          "blurb": "Os espécimes adultos possuem entre 1,5 e 3,0 m (5 a 10 pés) de altura, e pesam de 90 a 270 kg (200 - 600 libras).",
+          "url": "http://scp-pt-br.wikidot.com/scp-1000",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1000/bigfoot_patterson01-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Jovem Garota",
+          "blurb": "SCP-053 aparenta ser uma pequena garota de 3 anos.Ela é capaz de fala e demonstra desenvolvimento mental levemente acima da média.",
+          "url": "http://scp-pt-br.wikidot.com/scp-053",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-105",
+          "title": "\"Iris\"",
+          "blurb": "SCP-105 (anteriormente conhecida como Iris Thompson) é uma humana de sexo feminino de descendência europeia.Registros indicam que SCP-105 nasceu em ████, fazendo dela como tendo ██ anos de idade na data de aquisição.",
+          "url": "http://scp-pt-br.wikidot.com/scp-105",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-105/2014-07-18%2022.41.47-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1440",
+          "title": "O Velho de Lugar Nenhum",
+          "blurb": "SCP-1440 é um homem de etnia e idade desconhecida.Embora a aparência do sujeito seja a de um octogenário, não mostrou sinais de envelhecimento nos cinquenta anos desde a primeira visita à Fundação.",
+          "url": "http://scp-pt-br.wikidot.com/scp-1440",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1440/1440",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-082",
+          "title": "\"Fernand\" o Canibal",
+          "blurb": "Com cerca de 2,4 metros de altura e pesando mais de 310 kg, as características físicas de SCP-082 são grosseiramente desproporcionais.",
+          "url": "http://scp-pt-br.wikidot.com/scp-082",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-082/SCP-082-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-527",
+          "title": "Sr. Peixe",
+          "blurb": "SCP-527 é um humanoide masculino, 1,67 m de altura, que é biologicamente não-anômalo, com exceção de sua cabeça, que é a de Puntius semifasciolatus, ou Barbo-ouro.",
+          "url": "http://scp-pt-br.wikidot.com/scp-527",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-527/flapper-up.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-060",
+          "title": "Esqueleto Infernal Ocultista",
+          "blurb": "SCP-060 é um bosque de dezessete árvores de carvalho branco (Quercus alba).O bosque se estende por cerca de 8 acres no nordeste da zona rural de Minnesota.",
+          "url": "http://scp-pt-br.wikidot.com/scp-060",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-060/not-firewood-small.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

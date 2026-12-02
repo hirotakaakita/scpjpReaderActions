@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Sentient × Biological",
+      "introduction": "Explore Sentient × Biological: compare what these SCPs have in common and how their anomalies differ.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "Hard-to-Destroy Reptile",
+          "blurb": "SCP-682 is a large, vaguely reptile-like creature of unknown origin.It appears to be extremely intelligent, and was observed to engage in complex communication with SCP-079 during their limited time of exposure.",
+          "url": "https://scp-wiki.wikidot.com/scp-682",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1440",
+          "title": "The Old Man from Nowhere",
+          "blurb": "SCP-1440 is a man of unknown ethnicity and age.",
+          "url": "https://scp-wiki.wikidot.com/scp-1440",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-1440/1440/medium.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1867",
+          "title": "A Gentleman",
+          "blurb": "SCP-1867 is sapient and capable of telepathic communication with the same range as a typical human voice.",
+          "url": "https://scp-wiki.wikidot.com/scp-1867",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1867/Nudibranch_Nembrotha_kubaryana.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-105",
+          "title": "\"Iris\"",
+          "blurb": "SCP-105 (formerly known as Iris Thompson) is a female human of European descent.Records indicate that SCP-105 was born in ████, making her ██ years old at the time of acquisition.",
+          "url": "https://scp-wiki.wikidot.com/scp-105",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-105/2014-07-18%2022.41.47-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3812",
+          "title": "A Voice Behind Me",
+          "blurb": "SCP-3812 is a reality-altering entity.Due to SCP-3812's latent effect on reality, it is nearly impossible to describe SCP-3812 in any meaningful way.",
+          "url": "https://scp-wiki.wikidot.com/scp-3812",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3812/RAE.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-8000",
+          "title": "The Seal of Approval",
+          "blurb": "SCP-8000 is a gigantic, serpentine entity resembling a harbor seal (Phoca vitulina) residing within Site-322.SCP-8000 is sapient, capable of speech, and highly intelligent.",
+          "url": "https://scp-wiki.wikidot.com/scp-8000",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8000/seal.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3199",
+          "title": "Humans, Refuted",
+          "blurb": "SCP-3199 denotes a species of sapient Category-5 biological entities of currently indeterminable origin, though tissue samples indicate the presence of Silkie chicken1, chimpanzee2, stoat3, mussel4, adder5, and human DN…",
+          "url": "https://scp-wiki.wikidot.com/scp-3199",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3199/resized.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Young Girl",
+          "blurb": "SCP-053 appears to be a small 3-year-old girl.She is capable of basic speech and appears to be slightly above average in mental development.",
+          "url": "https://scp-wiki.wikidot.com/scp-053",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

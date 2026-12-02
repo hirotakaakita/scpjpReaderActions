@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "Розумне × Біологічне",
+      "introduction": "Дослідіть тему «Розумне × Біологічне» та порівняйте спільні риси й відмінності цих аномалій.",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "Незнищенна рептилія",
+          "blurb": "SCP-682 – це велике створіння рептильної зовнішності та невідомого походження.Схоже, що воно є надзвичайно розумним, що було помічено, коли воно вступило у складне спілкування з SCP-079 протягом їх нетривалого контакту.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-682",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-105",
+          "title": "\"Айріс\"",
+          "blurb": "SCP-105 (раніше відома як Айріс Томпсон) є жінкою європеоїдної зовнішності.Записи свідчать, що SCP-105 народилася в ████ році і на час затримання мала ██ років.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-105",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-105/2014-07-18%2022.41.47-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-2133",
+          "title": "Наша земля, Наша неволя",
+          "blurb": "SCP-2133 — це безіменне село на Північному Уралі, у якому, за оцінками, проживає близько п'ятдесяти осіб, хоча точну цифру назвати складно.Mycobacterium leprae та M.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-2133",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2133/15_Russian_Village_on_Tundras.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1867",
+          "title": "Джентльмен",
+          "blurb": "SCP-1867 – особина голозябрового молюску виду Nembrotha kubaryana (мінливий неоновий слизняк) довжиною 11,7 см (4,6 дюйма).Фізично SCP-1867 не відрізняється від інших особин цього виду.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-1867",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1867/Nudibranch_Nembrotha_kubaryana.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3082",
+          "title": "Хлопці та дівчата, загублені у Небувалії",
+          "blurb": "SCP-3082 - це хатинка на дереві, яка має розміри 2x2x2 метри, розташована на центральному заході Сполучених Штатів.Об'єкт виготовлено з вишневих дощок.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-3082",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3082/kerala_treehouse.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1440",
+          "title": "Старий нізвідки",
+          "blurb": "SCP-1440 – це чоловік невідомого етносу і віку.На питання щодо його імені та місця або часу народження SCP-1440 відмовляється відповідати, хоча невідомо, чи він не бажає ділитися цією інформацією, чи сам не знає її.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-1440",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1440/1440",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1000",
+          "title": "Снігова людина",
+          "blurb": "Зріст дорослої особини сягає від 1.5 до 3 метрів (від 5 до 10 футів) в висоту, а вага — від 90 до 270 кілограмів (від 200 до 600 фунтів).",
+          "url": "http://scp-ukrainian.wikidot.com/scp-1000",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1000/bigfoot_patterson01-new.png",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-208",
+          "title": "\"Бес\"",
+          "blurb": "SCP-208 виглядає як невисокий огрядний чоловік єгипетської зовнішності.Більша частина тіла суб'єкта покрита волоссям, а навколо його обличчя, починаючи з брів, росте грива, яка нагадує гриву лева.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-208",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-208/scp208.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

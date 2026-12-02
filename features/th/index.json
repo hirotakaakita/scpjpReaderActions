@@ -267,6 +267,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-004",
+      "themeId": "sentient-biological",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "title": "มีสติปัญญา × ชีวภาพ",
+      "introduction": "สำรวจหัวข้อ มีสติปัญญา × ชีวภาพ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
+      "coverImage": "features/images/weekly-004-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-th-009",
+          "title": "หุ่นจำลองกายวิภาค",
+          "blurb": "SCP-009-TH เป็นหุ่นจำลองกายวิภาคแบบเต็มตัว เพศชาย ที่ด้านหน้าบริเวณลำตัวของวัตถุนั้นถูกเปิดออกเผยให้เห็นส่วนประกอบต่างๆข…",
+          "url": "http://scp-th.wikidot.com/scp-009-th",
+          "imageUrl": "https://img2.pic.in.th/Gemini_Generated_Image_pvlcrtpvlcrtpvlc.jpeg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-th-105",
+          "title": "แรคคูนนักล้วง",
+          "blurb": "SCP-105-TH เป็นแรคคูนเพศเมียที่มีชื่อทางวิทยาศาสตร์ว่า Procyon lotor ที่เป็นสัตว์เลี้ยงลูกด้วยนมที่อยู่ในวงศ์ Procyonida…",
+          "url": "http://scp-th.wikidot.com/scp-105-th",
+          "imageUrl": "https://scp-th.wdfiles.com/local--files/scp-105-th/SCP-105-TH-1.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-th-025",
+          "title": "มโนราห์",
+          "blurb": "SCP-025-TH คือหุ่นมโนราห์ทำจากไม้ที่ไม่ทราบชนิด มีใบหน้าสีขาวสวมใส่เครื่องประดับแวววาวที่คาดว่ามีความเกี่ยวข้องกับสมาคมผ…",
+          "url": "http://scp-th.wikidot.com/scp-025-th",
+          "imageUrl": "https://img2.pic.in.th/025th.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-4855",
+          "title": "จิตใจแข็งแกร่งดังเหล็กกล้า",
+          "blurb": "SCP-4855 เป็นหญิงชาวแอฟริกัน-อเมริกันอายุ 74 ปี ชื่อตามกฎหมายคือ นาง เอ็ดวินา เดรก จาก██████████ รัฐนอร์ทดาโคตา SCP-4855…",
+          "url": "http://scp-th.wikidot.com/scp-4855",
+          "imageUrl": "https://scp-th.wdfiles.com/local--resized-images/scp-4855/SCP-4855-ver%202/medium.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-8111",
+          "title": "มนตร์แด่คนมดเท็จ",
+          "blurb": "SCP-8111 คือ ตัวตนรูปร่างมนุษย์ที่มีความสามารถในการแปรผันความเป็นจริงประเภท X ซึ่งเรียกตนเองว่า \"พ่อมดฟริลล์\" อีกทั้งมัน…",
+          "url": "http://scp-th.wikidot.com/scp-8111",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8111/magician.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-6059",
+          "title": "เจ้าเคยได้รู้แจ้งในบ่ออ๊ะเปล่า!?",
+          "blurb": "SCP-6059 คือ สิ่งมีชีวิตไร้รูปร่างที่แน่นอนที่มีขนาดเทียบเท่ากับมนุษย์วัยทารกโดยทั่วไป ร่างกายมีพลาสติก อาเจียน ซอสพิซซ่…",
+          "url": "http://scp-th.wikidot.com/scp-6059",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/B%C3%A4llebad_%289572452124%29.jpg/1920px-B%C3%A4llebad_%289572452124%29.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-8000",
+          "title": "แมวน้ำลงตราอนุมัติ",
+          "blurb": "SCP-8000 คือ ตัวตนรูปร่างเรียวยาวขนาดใหญ่ที่มีลักษณะคล้ายคลึงกับแมวน้ำฮาร์เบอร์ (Phoca vitulina) ซึ่งอาศัยอยู่ภายในศูนย์…",
+          "url": "http://scp-th.wikidot.com/scp-8000",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8000/seal.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-6469",
+          "title": "เด็ก?????",
+          "blurb": "ในตอนที่ผู้อำนวยการโบลด์เผชิญหน้ากับปีศาจแห่งหายนะ ภาพของ SCP-6469 เพียงภาพเดียวที่ทราบ วัตถุ #: SCP-6469-D ระดับ: Keter…",
+          "url": "http://scp-th.wikidot.com/scp-6469",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6469/SCP-6469.jpg",
+          "sourceTags": [
+            "sentient",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }
