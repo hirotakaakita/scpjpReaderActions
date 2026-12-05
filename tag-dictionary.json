@@ -937,6 +937,12 @@
       ],
       "labels": {}
     },
+    "amanecer": {
+      "aliases": [
+        "amanecer"
+      ],
+      "labels": {}
+    },
     "amao": {
       "aliases": [
         "amao"
@@ -3802,6 +3808,12 @@
     "classicon2025": {
       "aliases": [
         "classicon2025"
+      ],
+      "labels": {}
+    },
+    "classless": {
+      "aliases": [
+        "classless"
       ],
       "labels": {}
     },
@@ -18815,6 +18827,12 @@
       ],
       "labels": {}
     },
+    "somnilab": {
+      "aliases": [
+        "somnilab"
+      ],
+      "labels": {}
+    },
     "somut-olmayan": {
       "aliases": [
         "somut-olmayan"
@@ -31733,6 +31751,12 @@
       ],
       "labels": {}
     },
+    "tag-561f620c3bb95bbbba760798": {
+      "aliases": [
+        "zagrożenie-memetyczne"
+      ],
+      "labels": {}
+    },
     "tag-562c1d93fd66e757594cc5fd": {
       "aliases": [
         "schwer-zu-zerstörendes-reptil"
@@ -33866,6 +33890,12 @@
     "tag-64378f1fd5436253103c883d": {
       "aliases": [
         "2018连写竞赛"
+      ],
+      "labels": {}
+    },
+    "tag-64478a76ce94dda7b00c696c": {
+      "aliases": [
+        "200-vn"
       ],
       "labels": {}
     },
@@ -50119,6 +50149,12 @@
       ],
       "labels": {}
     },
+    "tag-d0500fce87c5c1b4ad7cf2c7": {
+      "aliases": [
+        "无等级"
+      ],
+      "labels": {}
+    },
     "tag-d0571468ce95f90f15c27eba": {
       "aliases": [
         "trên-đỉnh-golgotha"
@@ -52672,6 +52708,12 @@
     "tag-e0ec10d5b461b672700cbd0d": {
       "aliases": [
         "đặc-vụ-laferrier"
+      ],
+      "labels": {}
+    },
+    "tag-e0fb1fb2b7ee588f0c42f162": {
+      "aliases": [
+        "kiến-trúc"
       ],
       "labels": {}
     },
@@ -56308,6 +56350,12 @@
     "tag-fa33e100097598596015afee": {
       "aliases": [
         "媒体"
+      ],
+      "labels": {}
+    },
+    "tag-fa340b879e0826009c91bcff": {
+      "aliases": [
+        "挿絵添付"
       ],
       "labels": {}
     },

@@ -6093,11 +6093,11 @@
           ]
         },
         {
-          "itemId": "scp-series-2669",
-          "title": "Khevtuul 1",
-          "blurb": "La mission initiale de SCP-2669 était l'observation directe d'exoplanètes supposées capables d'accueillir des formes de vie similaires à celles présentes sur Terre, une tâche au-delà des capacités de la science classiqu…",
-          "url": "http://fondationscp.wikidot.com/scp-2669",
-          "imageUrl": "https://fondationscp.wdfiles.com/local--resized-images/scp-2669/one.jpg/thumbnail.jpg",
+          "itemId": "scp-series-7980",
+          "title": "Z pour Ziggourat",
+          "blurb": "Bien que les structures internes supérieures semblent destinées à des cérémonies religieuses, la majeure partie de l'édifice est un réseau de structures mécaniques et organiques.",
+          "url": "http://fondationscp.wikidot.com/scp-7980",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-7980/ziggurat.png",
           "sourceTags": [
             "mechanical",
             "biological"

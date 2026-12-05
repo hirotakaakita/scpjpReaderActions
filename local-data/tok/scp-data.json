@@ -1,7 +1,7 @@
 {
   "totalCount": 4,
   "language": "tok",
-  "timestamp": "2026-11-28T07:48:36.397Z",
+  "timestamp": "2026-12-05T16:15:02.124Z",
   "duration": 4,
   "status": "completed",
   "statistics": {
@@ -49,13 +49,13 @@
       "extractedFrom": "lipu-scp",
       "pageType": "scp-series-tok",
       "contentType": "scp",
-      "lastUpdated": "2026-11-27T10:52:54.969Z",
+      "lastUpdated": "2026-12-04T16:55:55.215Z",
       "createdAt": "2026-11-10T00:40:11.338Z",
       "translatedLanguages": [
         "tok"
       ],
-      "descriptionCheckedAt": "2026-11-28T07:43:34.586Z",
-      "descriptionContentSha256": "df5cadb5c8b96bce89312b7f556b73231600dfd6ba7cf44a395a91f24f707da9"
+      "descriptionCheckedAt": "2026-12-05T16:09:44.767Z",
+      "descriptionContentSha256": "eb7f4c2ed5bb79970511a72bd46b0befdc08a4849ae447bf161c5499b478518b"
     },
     {
       "itemId": "scp-series-173",
@@ -100,7 +100,7 @@
       "extractedFrom": "scp-series",
       "pageType": "scp-series",
       "contentType": "scp",
-      "lastUpdated": "2026-11-27T10:52:56.679Z",
+      "lastUpdated": "2026-12-04T16:55:56.693Z",
       "createdAt": "2026-11-10T00:40:12.375Z",
       "translatedLanguages": [
         "jp",
@@ -135,8 +135,8 @@
         "tok",
         "tr"
       ],
-      "descriptionCheckedAt": "2026-11-28T07:43:34.586Z",
-      "descriptionContentSha256": "9716a6c1ff71be786859bc034b2658916616b322560d76bc79673b89a8e00b27"
+      "descriptionCheckedAt": "2026-12-05T16:09:44.767Z",
+      "descriptionContentSha256": "122155d92f37881c8ae501be507eae91830143345977fb2233b22264a35168d3"
     },
     {
       "itemId": "scp-series-426",
@@ -185,7 +185,7 @@
       "extractedFrom": "scp-series",
       "pageType": "scp-series",
       "contentType": "scp",
-      "lastUpdated": "2026-11-27T10:52:56.679Z",
+      "lastUpdated": "2026-12-04T16:55:56.693Z",
       "createdAt": "2026-11-10T00:40:12.375Z",
       "translatedLanguages": [
         "jp",
@@ -209,8 +209,8 @@
         "tok",
         "tr"
       ],
-      "descriptionCheckedAt": "2026-11-28T07:43:34.586Z",
-      "descriptionContentSha256": "015ba98818383c68239f188c5d7433412130e19d2cd14801bad468036a529b7b"
+      "descriptionCheckedAt": "2026-12-05T16:09:44.767Z",
+      "descriptionContentSha256": "f0949d55d45d9dd47286cd42f1ea30ae15cf3d350272144cbea5467ae320f122"
     },
     {
       "itemId": "scp-series-527",
@@ -267,7 +267,7 @@
       "extractedFrom": "scp-series",
       "pageType": "scp-series",
       "contentType": "scp",
-      "lastUpdated": "2026-11-27T10:52:56.679Z",
+      "lastUpdated": "2026-12-04T16:55:56.693Z",
       "createdAt": "2026-11-10T00:40:12.375Z",
       "translatedLanguages": [
         "jp",
@@ -292,8 +292,8 @@
         "tok",
         "tr"
       ],
-      "descriptionCheckedAt": "2026-11-28T07:43:34.586Z",
-      "descriptionContentSha256": "4b0bc23471bd633c2a8da4d32beefe06fb496450f2d4474c1fc54de55419f973"
+      "descriptionCheckedAt": "2026-12-05T16:09:44.767Z",
+      "descriptionContentSha256": "27933eb1fd7cca792caf7a9c55f7c50f2d6f2104fbf117e604216da1251cb17d"
     }
   ],
   "tagSchemaVersion": 2

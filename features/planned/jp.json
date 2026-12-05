@@ -941,11 +941,11 @@
           ]
         },
         {
-          "itemId": "scp-series-jp-4728",
-          "title": "人魚蟲",
-          "blurb": "イカリムシ (Lernaea cyprinacea) の標本。出現したノープリウス幼生は速やかにコペポディド幼生へと移行し、被験者顔面部の皮下組織内に寄生します。",
-          "url": "http://scp-jp.wikidot.com/scp-4728-jp",
-          "imageUrl": "https://scp-jp-storage.wdfiles.com/local--files/file%3A3995762-574-89fl/anchor-worm.png",
+          "itemId": "scp-series-059",
+          "title": "放射性鉱物",
+          "blurb": "SCP-059は由来不明の放射性鉱物であり、一見灰重石に似ています。SCP-059の構成要素は別の宇宙に由来するものであり、その特異な性質の原因であると信じられています。",
+          "url": "http://scp-jp.wikidot.com/scp-059",
+          "imageUrl": "https://scp-jp-storage.wikidot.com/local--files/file:5384396-150-uwqm/059-1.jpg",
           "sourceTags": [
             "biological",
             "infectious"

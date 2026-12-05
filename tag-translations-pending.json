@@ -113251,6 +113251,42 @@
     ]
   },
   {
+    "id": "stworzone-przez-fundacje",
+    "aliases": [
+      "stworzone-przez-fundacje"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "stydlivka",
     "aliases": [
       "stydlivka"
@@ -137737,6 +137773,42 @@
     ]
   },
   {
+    "id": "tag-1c2dc2bb7fdd28748a1095c8",
+    "aliases": [
+      "tiêu-điểm-sự-kiện"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "tag-1c30f22ec6760a22a5e6c18a",
     "aliases": [
       "utópico"
@@ -146502,6 +146574,42 @@
     "id": "tag-2602e88c81216c919f94f8a9",
     "aliases": [
       "กลุ่มพันธมิตรสิ่งลี้ลับโลก"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "tag-260951c43b24a15bc213f0e6",
+    "aliases": [
+      "資格"
     ],
     "missing": [
       "ru",
@@ -205436,6 +205544,42 @@
       "со_лпи:онир"
     ],
     "missing": [
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "tag-6ba3f56bae473da8da014b21",
+    "aliases": [
+      "alephシリーズ"
+    ],
+    "missing": [
+      "ru",
       "en",
       "ja",
       "zh",
@@ -319703,6 +319847,42 @@
     ]
   },
   {
+    "id": "tag-ed1964fb998938a306fcbec0",
+    "aliases": [
+      "반쪽고양이-조시"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "tag-ed1fc91cbb65d6c99de6cb7c",
     "aliases": [
       "聴覚"
@@ -349578,9 +349758,9 @@
     ]
   },
   {
-    "id": "tag-6ba3f56bae473da8da014b21",
+    "id": "tag-64478a76ce94dda7b00c696c",
     "aliases": [
-      "alephシリーズ"
+      "200-vn"
     ],
     "missing": [
       "ru",
@@ -349614,9 +349794,9 @@
     ]
   },
   {
-    "id": "stworzone-przez-fundacje",
+    "id": "amanecer",
     "aliases": [
-      "stworzone-przez-fundacje"
+      "amanecer"
     ],
     "missing": [
       "ru",
@@ -349650,9 +349830,9 @@
     ]
   },
   {
-    "id": "tag-1c2dc2bb7fdd28748a1095c8",
+    "id": "classless",
     "aliases": [
-      "tiêu-điểm-sự-kiện"
+      "classless"
     ],
     "missing": [
       "ru",
@@ -349686,9 +349866,9 @@
     ]
   },
   {
-    "id": "tag-260951c43b24a15bc213f0e6",
+    "id": "tag-e0fb1fb2b7ee588f0c42f162",
     "aliases": [
-      "資格"
+      "kiến-trúc"
     ],
     "missing": [
       "ru",
@@ -349722,9 +349902,117 @@
     ]
   },
   {
-    "id": "tag-ed1964fb998938a306fcbec0",
+    "id": "somnilab",
     "aliases": [
-      "반쪽고양이-조시"
+      "somnilab"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "tag-561f620c3bb95bbbba760798",
+    "aliases": [
+      "zagrożenie-memetyczne"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "tag-fa340b879e0826009c91bcff",
+    "aliases": [
+      "挿絵添付"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "tag-d0500fce87c5c1b4ad7cf2c7",
+    "aliases": [
+      "无等级"
     ],
     "missing": [
       "ru",
