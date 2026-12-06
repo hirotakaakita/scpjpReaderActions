@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const { stringifyAsciiSafe } = require('./local-crawler');
+const { updateMangaPublications } = require('./manga-publications');
 
 const MANGA_DIR = path.join(__dirname, 'manga');
 const LOCAL_DATA_DIR = path.join(__dirname, 'local-data');
@@ -71,7 +72,7 @@ function canonicalMangaNumber(item) {
 }
 
 /** 1ファイル分にmangaLanguagesを反映し、変更時はアプリのキャッシュ更新日時も揃える。 */
-function applyToFile(filePath, mangaMap, updatedAt = new Date().toISOString()) {
+function applyToFile(filePath, mangaMap, updatedAt = new Date().toISOString(), publications = {}) {
   const json = JSON.parse(fs.readFileSync(filePath, 'utf8'));
   if (!Array.isArray(json.data)) return false;
 
@@ -85,9 +86,20 @@ function applyToFile(filePath, mangaMap, updatedAt = new Date().toISOString()) {
         item.mangaLanguages = languages;
         changed = true;
       }
-    } else if (item.mangaLanguages) {
+      if (Object.hasOwn(publications, number)) {
+        const date = publications[number];
+        if (date && item.mangaUpdatedAt !== date) {
+          item.mangaUpdatedAt = date;
+          changed = true;
+        } else if (!date && item.mangaUpdatedAt !== undefined) {
+          delete item.mangaUpdatedAt;
+          changed = true;
+        }
+      }
+    } else if (item.mangaLanguages || item.mangaUpdatedAt) {
       // 漫画が取り下げられた場合に古いフラグが残らないようにする
       delete item.mangaLanguages;
+      delete item.mangaUpdatedAt;
       changed = true;
     }
   }
@@ -117,9 +129,10 @@ function main() {
 
   const files = findScpDataFiles(LOCAL_DATA_DIR);
   const updatedAt = new Date().toISOString();
+  const publications = updateMangaPublications(__dirname, updatedAt);
   let updatedFiles = 0;
   for (const file of files) {
-    if (applyToFile(file, mangaMap, updatedAt)) {
+    if (applyToFile(file, mangaMap, updatedAt, publications)) {
       updatedFiles++;
       console.log(`更新: ${path.relative(__dirname, file)}`);
     }

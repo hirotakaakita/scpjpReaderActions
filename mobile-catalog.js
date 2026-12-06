@@ -14,7 +14,7 @@ const FIELDS = new Set([
   'itemId', 'numericItemId', 'titleJP', 'objectClass', 'rating',
   'descriptionExcerpt', 'urlEN', 'urlJP', 'imageUrl', 'isTranslatedJP',
   'extractedFrom', 'pageType', 'contentType', 'lastUpdated', 'createdAt',
-  'mangaLanguages', 'translatedLanguages', 'tags', 'tagLabels',
+  'mangaLanguages', 'mangaUpdatedAt', 'translatedLanguages', 'tags', 'tagLabels',
 ]);
 const REQUIRED_STRINGS = ['itemId', 'titleJP', 'extractedFrom', 'pageType', 'contentType', 'lastUpdated'];
 

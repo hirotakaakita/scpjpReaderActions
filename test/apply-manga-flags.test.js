@@ -28,6 +28,19 @@ function article(number, suffix = '', extra = {}) {
   };
 }
 
+test('comic update dates refresh delivery without changing article dates and are removed on withdrawal', t => {
+  const { file, meta } = fixture(t, [article(9)]);
+  const date = '2026-12-03T00:00:00.000Z';
+  assert.equal(applyToFile(file, {9:['ru']}, date, {9:date}), true);
+  const row = JSON.parse(fs.readFileSync(file)).data[0];
+  assert.equal(row.mangaUpdatedAt, date);
+  assert.equal(row.createdAt, '2025-01-01T00:00:00Z');
+  assert.equal(JSON.parse(fs.readFileSync(meta)).lastUpdated, date);
+  assert.equal(applyToFile(file, {9:['ru']}, 'later', {9:date}), false);
+  applyToFile(file, {}, 'withdrawn', {});
+  assert.equal(JSON.parse(fs.readFileSync(file)).data[0].mangaUpdatedAt, undefined);
+});
+
 test('Russian variants lose incorrect manga links while canonical articles retain theirs', t => {
   const variants = [[9, '-v'], [13, '-arc'], [39, '-v'], [51, '-arc'], [500, '-j-v']];
   const data = variants.flatMap(([n, suffix]) => [article(n), article(n, suffix)]);

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "scp-002": {
+      "fingerprint": "be436c0a0159b7c4474fc7d612fb8ba87119722e078bb6c0e1cf237e9a3994d8",
+      "updatedAt": "2026-09-20T15:21:13.000Z"
+    },
+    "scp-005": {
+      "fingerprint": "f6207c7a0ba90869cc5b77d405ed7acefbc34c75f03442e022d2089163062b6f",
+      "updatedAt": "2026-09-20T21:24:51.000Z"
+    },
+    "scp-006": {
+      "fingerprint": "5b544da553cbe8408fb904225d4e13febd077ecdfd19b5ad3bad783fd1e17fb9",
+      "updatedAt": "2026-09-20T21:24:59.000Z"
+    },
+    "scp-008": {
+      "fingerprint": "6a8289ef0fc59d8ae0249eb05f6778bbd87ee45cf21ac631833b219c4565ba18",
+      "updatedAt": "2026-09-20T15:21:19.000Z"
+    },
+    "scp-009": {
+      "fingerprint": "b17a8f094ecd120e9b2e1d6b13b349eb82df3445d9e0e77f2067783bc6217857",
+      "updatedAt": "2026-09-20T21:25:06.000Z"
+    },
+    "scp-011": {
+      "fingerprint": "b03a5830d04024525708480eea123403a6e2f6ded57fa976528b44fe0b5d8060",
+      "updatedAt": "2026-09-20T21:25:13.000Z"
+    },
+    "scp-013": {
+      "fingerprint": "f1b1f4761e06d7877f06521b69b5219974009e24ef3625fd95db8711152bad35",
+      "updatedAt": "2026-09-20T21:25:20.000Z"
+    },
+    "scp-014": {
+      "fingerprint": "8ca27a70f6ce0cc58e396efce00cd9b514172b256d02d6d1fe8b584a4214c886",
+      "updatedAt": "2026-09-20T21:25:28.000Z"
+    },
+    "scp-016": {
+      "fingerprint": "1c3085dd24484bdd54e6dc9b1ce629540fe2a031f6687f976e44eb1ed2b7e33a",
+      "updatedAt": "2026-09-28T02:02:47.000Z"
+    },
+    "scp-017": {
+      "fingerprint": "4d6322efbeb1fd837da0eda83d29f100ca8e4e4eba540121f7aff79d4ff1bcda",
+      "updatedAt": "2026-09-20T21:45:24.000Z"
+    },
+    "scp-018": {
+      "fingerprint": "5528e3bb7c3f4dfdf40099a9b3428aed8810522be5802e5906d3ba3ccfb608ff",
+      "updatedAt": "2026-09-20T21:41:59.000Z"
+    },
+    "scp-019": {
+      "fingerprint": "f6c43cffcd3c8f8417ca8e16a149e6f19e3bb61248305f133944e8a435563067",
+      "updatedAt": "2026-09-20T21:25:43.000Z"
+    },
+    "scp-020": {
+      "fingerprint": "431d9232bd1653a3639c440ea67d149bd692bb914ebf4dae907de009f6901de2",
+      "updatedAt": "2026-09-20T21:25:50.000Z"
+    },
+    "scp-036": {
+      "fingerprint": "500ca5ef3d5775dc05d9bebfc9ebf181e0784bd64736a87cc30e658ee04916f9",
+      "updatedAt": "2026-09-28T02:34:28.000Z"
+    },
+    "scp-039": {
+      "fingerprint": "363796657e13b5207b06c1c6d63d6c386b1c18a801b90726fca2907ccf13977c",
+      "updatedAt": "2026-09-29T02:15:29.000Z"
+    },
+    "scp-042": {
+      "fingerprint": "f7f7240f35292bcf94ebc58d171c747c1d360936d758ad09eac1fbff77db83b2",
+      "updatedAt": "2026-09-29T23:57:54.000Z"
+    },
+    "scp-045": {
+      "fingerprint": "d1918725ac96a4438c993ef3de8aa10727add99d9210b257f11633d70e9f2f2f",
+      "updatedAt": "2026-09-20T15:21:31.000Z"
+    },
+    "scp-046": {
+      "fingerprint": "3ae622a576f08c230b9326df20cfbb761bd0840a9d849c78b640543ac90dc0f9",
+      "updatedAt": "2026-09-30T00:48:53.000Z"
+    },
+    "scp-047": {
+      "fingerprint": "58d4ee116503723db66cb203cf700876d5e24b389b272b719f4bd2c60c2e5051",
+      "updatedAt": "2026-09-30T02:16:20.000Z"
+    },
+    "scp-051": {
+      "fingerprint": "951ecd9a227d13c4f6559b58af7d8745d53d1ef40e1d8253829c844e30309b8a",
+      "updatedAt": "2026-09-30T03:26:46.000Z"
+    },
+    "scp-052": {
+      "fingerprint": "4f64cb20f8297cc7c663b5f094bcaef7b98665a5d2bdcf36ec0dbf0ed4fc8b8d",
+      "updatedAt": "2026-09-20T15:21:36.000Z"
+    },
+    "scp-053": {
+      "fingerprint": "90dceff77dd03efb3ff1f5f541ada81547f60adafc3d3e07541e85b235fee332",
+      "updatedAt": "2026-09-30T08:17:27.000Z"
+    },
+    "scp-058": {
+      "fingerprint": "5f3593bf0eb9e7a28121186279028c4e9353b29123fbebc60e64138e93983e3a",
+      "updatedAt": "2026-10-06T00:54:43.000Z"
+    },
+    "scp-059": {
+      "fingerprint": "40917d71bfa885bd9ac23c5d8792d8dad18b1b1f939bcc5b27d52ca8fdc4ff59",
+      "updatedAt": "2026-10-06T00:54:47.000Z"
+    },
+    "scp-063": {
+      "fingerprint": "a2f74630e618106fb2b23021cd76a4fa7d220ce7c729cc085392e287d0a4c492",
+      "updatedAt": "2026-09-20T15:21:42.000Z"
+    },
+    "scp-1048": {
+      "fingerprint": "7e2259b4723af23866bf41dc45b2f8cbc02132e5f95c50f696782e39a8fe3a39",
+      "updatedAt": "2026-09-20T15:22:23.000Z"
+    },
+    "scp-105": {
+      "fingerprint": "2cf0ed8832592f38be923f2cf586d67c586b0dc8e94bbfd64d8bedb91bd51162",
+      "updatedAt": "2026-09-20T15:21:48.000Z"
+    },
+    "scp-107": {
+      "fingerprint": "a7c583d56af7f16b31a4a85000308ff8a9e76539a2bd5bca06856e408983c962",
+      "updatedAt": "2026-09-20T15:21:54.000Z"
+    },
+    "scp-109": {
+      "fingerprint": "b5834f3687dfc2ea25acb647c91ef6b6bede52764c5e715471b43d502a565ccf",
+      "updatedAt": "2026-09-20T15:21:59.000Z"
+    },
+    "scp-2295": {
+      "fingerprint": "e61d54127d2499673d944bed0035d167ccbb6852c1fe35df30bb9abe8b78e621",
+      "updatedAt": "2026-09-20T15:22:30.000Z"
+    },
+    "scp-447": {
+      "fingerprint": "c6fb28d4745480fde7119594b9b245eef910136c9d1e743b3aa943e3c6374a89",
+      "updatedAt": "2026-09-20T15:22:05.000Z"
+    },
+    "scp-500": {
+      "fingerprint": "f945a4a95bc92ffc3a9248af4649736ff9542deaa5ded76d2326bf883db631eb",
+      "updatedAt": "2026-09-20T15:22:11.000Z"
+    },
+    "scp-681": {
+      "fingerprint": "638a3b9212679e043fb739a3640c48d45c5ed5a50383d9c258c0f0d9e4ecbef3",
+      "updatedAt": "2026-09-20T15:22:17.000Z"
+    }
+  }
+}
