@@ -23,7 +23,7 @@ test('all 33 crawl branches have an explicit notification locale and delivery ti
   }
 });
 
-test('all 33 branches deliver once per week to their environment topic after a durable reservation', async t => {
+for (const catchUp of [false, true]) test(`all 33 branches deliver once after a durable reservation (${catchUp ? 'Sunday catch-up' : 'Saturday'})`, async t => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'scp-notification-branches-'));
   t.after(() => fs.rmSync(root, { recursive: true, force: true }));
   const codes = Object.keys(LANGUAGES);
@@ -56,9 +56,9 @@ test('all 33 branches deliver once per week to their environment topic after a d
       return JSON.stringify({ name: `projects/mock/messages/${sent.length}` });
     },
   };
-  // Cover Saturday evening in all timezones, including the UTC Sunday Americas.
+  // Cover every timezone on the normal day or ONLY on the catch-up day.
   for (let hour = 0; hour < 48; hour++) {
-    await main({ ...options, now: new Date(Date.UTC(2026, 10, 14, hour)) });
+    await main({ ...options, now: new Date(Date.UTC(2026, 10, catchUp ? 15 : 14, hour + (catchUp ? 6 : 0))) });
   }
   assert.deepEqual(sent.slice().sort(), codes.slice().sort());
   const queue = JSON.parse(fs.readFileSync(queuePath, 'utf8'));

@@ -153,12 +153,16 @@ test('if articles disappear after generation, publication keeps the previous edi
  assert.deepEqual(feed.features.map(f=>f.id),['weekly-001']);
 });
 
-test('feature windows allow only local Wednesday 19:00-19:59, including DST and UTC Thursday',()=>{
- for(const date of ['2026-11-17T10:00:00Z','2026-11-18T09:59:59Z','2026-11-18T11:00:00Z','2026-11-19T10:00:00Z']){
+test('feature windows allow Wednesday and Thursday 19:00 with the same Wednesday key',()=>{
+ for(const date of ['2026-11-17T10:00:00Z','2026-11-18T09:59:59Z','2026-11-18T11:00:00Z','2026-11-19T09:59:59Z','2026-11-19T11:00:00Z','2026-11-20T10:00:00Z']){
   assert.equal(featureWindow(new Date(date),'Asia/Tokyo'),null,date);
  }
  assert.equal(featureWindow(new Date('2026-11-18T10:00:00Z'),'Asia/Tokyo'),'2026-11-18');
  assert.equal(featureWindow(new Date('2026-11-18T10:59:59Z'),'Asia/Tokyo'),'2026-11-18');
+ assert.equal(featureWindow(new Date('2026-11-19T10:00:00Z'),'Asia/Tokyo'),'2026-11-18');
+ assert.equal(featureWindow(new Date('2026-11-19T10:59:59Z'),'Asia/Tokyo'),'2026-11-18');
+ assert.equal(featureWindow(new Date('2026-11-20T00:00:00Z'),'America/New_York'),'2026-11-18');
+ assert.equal(featureWindow(new Date('2026-01-01T10:00:00Z'),'Asia/Tokyo'),'2025-12-31');
  assert.equal(featureWindow(new Date('2026-07-08T23:00:00Z'),'America/New_York'),'2026-07-08');
  assert.equal(featureWindow(new Date('2026-11-18T23:59:59Z'),'America/New_York'),null);
  assert.equal(featureWindow(new Date('2026-11-19T00:00:00Z'),'America/New_York'),'2026-11-18');
@@ -166,7 +170,7 @@ test('feature windows allow only local Wednesday 19:00-19:59, including DST and 
  assert.equal(featureWindow(new Date('2025-01-01T10:00:00Z'),'Asia/Tokyo'),'2025-01-01');
 });
 
-test('all 33 feature languages send once at their own Wednesday 19:00 and retain late arrivals',async t=>{
+for(const catchUp of [false,true])test(`all 33 feature languages send once and retain late arrivals (${catchUp?'Thursday catch-up':'Wednesday'})`,async t=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'feature-timezones-'));
  t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
  const queuePath=path.join(dir,'queue.json'),ledgerPath=path.join(dir,'ledger.json');
@@ -191,7 +195,7 @@ test('all 33 feature languages send once at their own Wednesday 19:00 and retain
    sent.push(lang);return JSON.stringify({name:`projects/mock/messages/${sent.length}`});
   }};
  // Twice per hour verifies both local scheduling and duplicate suppression within 19:00-19:59.
- for(let minute=0;minute<48*60;minute+=30){now=new Date(Date.UTC(2026,10,18,0,minute));await sendFeatures(options);}
+ for(let minute=0;minute<48*60;minute+=30){now=new Date(Date.UTC(2026,10,catchUp?19:18,catchUp?6:0,minute));await sendFeatures(options);}
  assert.deepEqual(sent.slice().sort(),codes.slice().sort());
  const queue=JSON.parse(fs.readFileSync(queuePath));
  assert(codes.every(code=>queue.pending[code].lastSentWindow==='2026-11-18'));
@@ -217,9 +221,9 @@ test('feature reservation crossing 20:00 defers safely without calling FCM',asyn
  assert.equal(f.read().pending.jp.items[0].itemId,'weekly-002');
 });
 
-test('feature workflow polls across local Wednesdays and isolates staging credentials',()=>{
+test('feature workflow polls across local Wednesdays and Thursday catch-up, and isolates staging credentials',()=>{
  const workflow=fs.readFileSync(path.join(root,'.github/workflows/weekly-features.yml'),'utf8');
- assert.match(workflow,/cron: '2-57\/5 \* \* \* 3,4'/);
+ assert.match(workflow,/cron: '2-57\/5 \* \* \* 3,4,5'/);
  if(fs.existsSync(path.join(root,'staging-environment.js'))){
   assert.match(workflow,/environment: stg/);
   assert.match(workflow,/github.repository == 'hirotakaakita\/scpjpReaderActions-stg'/);

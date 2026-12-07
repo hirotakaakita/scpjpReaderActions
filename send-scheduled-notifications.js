@@ -38,12 +38,21 @@ function localParts(now, timeZone) {
   return Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone, weekday: 'short', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(now).filter(part => part.type !== 'literal').map(part => [part.type, part.value]));
 }
 
-function deliveryWindow(now, timeZone) {
+function weeklyDeliveryWindow(now, timeZone, weekday) {
   const parts = localParts(now, timeZone);
-  // Send only on local Saturday at 19:00-19:59; never catch up late at night.
-  if (parts.weekday !== 'Sat' || Number(parts.hour) !== 19) return null;
+  // The next day's 19:00 hour is a catch-up opportunity for the SAME weekly
+  // delivery. Never create another delivery ID or send during daytime/night.
+  const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  const offset = (days.indexOf(parts.weekday) - days.indexOf(weekday) + 7) % 7;
+  if (offset > 1 || Number(parts.hour) !== 19) return null;
   const date = new Date(Date.UTC(Number(parts.year), Number(parts.month) - 1, Number(parts.day)));
-  return date.toISOString().slice(0, 10); // Local Saturday is the delivery key.
+  // Calendar arithmetic, rather than subtracting 24 hours from now, handles DST.
+  date.setUTCDate(date.getUTCDate() - offset);
+  return date.toISOString().slice(0, 10);
+}
+
+function deliveryWindow(now, timeZone) {
+  return weeklyDeliveryWindow(now, timeZone, 'Sat');
 }
 
 async function main({
@@ -129,4 +138,4 @@ if (require.main === module) {
   main().catch(error => { console.error(error); process.exitCode = 1; });
 }
 
-module.exports = { main, deliveryWindow, TIMEZONES };
+module.exports = { main, deliveryWindow, weeklyDeliveryWindow, TIMEZONES };

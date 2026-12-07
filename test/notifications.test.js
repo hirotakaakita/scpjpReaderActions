@@ -288,25 +288,32 @@ test('stale checkout cannot overwrite a competing delivery reservation', async t
   assert.equal(f.remoteLedger().deliveries[0].status, 'sent');
 });
 
-test('missed Saturday delivery waits until next Saturday and keeps pending articles', async t => {
+test('missed Saturday delivery catches up Sunday at 19:00 with the original weekly ID', async t => {
   const f = fixture(t); f.seed();
   const before = fs.readFileSync(f.queuePath, 'utf8');
-  for (const date of ['2026-10-03T11:00:00Z', '2026-10-04T10:00:00Z', '2026-10-05T10:00:00Z']) {
+  for (const date of ['2026-10-03T11:00:00Z', '2026-10-04T00:00:00Z', '2026-10-04T09:59:59Z']) {
     await sendNotifications({ ...f.options, now: new Date(date), sendRequest: noNetwork, getAccessToken: noNetwork });
   }
   assert.equal(fs.readFileSync(f.queuePath, 'utf8'), before);
-  await sendNotifications({ ...f.options, now: new Date('2026-10-10T10:00:00Z') });
-  assert.equal(f.remoteLedger().deliveries[0].window, '2026-10-10');
+  await sendNotifications({ ...f.options, now: new Date('2026-10-04T10:00:00Z') });
+  assert.equal(f.remoteLedger().deliveries[0].window, '2026-10-03');
   assert.equal(f.readQueue().pending.jp.items.length, 0);
+  await sendNotifications({ ...f.restart(), now: new Date('2026-10-04T10:30:00Z'),
+    sendRequest: noNetwork, getAccessToken: noNetwork });
 });
 
-test('Saturday 19:00 window respects local dates, DST, and the year boundary', () => {
+test('Saturday and Sunday 19:00 windows share a key across DST and the year boundary', () => {
   for (const date of ['2026-10-02T10:00:00Z', '2026-10-03T09:59:59Z',
-    '2026-10-03T11:00:00Z', '2026-10-04T10:00:00Z', '2026-10-05T10:00:00Z']) {
+    '2026-10-03T11:00:00Z', '2026-10-04T09:59:59Z', '2026-10-04T11:00:00Z', '2026-10-05T10:00:00Z']) {
     assert.equal(deliveryWindow(new Date(date), 'Asia/Tokyo'), null, date);
   }
   assert.equal(deliveryWindow(new Date('2026-10-03T10:00:00Z'), 'Asia/Tokyo'), '2026-10-03');
   assert.equal(deliveryWindow(new Date('2026-10-03T10:59:59Z'), 'Asia/Tokyo'), '2026-10-03');
+  assert.equal(deliveryWindow(new Date('2026-10-04T10:00:00Z'), 'Asia/Tokyo'), '2026-10-03');
+  assert.equal(deliveryWindow(new Date('2026-10-04T10:59:59Z'), 'Asia/Tokyo'), '2026-10-03');
+  assert.equal(deliveryWindow(new Date('2026-11-02T00:00:00Z'), 'America/New_York'), '2026-10-31');
+  assert.equal(deliveryWindow(new Date('2027-01-03T00:00:00Z'), 'America/New_York'), '2027-01-02');
+  assert.equal(deliveryWindow(new Date('2023-01-01T10:00:00Z'), 'Asia/Tokyo'), '2022-12-31');
   // New York is still Saturday when UTC is already Sunday, in both DST and standard time.
   assert.equal(deliveryWindow(new Date('2026-10-31T23:00:00Z'), 'America/New_York'), '2026-10-31');
   assert.equal(deliveryWindow(new Date('2026-11-07T23:59:59Z'), 'America/New_York'), null);
@@ -325,7 +332,7 @@ test('authentication delay past 20:00 leaves articles queued without a reservati
   assert.equal(f.readQueue().pending.jp.items.length, 1);
 });
 
-test('reservation delay past 20:00 safely defers sending until next Saturday', async t => {
+test('reservation delay past 20:00 safely defers sending until Sunday 19:00', async t => {
   const f = fixture(t); f.seed();
   let now = new Date('2026-10-03T10:59:59Z');
   await sendNotifications({ ...f.options, now: undefined, clock: () => now,
@@ -335,9 +342,22 @@ test('reservation delay past 20:00 safely defers sending until next Saturday', a
     }, sendRequest: noNetwork });
   assert.equal(f.remoteLedger().deliveries[0].status, 'retry');
   assert.equal(f.readQueue().pending.jp.items.length, 1);
-  await sendNotifications({ ...f.options, now: new Date('2026-10-10T10:00:00Z') });
+  await sendNotifications({ ...f.options, now: new Date('2026-10-04T10:00:00Z') });
   assert.equal(f.remoteLedger().deliveries[0].status, 'sent');
-  assert.equal(f.readQueue().pending.jp.lastSentWindow, '2026-10-10');
+  assert.equal(f.readQueue().pending.jp.lastSentWindow, '2026-10-03');
+});
+
+test('successful Saturday notification suppresses Sunday catch-up even with later arrivals', async t => {
+  const f = fixture(t); f.seed();
+  await sendNotifications(f.options);
+  const queue = f.readQueue();
+  queue.pending.jp.items.push({ itemId: 'scp-series-3', titleJP: 'Later arrival' });
+  fs.writeFileSync(f.queuePath, JSON.stringify(queue));
+  f.git('add', 'local-data'); f.git('commit', '-m', 'Later arrival'); f.git('push', 'origin', 'master');
+  await sendNotifications({ ...f.options, now: new Date('2026-10-04T10:00:00Z'),
+    sendRequest: noNetwork, getAccessToken: noNetwork });
+  assert.equal(f.remoteLedger().deliveries.length, 1);
+  assert.equal(f.readQueue().pending.jp.items.length, 1);
 });
 
 test('previous Sunday delivery keys remain valid after switching to Saturday', async t => {

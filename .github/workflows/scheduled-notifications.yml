@@ -2,9 +2,9 @@ name: Scheduled SCP Notifications
 
 on:
   schedule:
-    # UTC Sunday covers Saturday evening in the Americas.
-    # Avoid the busy start of each hour; the sender enforces local Saturday 19:00-19:59.
-    - cron: '2-57/5 * * * 6,0'
+    # Saturday delivery + Sunday 19:00 catch-up in each language's timezone.
+    # UTC Monday covers Sunday evening in the Americas; never send outside 19:00-19:59.
+    - cron: '2-57/5 * * * 6,0,1'
   workflow_dispatch:
     inputs:
       recovery_delivery:
