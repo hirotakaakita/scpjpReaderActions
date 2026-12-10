@@ -87,6 +87,94 @@
         }
       ],
       "coverImage": "features/images/humanoid-v1.png"
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "ذكي",
+      "introduction": "استكشف موضوع «ذكي» وقارن أوجه التشابه والاختلاف بين هذه الظواهر الشاذة.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-043",
+          "title": "البيتلز",
+          "blurb": "لفرقة البيتلز ؛ ومع ذلك ، عند الفحص الدقيق ، لا يحتوي السجل على أخاديد.على الرغم من ذلك ، سيتم تشغيل السجل من البداية إلى النهاية بغض النظر عن موضع بداية الإبرة.",
+          "url": "https://scp-ar.wikidot.com/scp-043",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-043/whitealbum-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-005",
+          "title": "مفتاح الهيكل العظمي",
+          "blurb": "يبدو أن إس.سي.بي-005 يتمتع بقدرة فريدة على فتح جميع أشكال الأقفال (انظر الملحق أ)، الميكانيكية أو الرقمية، بسهولة نسبية.",
+          "url": "https://scp-ar.wikidot.com/scp-005",
+          "imageUrl": "https://scp-ar.wdfiles.com/local--files/scp-005/SCP-005.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-035",
+          "title": "قناع التملك",
+          "blurb": "في هذه الأحداث ، تتغير جميع السجلات المرئية الموجودة ، مثل الصور الفوتوغرافية ولقطات الفيديو وحتى الرسوم التوضيحية لـ SCP-035 تلقائيًا لتعكس مظهرها الجديد.",
+          "url": "https://scp-ar.wikidot.com/scp-035",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-035/scp--035--002-new.gif",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-914",
+          "title": "كلوكوركس",
+          "blurb": "إنه معقد بشكل لا يصدق ، ويتألف من أكثر من ثمانية ملايين قطعة متحركة تتكون في الغالب من القصدير والنحاس ، مع ملاحظة بعض العناصر الخشبية والقماشية.",
+          "url": "https://scp-ar.wikidot.com/scp-914",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-914/gears.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-106",
+          "title": "الرجل العجوز",
+          "blurb": "يبدو أن SCP-106 هو إنسان مسن ، مع مظهر عام للتحلل المتقدم.قد يختلف هذا المظهر ، لكن الجودة \"المتعفنة\" تُلاحظ في جميع الأشكال.",
+          "url": "https://scp-ar.wikidot.com/scp-106",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-106/106emergenceklay.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "فتاة صغيرة",
+          "blurb": "يجب توفير الألعاب والكتب والألعاب وغيرها من الأجهزة الترفيهية بشكل كبير ويتم تدويرها كل ثلاثة (3) أشهر.",
+          "url": "https://scp-ar.wikidot.com/scp-053",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-1370",
+          "title": "بيستيربوت",
+          "blurb": "SCP-1370 عبارة عن كائن اصطناعي مدرك للذات يتم إنشاؤه من أجهزة وأدوات كهربائية مختلفة.يبلغ ارتفاعها حوالي متر واحد وهي قادرة على تحريك مفاصلها على الرغم من عدم وجود أي مصدر طاقة أو محركات.",
+          "url": "https://scp-ar.wikidot.com/scp-1370",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-073",
+          "title": "\"قابيل\"",
+          "blurb": "يبدو أن الحبل الشوكي وشفرات الكتف للموضوع قد تم استبدالها بنسخ اصطناعية من صنع ومعدن غير معروفين.",
+          "url": "https://scp-ar.wikidot.com/scp-073",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

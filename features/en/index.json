@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Sentient",
+      "introduction": "Explore Sentient: compare what these SCPs have in common and how their anomalies differ.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-914",
+          "title": "The Clockworks",
+          "blurb": "It is incredibly complex, consisting of over eight million moving parts comprised mostly of tin and copper, with some wooden and cloth items observed.",
+          "url": "https://scp-wiki.wikidot.com/scp-914",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-914/gears.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-035",
+          "title": "Possessive Mask",
+          "blurb": "In these events, all existing visual records, such as photographs, video footage, even illustrations, of SCP-035 automatically change to reflect its new appearance.",
+          "url": "https://scp-wiki.wikidot.com/scp-035",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-035/scp--035--002-new.gif",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-2006",
+          "title": "Too Spooky",
+          "blurb": "To accomplish this purpose, SCP-2006 possesses the ability to change its shape, mass, volume, density, chemical structure, and voice to any form that it desires.",
+          "url": "https://scp-wiki.wikidot.com/scp-2006",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2006/SCP%20Ro-Man.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-6001",
+          "title": "Avalon",
+          "blurb": "I just had the most incredible day.",
+          "url": "https://scp-wiki.wikidot.com/scp-6001",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6001/SCP-6000.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-2030",
+          "title": "LA U GH IS F UN",
+          "blurb": "SCP-2030 is an anomalous phenomenon that manifests as a television series.",
+          "url": "https://scp-wiki.wikidot.com/scp-2030",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-2030/LaughIsFun3.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-990",
+          "title": "Dream Man",
+          "blurb": "Thus far no Foundation personnel have encountered SCP-990 in the real world; if he corresponds to an actual human being, we have yet to find him.",
+          "url": "https://scp-wiki.wikidot.com/scp-990",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-990/scp990-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-8980",
+          "title": "Ergophobia: Without Regards",
+          "blurb": "Marley joined the SCP Foundation in 1999 after discovering an algorithm directly related to an anomalous mathematical inequality, shortly after obtaining her Bachelor's degree in Computer Science.",
+          "url": "https://scp-wiki.wikidot.com/scp-8980",
+          "imageUrl": "https://scp-wiki.wikidot.com/local--files/scp-8980/femalescientist.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-7999",
+          "title": "Meet Me in the Stars",
+          "blurb": "SCP-7999 refers to the following interconnected anomalies:",
+          "url": "https://scp-wiki.wikidot.com/scp-7999",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-7999/NestPortal.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

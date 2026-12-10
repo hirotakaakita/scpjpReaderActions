@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Intelligent",
+      "introduction": "Entdecke das Thema „Intelligent“ und vergleiche Gemeinsamkeiten und Unterschiede dieser Anomalien.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-de-116",
+          "title": "Trabant 601 S \"Hermes\"",
+          "blurb": "SCP-116-DE-1 ist ein stark modifizierter Trabant 601 S mit blaßgrüner Farbe.Rein äußerlich unterscheidet sich SCP-116-DE-1 nicht von anderen Fahrzeugen seines Modells und befindet sich in gutem Zustand.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-116-de",
+          "imageUrl": "https://scp-wiki-de.wdfiles.com/local--files/scp-116-de/trabant-476750_960_720.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-de-053",
+          "title": "Das Nebelschiff",
+          "blurb": "SCP-053-DE kann auf die volle Leistung und Bewaffnung zurückgreifen welche die Tirpitz bei ihrem Stapellauf besaß und besitzt dieselbe Panzerung.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-053-de",
+          "imageUrl": "https://scp-wiki-de.wdfiles.com/local--files/scp-053-de/800px-Tirpitz-2.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-035",
+          "title": "Possessive Maske",
+          "blurb": "Eine hochgradig ätzende, degenerative und dickflüssige Flüssigkeit sickert ständig von den Augen- und Mundlöchern von SCP-035.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-035",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-035/scp--035--002-new.gif",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-de-089",
+          "title": "Das Athena-Projekt",
+          "blurb": "SCP-089-DE besitzt ein Gesicht, das ebenso wie sein Hals, sein oberer Torso, seine Unterarme und seine Hände, einer Frau nachempfunden zu sein scheint.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-089-de",
+          "imageUrl": "https://scp-wiki-de.wdfiles.com/local--files/scp-089-de/Puppe.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-de-140",
+          "title": "Morts volantes",
+          "blurb": "Er wiegt etwa 81 kg bei einer Körpergröße von 1,76 m und leidet an starker Myopie (-6.25 Dioptrien rechts und -6.50 Dioptrien links).",
+          "url": "http://scp-wiki-de.wikidot.com/scp-140-de",
+          "imageUrl": "https://scp-wiki-de.wdfiles.com/local--files/scp-140-de/SCP-XXX-DE-2.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-de-057",
+          "title": "Lazarus",
+          "blurb": "Bei einem Mangel an gespeicherter Vitalität, beginnt SCP-057-DE die Vitalität des eigenen Organismus zu verbrauchen.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-057-de",
+          "imageUrl": "https://scp-wiki-de.wdfiles.com/local--resized-images/scp-057-de/SKP-057.jpg/medium.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-de-026",
+          "title": "Des Reimes Tod",
+          "blurb": "SCP-026-DE ist ein 1,74 Meter großes, 52 Kilogramm schweres, humanoides Wesen.SCP-026-DE besitzt, außer Armen und Beinen, ein Paar schwarzer Flügel, die aus Vogelfedern bestehen.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-026-de",
+          "imageUrl": "https://scp-wiki-de.wdfiles.com/local--files/scp-026-de/scp-026-de-1908.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-de-277",
+          "title": "Dratsie-Königin",
+          "blurb": "SCP-277-DE bezeichnet eine Gattung von matrizentrisch lebenden Entitäten, welche dem Eurasischen Fischotter (Lutra lutra) optisch sehr ähneln und bisher ausschließlich an den Küsten der Nord- und Ostsee, sowie in Schott…",
+          "url": "http://scp-wiki-de.wikidot.com/scp-277-de",
+          "imageUrl": "https://i.imgur.com/PCS75Fs.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

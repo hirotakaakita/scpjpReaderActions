@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "智能",
+      "introduction": "围绕“智能”，对比这些异常的共同点与差异。",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-cn-1245",
+          "title": "夫群星所铸之龙，万万千千兮游弋宙空",
+          "blurb": "一SCP-CN-1245-1进行遗传代码的复制，外在表现为剧烈的恒星活动。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-cn-1245",
+          "imageUrl": "https://scp-wiki-cn.wdfiles.com/local--files/fragment:scp-cn-1245-01/DRAGON.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-cn-1313",
+          "title": "幻梦锡杖与佛指舍利",
+          "blurb": "其长度为196cm，丈头部分轮状物直径为25.5cm，十二枚圆环直径均为6.8cm，杖杆直径为3.25cm，质量为2390克22。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-cn-1313",
+          "imageUrl": "http://scpsandboxcn.wdfiles.com/local--files/simon-arran/The-Tang-Cane-I.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-cn-2760",
+          "title": "来自M87的礼物",
+          "blurb": "SCP-CN-2760是一例多次出现于地球上空的红色球体。其外在可知的异常性质表现为空间跳跃与高速飞行，且可能对其他异常具有反制特性。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-cn-2760",
+          "imageUrl": "http://scp-wiki-coloredbucket.wikidot.com/local--files/ultraman/sun-red-.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-cn-3193",
+          "title": "稀金与北极星与漫长冬夜的终结",
+          "blurb": "天垒城一星取稀金融土石，于此地浇筑高塔，堂皇如宫城。它不断建造，一座塔，到一百座塔，到一千座塔，高的塔，矮的塔，孪生的塔，它要让天球之上的观察者看见地球增添了一道歪斜的低眉。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-cn-3193",
+          "imageUrl": "https://scpsandboxcn.wikidot.com/local--files/douglasliu-2/fantasy-star-polaris.webp",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-cn-4998",
+          "title": "赛博朋克克苏鲁",
+          "blurb": "该假说的核心论点为：这些模因的外在表现形式，表现出符合生物学定义的关键生命特征，包括但不限于新陈代谢、成长、繁殖以及对刺激的反应能力。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-cn-4998",
+          "imageUrl": "https://scpsandboxcn.wikidot.com/local--files/meowait2/Primitive.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-cn-3781",
+          "title": "Observer",
+          "blurb": "SCP-CN-3781是一种由异常元素锝-99（Technetium-99, Tc-99）构成的人型实体。该现象目前被归类为“认知不一致效应Cognitive Dissonance Effect”，目前尚未找到其具体成因。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-cn-3781",
+          "imageUrl": "http://darry.wikidot.com/local--files/2999-8900/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20241110023907.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-cn-4500",
+          "title": "少女、猫与拯救世界的童话",
+          "blurb": "SCP-CN-🦩500是一个发源于北美的草坪火烈鸟族群。第一例SCP-CN-🦩500个体于事件-ȥ（1957年）中诞生于佛罗里达半岛，随后迅速扩散至整个美洲大陆，并在一年之内完成了对这片面积约合1531.8万平方英里1的土地的接管。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-cn-4500",
+          "imageUrl": "https://scpsandboxcn.wikidot.com/local--files/sharia-vanilla/thueringen-4646908_1280.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-cn-2405",
+          "title": "叔叔我啊…",
+          "blurb": "当SCP-CN-2405的身体浸没在水里时，该部位将会开始浮肿和升温（最高可达185°C），直至离开水体后逐渐恢复；SCP-CN-2405浮肿的身体部位会发出类似孜然的气味，并且常被描述为“鲜嫩多汁的”。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-cn-2405",
+          "imageUrl": "https://scpsandboxcn.wikidot.com/local--files/yog/9.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

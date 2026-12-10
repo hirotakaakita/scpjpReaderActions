@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Senciente",
+      "introduction": "Explore o tema «Senciente» e compare as semelhanças e diferenças entre estas anomalias.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-035",
+          "title": "Máscara Possessiva",
+          "blurb": "Nesses eventos, todos os registros visuais de SCP-035, como fotografias, vídeos e até ilustrações, automaticamente mudam para refletir a nova aparência do objeto.",
+          "url": "http://scp-pt-br.wikidot.com/scp-035",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-035/scp--035--002-new.gif",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-914",
+          "title": "Os Mecanismos",
+          "blurb": "É incrivelmente complexo, composto por mais de oito milhões de partes móveis, principalmente de estanho e cobre, com alguns itens de madeira e de tecido observados.",
+          "url": "http://scp-pt-br.wikidot.com/scp-914",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-914/gears.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-990",
+          "title": "O Homem Dentro dos Sonhos",
+          "blurb": "Até agora nenhum funcionário da Fundação encontrou SCP-990 no mundo real; se ele corresponde a um ser humano real, nós ainda temos que encontra-lo.",
+          "url": "http://scp-pt-br.wikidot.com/scp-990",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-990/scp990-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-015",
+          "title": "Pesadelo de Tubos",
+          "blurb": "Os canos aparentam crescer quando não são observados, tentando se conectar a estruturas vizinhas através de sistemas subterrâneos de esgoto e fornecimento de água.",
+          "url": "http://scp-pt-br.wikidot.com/scp-015",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--resized-images/scp-015/SCP-015New/medium.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-014",
+          "title": "O Homem de Concreto",
+          "blurb": "O asilo foi fechado em 1937 e seus pacientes transferidos para outras instituições.",
+          "url": "http://scp-pt-br.wikidot.com/scp-014",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-014/3241597616_e47326fc1a-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-011",
+          "title": "Estátua Memorial da Guerra Civil Senciente",
+          "blurb": "SCP-011 é uma estátua em memória à Guerra Civil Americana, localizada em Woodstock, Vermont.A estátua retrata um jovem soldado segurando uma espingarda ao seu lado e foi esculpida em granito obtido próximo ao local.",
+          "url": "http://scp-pt-br.wikidot.com/scp-011",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-011/SCP011.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-1762",
+          "title": "Onde os Dragões Foram",
+          "blurb": "SCP-1762-1 é uma caixa de papelão com dimensões de 32 cm x 20 cm x 26 cm.Abrir a tampa de SCP-1762-1 quando não está em processo de liberação vai revelar que a caixa está vazia.",
+          "url": "http://scp-pt-br.wikidot.com/scp-1762",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1762/New-Dragon.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-019",
+          "title": "O Jarro de Monstros",
+          "blurb": "SCP-019 aparenta ser uma enorme jarra de cerâmica com uma boca de 1,8 m de diâmetro e 2,4 m de altura.Caso um método seja descoberto, SCP-019 deve ser destruído imediatamente.",
+          "url": "http://scp-pt-br.wikidot.com/scp-019",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-019/scp-019-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Senziente",
+      "introduction": "Esplora il tema «Senziente» e confronta somiglianze e differenze di queste anomalie.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-it-017",
+          "title": "Archivio USB Senziente",
+          "blurb": "Contiene un file denominato log.txt e una serie imprecisata di cartelle e file di vario genere; tutti i file sono accessibili senza particolari problemi, in sola lettura.",
+          "url": "http://fondazionescp.wikidot.com/scp-017-it",
+          "imageUrl": "https://fondazionescp.wdfiles.com/local--files/scp-017-it/17.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-it-036",
+          "title": "Creatura d'Inchiostro",
+          "blurb": "SCP-036-IT è senziente e si esprime con una voce umana dalla tonalità molto forte.",
+          "url": "http://fondazionescp.wikidot.com/scp-036-it",
+          "imageUrl": "http://fondazionescp.wikidot.com/local--files/scp-036-it/creatura.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-it-042",
+          "title": "La Risposta",
+          "blurb": "SCP-042-IT è un virus informatico associato ad un file in formato PDF, con dimensioni pari a 42 kB, in grado di causare alterazioni cerebrali permanenti a chi lo legge.",
+          "url": "http://fondazionescp.wikidot.com/scp-042-it",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Optical_Illusion_%2867183712%29.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-it-066",
+          "title": "Diabolus ex Machina",
+          "blurb": "SCP-066-IT è la designazione data ai resti di un'entità meccano-taumaturgica di tipo Tartareo2 parzialmente distrutta durante le operazioni di contenimento.",
+          "url": "http://fondazionescp.wikidot.com/scp-066-it",
+          "imageUrl": "https://i.postimg.cc/CxF7JzkN/SPOILER-settings-02.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-it-075",
+          "title": "Art Nouveau",
+          "blurb": "SCP-075-IT è una statua bronzea di 27 cm di altezza che rappresenta una giovane donna, dall'abbigliamento in stile Liberty1.",
+          "url": "http://fondazionescp.wikidot.com/scp-075-it",
+          "imageUrl": "https://fondazionescp.wdfiles.com/local--files/scp-075-it/art_nouveau_relaxed.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-106",
+          "title": "Il Vecchio",
+          "blurb": "SCP-106 si presenta come un umanoide anziano con un aspetto generale di decomposizione avanzata.Questo aspetto può variare, ma la qualità del \"marcio\" è stata osservata in tutte le forme.",
+          "url": "http://fondazionescp.wikidot.com/scp-106",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-106/106emergenceklay.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-it-026",
+          "title": "La Sanguisuga Umana",
+          "blurb": "SCP-026-IT è in grado di parlare e agire come un normale essere umano.",
+          "url": "http://fondazionescp.wikidot.com/scp-026-it",
+          "imageUrl": "http://fondazionescp.wdfiles.com/local--files/scp-026-it/026-IT.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-it-092",
+          "title": "Magie&Miracoli di Viviana",
+          "blurb": "Contattando tale numero risponderà una voce femminile che procederà a chiedere se si desidera prenotare un incontro1.",
+          "url": "http://fondazionescp.wikidot.com/scp-092-it",
+          "imageUrl": "http://fondazionescp.wikidot.com/local--files/scp-092-it/MMV%20Phat.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

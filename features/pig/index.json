@@ -238,6 +238,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Sentient",
+      "introduction": "Explore Sentient: compare what these SCPs have in common and how their anomalies differ.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-043",
+          "title": "Ethay Eatlebay",
+          "blurb": "Inyay itespay ofyay isthay, ethay ecordray illway ayplay omfray artstay otay inishfay egardlessray ofyay ethay artingstay ositionpay ofyay ethay eedlenay.",
+          "url": "https://scp-pig.wikidot.com/scp-043",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-043/whitealbum-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-015",
+          "title": "Ipepay Ightmarenay",
+          "blurb": "SCP-015 isyay ayay assmay ofyay ipespay, entsvay, oilersbay andyay otheryay ariousvay umbingplay apparatusyay ompletelycay illingfay ayay arehouseway inyay ███████.",
+          "url": "https://scp-pig.wikidot.com/scp-015",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-015/SCP-015New/medium.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-011",
+          "title": "Entientsay Ivilcay Arway Emorialmay Atuestay",
+          "blurb": "SCP-011 isyay ayay Ivilcay Arway emorialmay atuestay ocatedlay inyay Oodstockway, Ermontvay.",
+          "url": "https://scp-pig.wikidot.com/scp-011",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-011/SCP011.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-682",
+          "title": "Ardhay-otay-Estroyday Eptileray",
+          "blurb": "Ityay appearsyay otay ebay extremelyyay intelligentyay, andyay asway observedyay otay engageyay inyay omplexcay ommunicationcay ithway SCP-079 uringday eirthay imitedlay imetay ofyay exposureyay.",
+          "url": "https://scp-pig.wikidot.com/scp-682",
+          "imageUrl": "https://scp-pig.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-1005",
+          "title": "Ethay Aintedpay Anmay",
+          "blurb": "Ethay urfacesay ofyay SCP-1005 ashay anyay averageyay ensiletay engthstray approximatelyyay 75% atthay ofyay umanhay inskay; isthay includesyay itsyay \"othingclay\".",
+          "url": "https://scp-pig.wikidot.com/scp-1005",
+          "imageUrl": "https://scp-wiki.wikidot.com/local--files/scp-1005/PaintedMan.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-005",
+          "title": "Eletonskay Eykay",
+          "blurb": "Ethay eykay asway iscoveredday enwhay ayay iviliancay usedyay ityay otay infiltrateyay ayay ighhay ecuritysay acilityfay.",
+          "url": "https://scp-pig.wikidot.com/scp-005",
+          "imageUrl": "https://scp-pig.wdfiles.com/local--files/scp-005/SCP-005.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-1000",
+          "title": "Igfootbay",
+          "blurb": "Adultsyay angeray inyay izesay omfray 1.5 otay 3 m (5 otay 10 ft) inyay eighthay, andyay eighway etweenbay 90 andyay 270 kg (200 - 600 lbs).",
+          "url": "https://scp-pig.wikidot.com/scp-1000",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1000/bigfoot_patterson01-new.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-049",
+          "title": "Agueplay Octorday",
+          "blurb": "SCP-049 isyay ayay umanoidhay entityyay, oughlyray 1.9 etersmay inyay eighthay, ichwhay earsbay ethay appearanceyay ofyay ayay edievalmay agueplay octorday.",
+          "url": "https://scp-pig.wikidot.com/scp-049",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-049/049xray.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

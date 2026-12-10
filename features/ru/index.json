@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Разумное",
+      "introduction": "Изучите тему «Разумное» и сравните общие черты и различия этих аномалий.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-6001",
+          "title": "SCP-6001 - Авалон",
+          "blurb": "module CSS .email-example .collapsible-block-folded a.collapsible-block-link { animation: blink 0.8s ease-in-out infinit…",
+          "url": "https://scpfoundation.net/scp-6001",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-6001/welcomePNG1.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-085",
+          "title": "SCP-085 - Нарисованная Кассандра",
+          "blurb": "SCP-085 является результатом эксперимента с использованием объектов [SCP-067] и [SCP-914].Под рисунком была проставлена подпись «Кассандра».",
+          "url": "https://scpfoundation.net/scp-085",
+          "imageUrl": "http://scpfoundation.net/local--files/scp-085/scp085-03.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-2006",
+          "title": "SCP-2006 - Слишком страшный",
+          "blurb": "SCP-2006 - аномальная сферическая сущность примерно 50 сантиметров в диаметре в исходном состоянии.По словам самого объекта, его цель - вызывать чувство страха и/или ужаса у как можно большего количества людей.",
+          "url": "https://scpfoundation.net/scp-2006",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-2006/SCP-Ro-Man.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-015",
+          "title": "SCP-015 - Ужасный трубопровод",
+          "blurb": "Трубы, вероятно, растут, когда находятся вне наблюдения, пытаясь соединиться с близлежащими строениями через канализационную систему и подземные водопроводы.",
+          "url": "https://scpfoundation.net/scp-015",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-015/SCP-015New.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-3043",
+          "title": "SCP-3043 - Мёрфи Закон в деле, или Введите 3043, ЧТОБЫ СОВЕРШИТЬ РАСПРАВУ!",
+          "blurb": "SCP-3043 - печатная машинка Olympia Elite 1937 года.Две пули .44 калибра застряли в корпусе объекта.",
+          "url": "https://scpfoundation.net/scp-3043",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-3043/scp.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-014",
+          "title": "SCP-014 - Каменный человек",
+          "blurb": "В 1915 был помещен психиатрическую лечебницу Норвич в Коннектикуте с диагнозом \"паранойя\".",
+          "url": "https://scpfoundation.net/scp-014",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-014/scp-014-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-5904",
+          "title": "SCP-5904 - Работа с Недоперсоналом",
+          "blurb": "Экземпляры SCP-5904 должны находиться в третьем учреждении по хранению обильно воспроизведённых информационных носителей, расположенном на территории Зоны 43.",
+          "url": "https://scpfoundation.net/scp-5904",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-5904/Tape3.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-7311",
+          "title": "SCP-7311 - Досье недоразумения ",
+          "blurb": "{{> Вы были подключены к интерфейсу СИМУЛЯКР.}}",
+          "url": "https://scpfoundation.net/scp-7311",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

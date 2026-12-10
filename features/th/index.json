@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "มีสติปัญญา",
+      "introduction": "สำรวจหัวข้อ มีสติปัญญา และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-th-014",
+          "title": "นาย \"ว่างเปล่า\"",
+          "blurb": "SCP-014-TH เป็นตัวตนที่มีความผิดปกติที่เป็นมิตร ที่มักจะปรากฏให้เห็นในรูปร่างของมนุษย์ผู้ชายหรือผู้หญิงที่มีลักษณะปกติ ส…",
+          "url": "http://scp-th.wikidot.com/scp-014-th",
+          "imageUrl": "https://img2.pic.in.th/SCP-014-TH.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-th-072",
+          "title": "ผู้เฝ้าปราสาท",
+          "blurb": "SCP-072-TH เป็นกลุ่มของชุดเกราะอัศวินแบบเต็มตัวซึ่งลักษณะภายนอกนั้นสอดคล้องกับชุดเกราะที่ใช้งานในยุโรปช่วงคริสต์ศตวรรษที…",
+          "url": "http://scp-th.wikidot.com/scp-072-th",
+          "imageUrl": "https://scp-th.wdfiles.com/local--files/scp-072-th/scp-072-th-1.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-th-007",
+          "title": "หมาดำ",
+          "blurb": "SCP-007-TH ลักษณะเป็นหญิงชราที่ดูจากการเสื่อมสภาพของร่างกายคาดว่าตัวอย่างมีอายุก็ประมาณ 90 ปี หรือมากกว่านั้น1 ตัวอย่างม…",
+          "url": "http://scp-th.wikidot.com/scp-007-th",
+          "imageUrl": "https://img2.pic.in.th/007thpic.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-th-895",
+          "title": "ดวงดาวผู้เฝ้ามอง",
+          "blurb": "SCP-895-TH มีลักษณะเป็นดาวเคราะห์แก๊สขนาดใกล้เคียงและเหมือนกับดาวยูเรนัสอย่างมาก แต่ SCP-895-TH มีจุดสังเกตเป็นจุดสีเหลื…",
+          "url": "http://scp-th.wikidot.com/scp-895-th",
+          "imageUrl": "https://scp-th.wdfiles.com/local--files/scp-895-th/895TH.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-th-026",
+          "title": "นักผจญภัยตัวจิ๋ว",
+          "blurb": "SCP-026-TH เป็นแมงมุมกระโดด เพศเมีย ชื่อของเธอคือ \"มาเรีย\" ที่รู้กันว่ามักอยู่ตามออฟฟิชและโรงอาหารของไซต์-29a เพื่อหาเศษ…",
+          "url": "http://scp-th.wikidot.com/scp-026-th",
+          "imageUrl": "https://img2.pic.in.th/scp-026-th-1.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-th-666",
+          "title": "เทวาแห่งโลกันตร์",
+          "blurb": "SCP-666-TH มีรูปร่างคล้ายสิ่งมีชีวิต Homo sapiens เพศชายที่มีผมยาวสีดำ ดวงตาสีดำ ผิวสีขาวซีด รูปร่างสูง 190 เซนติเมตร มี…",
+          "url": "http://scp-th.wikidot.com/scp-666-th",
+          "imageUrl": "http://scp-th.wikidot.com/local--files/scp-666-th/scp666th.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-th-043",
+          "title": "มนุษย์ไอศครีม",
+          "blurb": "SCP-043-TH ดูเหมือนจะเป็นมนุษย์ที่ร่างกายเป็นไอศครีมวานิลา การตรวจสอบพบว่าผิวหนังของ SCP-043-TH จะผลิตของเหลวที่คล้ายไอศ…",
+          "url": "http://scp-th.wikidot.com/scp-043-th",
+          "imageUrl": "https://img2.pic.in.th/043th111.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-th-909",
+          "title": "ชิ้นงานมนุษย์จากโรงงานเซรามิก",
+          "blurb": "SCP-909-TH-1 เป็นโรงงานเซรามิกร้าง ประกอบด้วย 3 อาคาร 1 โรงเผา และ 1 โกดัง ตั้งอยู่ห่างจากตัวเมือง███████ ประมาณ 4 กม.",
+          "url": "http://scp-th.wikidot.com/scp-909-th",
+          "imageUrl": "https://scp-th.wdfiles.com/local--files/scp-909-th/909-1.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

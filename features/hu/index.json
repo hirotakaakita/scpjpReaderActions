@@ -272,6 +272,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Értelem",
+      "introduction": "Fedezze fel a(z) „Értelem” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-250",
+          "title": "Egy Allosaurus Nagy Része",
+          "blurb": "SCP-250 egy allosaurus élő, fosszilis csontváza (eredetileg Allosaurus fragilis-ként lett beazonosítva; azonban Dr █████…",
+          "url": "https://scp-hu.wikidot.com/scp-250",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-250/SCP-250.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-131",
+          "title": "A \"Szemgolyók\"",
+          "blurb": "SCP-131-A égett narancs színű, míg SCP-131-B mustársárga.",
+          "url": "https://scp-hu.wikidot.com/scp-131",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-131/131volgun.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-015",
+          "title": "Cső Rémálom",
+          "blurb": "A csövek megfigyelés hiányában növekednek, megpróbálva rákapcsolódni a környező épületekre azok vízvezeték- és csatornahálózatain keresztül.",
+          "url": "https://scp-hu.wikidot.com/scp-015",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-015/SCP-015New/medium.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-014",
+          "title": "A Beton Ember",
+          "blurb": "SCP-014 egy fehérbőrű férfi, az életkora körülbelül 30.Fekete hajjal, barna szemmel, illetve gömbölyű arccal rendelkezik.",
+          "url": "https://scp-hu.wikidot.com/scp-014",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-014/3241597616_e47326fc1a-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-043",
+          "title": "A Beatles",
+          "blurb": "Úgy tűnik, hogy SCP-043 a Beatles \"A Fehér Album\" bakelit másolata; közelebbről megvizsgálva azonban a lemezen nincsenek barázdák.Ennek ellenére a lemez az elejétől a végéig szól, függetlenül a tű kiindulási helyzetétől.",
+          "url": "https://scp-hu.wikidot.com/scp-043",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-043/whitealbum-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-035",
+          "title": "Megszálló Maszk",
+          "blurb": "SCP-035 egy fehér színű porcelán maszk ami egy komikus és egy tragikus arc között váltogat.Az összes ilyen felvételen, fényképen, videón, sőt még illusztráción is automatikusan megtörténik ez az esemény.",
+          "url": "https://scp-hu.wikidot.com/scp-035",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-035/scp--035--002-new.gif",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-372",
+          "title": "Peripheral Jumper",
+          "blurb": "SCP-372 egy ismeretlen fajtájú lény, körülbelül 2 méter hosszú a fejtől a farokig, súlya 45 kg.Hosszú, vékony testtel és 8 pár keskeny lábbal rendelkezik.",
+          "url": "https://scp-hu.wikidot.com/scp-372",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-372/4672099774_43981e976c.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-914",
+          "title": "Az Óramű",
+          "blurb": "SCP-914 egy nagy, több tonna súlyú, tizennyolc négyzetmétert elfoglaló óraműszerkezet.Csavarfejekből, övekből, csigákból, fogaskerekekből, rugókból és egyéb óraművekből áll.",
+          "url": "https://scp-hu.wikidot.com/scp-914",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-914/gears.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

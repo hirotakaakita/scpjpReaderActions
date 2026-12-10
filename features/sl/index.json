@@ -250,6 +250,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Inteligenca",
+      "introduction": "Raziščite temo »Inteligenca« in primerjajte podobnosti ter razlike med temi anomalijami.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-745",
+          "title": "Žarometi",
+          "blurb": "SCP-745 je dvonožni nočni plenilec.Glava je napihnjena vreča čiste kože, ki nima vidnih senzoričnih organov ali lobanje.",
+          "url": "https://scp-slovenija.wikidot.com/scp-745",
+          "imageUrl": "https://scp-slovenija.wdfiles.com/local--files/scp-745/745.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-043",
+          "title": "v \"Beatle\"",
+          "blurb": "Vendar pa se disk predvaja od začetka do konca, ne glede na začetno postavitev točke.",
+          "url": "https://scp-slovenija.wikidot.com/scp-043",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-043/whitealbum",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-131",
+          "title": "\"Očesni Stroki\"",
+          "blurb": "SCP-131-A je oranžne barve, SCP-131-B pa gorčična rumena.",
+          "url": "https://scp-slovenija.wikidot.com/scp-131",
+          "imageUrl": "https://scp-slovenija.wdfiles.com/local--files/scp-131/2689941721_73645ede38_m.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-015",
+          "title": "Nočna Mora Pipe",
+          "blurb": "Zdi se, da cevi rastejo, ko niso pod nadzorom, in se poskušajo povezati z bližnjimi strukturami prek kanalizacijskih sistemov in podzemnih vodovodnih napeljav.",
+          "url": "https://scp-slovenija.wikidot.com/scp-015",
+          "imageUrl": "https://scp-slovenija.wdfiles.com/local--resized-images/scp-015/SCP-015New/medium.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-005",
+          "title": "Passe-Partout",
+          "blurb": "Ključ so odkrili, ko ga je civilist uporabil za vdor v strogo varovani objekt.",
+          "url": "https://scp-slovenija.wikidot.com/scp-005",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-005/SCP-005.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-1002",
+          "title": "Pokojni",
+          "blurb": "SCP-1002 je abnormalna senca skupine šestih (6) predmetov, ki so trenutno v skrbništvu fundacije.Vsak od teh predmetov ima senco humanoidnega posameznika, oblečenega v policijsko uniformo.",
+          "url": "https://scp-slovenija.wikidot.com/scp-1002",
+          "imageUrl": "http://scpsandboxwiki.wdfiles.com/local--files/tanhony/scpdemiser.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-014",
+          "title": "Betonski Mož",
+          "blurb": "SCP-014 je Belec, star približno 30 let, s črnimi lasmi, rjavimi očmi in nekoliko okroglim obrazom.Azil se je zaprl leta 1937, bolnike pa so premestili v različne druge ustanove.",
+          "url": "https://scp-slovenija.wikidot.com/scp-014",
+          "imageUrl": "https://scp-slovenija.wdfiles.com/local--files/scp-014/3241597616_e47326fc1a.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-031",
+          "title": "Kaj je ljubezen?",
+          "blurb": "SCP-031 je amorfni organizem, z maso 75 kg.SCP-031 se lahko premika s hitrostjo 3 km/h in pusti sled olja, ko se premika.",
+          "url": "https://scp-slovenija.wikidot.com/scp-031",
+          "imageUrl": "https://scp-slovenija.wdfiles.com/local--files/scp-031/medium.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

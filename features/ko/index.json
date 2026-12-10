@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "지성",
+      "introduction": "「지성」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-ko-650",
+          "title": "세상에 존재하는 모든 죄와 불행을 막기 위한 사명",
+          "blurb": "SCP-650-KO는 임신 6개월 차 이상인 임산부의 꿈속에 나타나는 존재이다.SCP-650-KO의 특성상, 개체의 외형과 행동은 임산부들의 면담과 격리를 담당하는 기동특무부대 인원의 조우 기록에 의존하여 작성하였다.",
+          "url": "https://scpko.wikidot.com/scp-650-ko",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-650-ko/frog-2240764_960_720.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-ko-242",
+          "title": "대격변의 리벤트리",
+          "blurb": "작품 내의 묘사에 따르면 SCP-242-KO는 '아름다운 잿빛 눈과 생기 넘치는 갈색 머리카락의, 우아하고 사랑스러운 귀족'으로, 자신의 아버지가 가지고 있던 대공 작위를 물려받아 목가적인 분위기의 작은 나라, 리벤트리 공국Duchy of Riventry을 다스리는 인물이다.",
+          "url": "https://scpko.wikidot.com/scp-242-ko",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-242-ko/metalchain.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-7999",
+          "title": "별에서 만나요",
+          "blurb": "SCP-7999는 다음 상호 연관된 변칙존재들을 가리킨다.",
+          "url": "https://scpko.wikidot.com/scp-7999",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-7999/NestPortal.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-ko-934",
+          "title": "우리가 다시 만날 곳",
+          "blurb": "SCP-934-KO는 부산광역시 중구 남포동에 위치한 유라리 광장에서 일어나는 일련의 변칙 현상이다.SCP-934-KO는 다음의 조건을 갖춘 인원(SCP-934-KO-1)이 접근할 경우 발동된다.",
+          "url": "https://scpko.wikidot.com/scp-934-ko",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-934-ko/180621_%EC%98%81%EB%8F%84%EB%8C%80%EA%B5%90.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-6001",
+          "title": "아발론",
+          "blurb": "T Rutherford 수신: 당신 11:26PM (0분 전) 발신: tni.pcs.tig|naipsac.d#tni.pcs.tig|naipsac.d 제목: 중요함 미안, 늦은 시간인 건 알지만 누구한테든 말하고 싶어서.이 이야기를 할 사람이라면 세상에 너밖엔 없다고 생각했거든.",
+          "url": "https://scpko.wikidot.com/scp-6001",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6001/SCP-6000.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-ko-1207",
+          "title": "재단 SCP VS 백룸 엔티티: 죽음의 배틀로얄",
+          "blurb": "SCP-1207-KO는 인터넷상에 존재하는 변칙적 지능구조이다.SCP-1207-KO는 한국 인터넷에서 출현하며, 주로 계정 생성이 가능하고 사용자간 대화 및 게시물 이용이 권장되는 커뮤니티에서 발견된다.",
+          "url": "https://scpko.wikidot.com/scp-1207-ko",
+          "imageUrl": "http://scpko.wikidot.com/local--files/scp-1207-ko/blog11.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-ko-581",
+          "title": "가문의 뿌리",
+          "blurb": "SCP-581-KO는 지성, 또는 최소한 원시적인 자의식을 가진 변칙적 가문비나무(Picea jezoensis)이다.SCP-581-KO 주변에는 다수의 비변칙적 가문비나무들이 자라나 있으며, 전부 대상으로부터 최소 5m 이상 떨어져 있어 SCP-581-KO 주위에 풀밖에 자라지 않는 공터가 형성되어 있다.",
+          "url": "https://scpko.wikidot.com/scp-581-ko",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-581-ko/tree.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-914",
+          "title": "태엽장치",
+          "blurb": "SCP-914는 무게 수 톤, 넓이 18 평방미터에 달하는 거대한 태엽장치 기계로, 나사못, 벨트, 도르래, 톱니바퀴, 용수철과 기타 태엽장치로 이루어져 있다.이 기계는 믿을 수 없을 만큼 복잡하며, 8백만 개 이상의 움직이는 부분은 주석과 구리로 이루어져 있고 일부 목재와 직물 부분이 관찰된다.",
+          "url": "https://scpko.wikidot.com/scp-914",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-914/gears.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

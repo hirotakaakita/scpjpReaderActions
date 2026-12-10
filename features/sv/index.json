@@ -334,6 +334,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Intelligens",
+      "introduction": "Utforska temat Intelligens och jämför likheter och skillnader mellan dessa anomalier.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-015",
+          "title": "Rör-mardröm",
+          "blurb": "Rören tycks växa när de är oövervakade, och försöker ansluta till närliggande strukturer via avloppssystem och underjordisk rörarbete.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-015",
+          "imageUrl": "http://scp-nd.wikidot.com/local--files/sv:scp-015/SCP-015New.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-043",
+          "title": "Beatlen",
+          "blurb": "SCP-043 är en vinylkopia av \"The White Album\" av Beatles; Efter närmare granskning har dock posten inga spår.Trots detta kommer spelningen att spelas från början till slut oavsett startpositionen på nålen.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-043",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-043/whitealbum-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-250",
+          "title": "Större Delen av en Allosaurus",
+          "blurb": "Det består av 153 lösryckta ben och 14 gips- och glasfiberersättningar, hålls ihop och animeras av en okänd kraft.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-250",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-250/SCP-250.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-131",
+          "title": "\"Ögonkapslarna\"",
+          "blurb": "SCP-131-A är bränd orange till färgen medan SCP-131-B är senapsgul.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-131",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-131/131volgun.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-011",
+          "title": "Kännande Minnesstaty Från Inbördeskriget",
+          "blurb": "SCP-011 är en minnesstaty över inbördeskriget belägen i Woodstock, Vermont.Statyn föreställer en ung manlig soldat hållandes en musköt vid hans sida, och är huggen ur granit som brutits inom området.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-011",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-011/SCP011.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-085",
+          "title": "Handritad ''Cassy''",
+          "blurb": "SCP-085 är resultatet av ett experiment som utfördes mellan SCP-067 och SCP-914.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-085",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-085/scp085-03.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-014",
+          "title": "Betongmannen",
+          "blurb": "SCP-014 är en kaukasisk man, som verkar vara cirka 30 år gammal, med svart hår, bruna ögon och ett något rundaktigt ansikte.Mentalsjukhuset stängde år 1937, och patienterna flyttades till andra anläggningar.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-014",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-014/3241597616_e47326fc1a-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-035",
+          "title": "Possessiv Mask",
+          "blurb": "SCP-035 ser ut att vara en vit porslinskomedimask, även om den ibland förändras till tragedi.En mycket frätande och degenerativ viskös vätska sipprar ständigt ut från ögon- och munhålen på SCP-035.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-035",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-035/scp--035--002-new.gif",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Có tri giác",
+      "introduction": "Khám phá chủ đề «Có tri giác» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-7999",
+          "title": "Gặp Lại Tôi Giữa Những Vì Sao",
+          "blurb": "SCP-7999 là mã định danh được gán cho các dị thể có liên quan đến nhau theo như liệt kê dưới đây:",
+          "url": "https://scp-vn.wikidot.com/scp-7999",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-7999/NestPortal.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-6001",
+          "title": "Avalon",
+          "blurb": "Tôi vừa có một ngày tuyệt vời nhất trên đời.",
+          "url": "https://scp-vn.wikidot.com/scp-6001",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6001/SCP-6000.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-6996",
+          "title": "Xích Nguyệt Có Hú Không?",
+          "blurb": "SCP-6996 thể hiện khả năng khơi gợi những phản ứng cảm xúc mạnh đến dị thường ở các cá nhân quan sát nó.",
+          "url": "https://scp-vn.wikidot.com/scp-6996",
+          "imageUrl": "http://firedawnfolder.wikidot.com/local--files/dysadron-50/RED.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-2030",
+          "title": "CƯ Ờ I LÀ V UI",
+          "blurb": "SCP-2030 là một hiện tượng dị thường xuất hiện dưới dạng một chương trình TV dài tập.",
+          "url": "https://scp-vn.wikidot.com/scp-2030",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-2030/Laugh.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-8980",
+          "title": "Chứng sợ làm việc: Không Đáng Để Tâm",
+          "blurb": "SCP-8980 là Lillian MarleyLillian Marley là một Chuyên viên Quản thúc Cấp 3 hiện đang làm việc tại Tổ Chức SCP.",
+          "url": "https://scp-vn.wikidot.com/scp-8980",
+          "imageUrl": "https://scp-wiki.wikidot.com/local--files/scp-8980/femalescientist.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-4661",
+          "title": "Thành Phố Tội Lỗi",
+          "blurb": "Điều này dẫn tới sự suy yếu, và trong tùy trường hợp, sụp đổ hoàn toàn của cấu trúc thực tại tiêu chuẩn.",
+          "url": "https://scp-vn.wikidot.com/scp-4661",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-4661/mgm2.JPG",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-5761",
+          "title": "Khi Impostor Bị Sus II - Thời Khắc Ác Mộng",
+          "blurb": "SCP-5761 là Trạm Vũ trụ Quốc tế (ISS).",
+          "url": "https://scp-vn.wikidot.com/scp-5761",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-5761/scpstation.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-6456",
+          "title": "và đó là tất cả những gì cô ấy viết.",
+          "blurb": "SCP-6456 có thể sử dụng suy nghĩ và chuyển động cơ thể để điều khiển dòng chảy của nhiệt, khiến cho thực thể có khả năng tạo ra và điều khiển lửa một cách hiệu quả.",
+          "url": "https://scp-vn.wikidot.com/scp-6456",
+          "imageUrl": "https://i.imgur.com/co9RNDF_d.webp?maxwidth=760&fidelity",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

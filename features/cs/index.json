@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Vědomé",
+      "introduction": "Prozkoumejte téma „Vědomé“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-035",
+          "title": "Posesivní maska",
+          "blurb": "Pokud k této změně dojde, všechny existující vizuální záznamy, jako fotografie, video záznamy i ilustrace SCP-035 se automaticky změní, aby odpovídaly novému vzhledu.",
+          "url": "http://scp-cs.wikidot.com/scp-035",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-035/scp--035--002-new.gif",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-106",
+          "title": "Starý muž",
+          "blurb": "SCP-106 je postarší humanoid jež obvykle vypadá jako by procházel pokročilým stádiem rozkladu.Jeho vzhled se může lišit, ale \"hniloba\" je pozorovatelná ve všech formách.",
+          "url": "http://scp-cs.wikidot.com/scp-106",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-106/106emergenceklay.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-4966",
+          "title": "Tubbioca: Požírač Duší, Konzument Tajemství, Lord Mňaminek",
+          "blurb": "SCP-4966 je živé čtyřnohé stvoření z šedé látky.Všechny pokusy o propíchnutí nebo poškození této látky selhaly.",
+          "url": "http://scp-cs.wikidot.com/scp-4966",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-4966/tubbs.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-7785",
+          "title": "Pan Roztáhlý a pan Protáhlý",
+          "blurb": "Bledí, celí v černém.V dětské knížce poslouchali.",
+          "url": "http://scp-cs.wikidot.com/scp-7785",
+          "imageUrl": "https://scp-cs-sandbox-2.wdfiles.com/local--files/atlasova-underground-uschovna/ScratchedAnomBarTemplate2.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-4041",
+          "title": "Podvodníci tyranského královského ještěra",
+          "blurb": "SCP-4041 je fenomén, při kterém se objevuje anomální koordinované chování mezi různými druhy ptáků.Události SCP-4041 začínají jako obvyklá hejna ptáků.",
+          "url": "http://scp-cs.wikidot.com/scp-4041",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-4041/usurpers.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-990",
+          "title": "Snový muž",
+          "blurb": "Doposud nikdo ze zaměstnanců Nadace nepotkal SCP-990 ve skutečném světě; pokud odpovídá skutečné lidké bytosti, musí být nalezeno.",
+          "url": "http://scp-cs.wikidot.com/scp-990",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-990/scp990-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-7027",
+          "title": "A jako Anihilace",
+          "blurb": "Jedinci postižení SCP-7027 jsou označováni jako SCP-7027-1.",
+          "url": "http://scp-cs.wikidot.com/scp-7027",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-7027/KV77hvE.jpeg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-7023",
+          "title": "Poslední zbývající varianta",
+          "blurb": "SCP-7023 je neanomální, ovšem zdá se být jedinou zbývající variantou osoby obecně známé jako Julia Truanová.",
+          "url": "http://scp-cs.wikidot.com/scp-7023",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-7023/SCP__DoMDlogo_new.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

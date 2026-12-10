@@ -353,6 +353,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Zekâ",
+      "introduction": "“Zekâ” temasını keşfedin ve bu anomalilerin benzerliklerini ve farklarını karşılaştırın.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-035",
+          "title": "Ele Geçiren Maske",
+          "blurb": "SCP-035, beyaz porselenden oluşan, gülen tiyatro maskesidir.Oldukça aşındırıcı ve çürütücü viskoz bir sıvı, sürekli olarak SCP-035'in ağız ve göz deliklerinden sızar.",
+          "url": "https://scpvakfi.wikidot.com/scp-035",
+          "imageUrl": "https://scpvakfi.wdfiles.com/local--files/scp-035/scp--035--002-new.gif",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-914",
+          "title": "Saat Mekanizmaları",
+          "blurb": "İnanılmaz derecede karmaşık olup, çoğu teneke ve bakırdan oluşan sekiz milyondan fazla hareketli parça içermektedir, ayrıca odun ve deri parçalar da gözlemlenmiştir.",
+          "url": "https://scpvakfi.wikidot.com/scp-914",
+          "imageUrl": "https://scpvakfi.wdfiles.com/local--files/scp-914/gears.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-015",
+          "title": "Boru Kabusu",
+          "blurb": "Boruların gözlem altında değilken büyüdüğü ve yakındaki diğer yapıların kanalizasyon ve sıhhi tesisat yapılarına bağlanmaya çalıştığı görülmüştür.",
+          "url": "https://scpvakfi.wikidot.com/scp-015",
+          "imageUrl": "https://scpvakfi.wdfiles.com/local--resized-images/scp-015/SCP-015New/medium.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-011",
+          "title": "Duyarlı İç Savaş Anıt Heykeli",
+          "blurb": "SCP-011, Woodstock, Vermont'ta bulunan bir iç savaş anıt heykelidir.Heykel, yanında tüfek tutan genç bir erkek asker imajıdır.",
+          "url": "https://scpvakfi.wikidot.com/scp-011",
+          "imageUrl": "https://scpvakfi.wdfiles.com/local--resized-images/scp-011/SCP-011/medium.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-085",
+          "title": "Elle-Çizilmiş ''Cassy''",
+          "blurb": "SCP-085, SCP-067 ile SCP-914 arasında yapılan bir deneyin sonucunda ortaya çıkmıştır.Dr. [VERİ ÇIKARILDI], SCP-067 ile çizilen resimlerin SCP-914 üzerinde test edilmesini önermiştir.",
+          "url": "https://scpvakfi.wikidot.com/scp-085",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-085/scp085-03.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-131",
+          "title": "\"Göz Topları\"",
+          "blurb": "SCP-131-A turuncu renkte iken, SCP-131-B hardal sarısıdır.",
+          "url": "https://scpvakfi.wikidot.com/scp-131",
+          "imageUrl": "https://scpvakfi.wdfiles.com/local--files/scp-131/131volgun.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-122",
+          "title": "Artık Canavarlar Yok",
+          "blurb": "SCP-122 Kayan yıldız tasarımında bir çocuk gece lambasıdır.Güç beslemeli bir durumda olduğunda, SCP-122 14-20 lx arasında çıkar.",
+          "url": "https://scpvakfi.wikidot.com/scp-122",
+          "imageUrl": "https://scpvakfi.wdfiles.com/local--files/scp-122/122.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-043",
+          "title": "Beatle",
+          "blurb": "Buna rağmen, plak iğnenin başlangıç konumu fark etmeksizin başından sonuna dek sorunsuz bir şekilde oynatılmaktadır.",
+          "url": "https://scpvakfi.wikidot.com/scp-043",
+          "imageUrl": "https://scp-wiki.wikidot.com/local--files/scp-043/whitealbum-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

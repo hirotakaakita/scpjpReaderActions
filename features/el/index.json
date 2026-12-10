@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Νοημοσύνη",
+      "introduction": "Εξερευνήστε το θέμα «Νοημοσύνη» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-035",
+          "title": "Κτητικη μασκα",
+          "blurb": "Το SCP-035 φαίνεται να είναι μια μάσκα κωμωδίας λευκής πορσελάνης, αν και μερικές φορές θα αλλάξει σε τραγωδία.Ένα πολύ διαβρωτικό και ιξώδες υγρό διαρρέει συνεχώς από τις οπές των ματιων και του στόματος του SCP-035.",
+          "url": "https://scp-el.wikidot.com/scp-035",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-035/scp--035--002-new.gif",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-015",
+          "title": "Εφιάλτης Σωλήνων",
+          "blurb": "Οι σωλήνες φαίνονται να αναπτύσσονται όταν δεν βρίσκονται υπό παρατήρηση, προσπαθώντας να ενωθούν με κοντινά κτίρια μέσω συστημάτων υπονόμων και υπόγειων σωληνώσεων.",
+          "url": "https://scp-el.wikidot.com/scp-015",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-015/SCP-015New",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-914",
+          "title": "Τα μηχανικά",
+          "blurb": "Αποτελείται από βιδωτούς κινητήρες, ιμάντες, τροχαλίες, γρανάζια, ελατήρια και άλλους μηχανισμούς ρολογιού.",
+          "url": "https://scp-el.wikidot.com/scp-914",
+          "imageUrl": "https://scp-el.wdfiles.com/local--files/scp-914/SCP-914.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-131",
+          "title": "Τα \"Eye Pods\"",
+          "blurb": "Το SCP-131-A είναι ένα καμένο πορτοκαλί χρώμα ενώ το SCP-131-B είναι μουσταρδί κίτρινο.",
+          "url": "https://scp-el.wikidot.com/scp-131",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-131/131volgun.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-122",
+          "title": "Όχι Άλλα Τέρατα",
+          "blurb": "Το SCP-122 είναι ένα παιδικό φωτάκι νυχτός στο σχεδιασμό ενός στυλιζαρισμένου αστέριου.Όταν βρίσκεται σε κατάσταση τροφοδοσίας, το SCP-122 αφήνει μεταξύ 14-20 lx.",
+          "url": "https://scp-el.wikidot.com/scp-122",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-122/122-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-443",
+          "title": "Κηρομπογιές της σκέψης",
+          "blurb": "Το σετ είναι ένα μοντέλο (BS0366) που δημιουργήθηκε μεταξύ το 1997 και το 1999, αν και ο σειριακός αριθμός στη συσκευασία είναι εκτός γκάμα του προϊόντος.",
+          "url": "https://scp-el.wikidot.com/scp-443",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-443/443.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-881",
+          "title": "Μικροί άνθρωποι",
+          "blurb": "Το SCP-881 αποτελείται από 9891 περιπτώσεις, κάθε μία από τις οποίες αντιπροσωπεύει μέρος της πρώην ανθρώπινης, ζωικής και φυτικής ζωής των πόλεων ███████ και ████████, οι οποίες υπέστησαν χωρο-φυσική μεταμόρφωση κατά τ…",
+          "url": "https://scp-el.wikidot.com/scp-881",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-881/881.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-864",
+          "title": "Αποτελεσματική λεκάνη",
+          "blurb": "Οι λέξεις \"Made in China\" και \"Cherry Imperial Goff Applications\" αποτυπώνονται στο κάτω μέρος με μαύρο μελάνι.",
+          "url": "https://scp-el.wikidot.com/scp-864",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-864/864-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

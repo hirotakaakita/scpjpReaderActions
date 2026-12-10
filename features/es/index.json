@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Consciente",
+      "introduction": "Explora el tema «Consciente» y compara las semejanzas y diferencias de estas anomalías.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-es-234",
+          "title": "D. Marw, Investigador Privado",
+          "blurb": "SCP-ES-234 corresponde a una entidad ontogénica conceptual gestáltica3 de apariencia variable, que actualmente es percibida como un espécimen de gato domestico (Felis silvestris catus) adulto macho de aproximadamente 5 …",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-234",
+          "imageUrl": "http://lafundacionscp.wdfiles.com/local--files/scp-es-234/marw2.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-es-120",
+          "title": "Esta Enfermedad No Me Vencerá",
+          "blurb": "La inserción de su masa dentro del organismo del huésped (denominado como SCP-ES-120-1) se realiza a través de una probóscide extensible capaz de penetrar la piel.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-120",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-es-120/SCP-ES-120.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-es-199",
+          "title": "Instituto Para la Resolución de Tus Problemas de Normalidad",
+          "blurb": "SCP-ES-199 es la designación conjunta de SCP-ES-199-A, -B y -C.SCP-ES-199-A designa a un conjunto de puertas ubicadas en países que tienen por lengua oficial el español.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-199",
+          "imageUrl": "http://lafundacionscp.wdfiles.com/local--files/fragmento%3Ascp-es-199-1/castaneda.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-es-096",
+          "title": "¡A la Caza del Holandés!",
+          "blurb": "SCP-ES-096 es una embarcación autónoma y mutable de combate naval, operativa desde el s.XVII, cuyo aspecto siempre coincide con el de otro buque de guerra en actividad.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-096",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-es-096/SCP-ES-096.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-035",
+          "title": "Máscara Posesiva",
+          "blurb": "Un líquido viscoso altamente corrosivo y degenerativo gotea constantemente de los agujeros de los ojos y la boca de SCP-035.",
+          "url": "http://lafundacionscp.wikidot.com/scp-035",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-035/SCP-035.gif",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-es-264",
+          "title": "Cangrejo Amigable",
+          "blurb": "SCP-ES-264 es una entidad similar a una instancia del infraorden Brachyura de color azul.No se ha podido identificar a que clasificación taxonómica pertenece SCP-ES-264.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-264",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-es-264/ES-264.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-es-101",
+          "title": "No Adoraréis a Falsos Dioses",
+          "blurb": "Según registros históricos, el templo fue remodelado por el Arquitecto [CENSURADO] por petición de la Diócesis de León, a la que pertenecía.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-101",
+          "imageUrl": "http://lafundacionscp.wdfiles.com/local--files/scp-es-101/SCP-ES-101-1.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-6001",
+          "title": "Ávalon",
+          "blurb": "Acabo de tener el día más increíble de mi vida.",
+          "url": "http://lafundacionscp.wikidot.com/scp-6001",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-6001/SCP-6000-TRutherford-1.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

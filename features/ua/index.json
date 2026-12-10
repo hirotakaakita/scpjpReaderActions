@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Розумне",
+      "introduction": "Дослідіть тему «Розумне» та порівняйте спільні риси й відмінності цих аномалій.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-914",
+          "title": "Годинниковий механізм",
+          "blurb": "Об'єкт надзвичайно складний, містить близько восьми мільйонів рухомих деталей, здебільшого олов'яних чи мідних, хоча є й декілька дерев'яних або тканинних частин.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-914",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-914/gears.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-106",
+          "title": "Старий",
+          "blurb": "SCP-106 виглядає як гуманоїд, схожий на людину похилого віку з загальними ознаками гниття.Його вигляд може відрізнятись, але ознаки \"гниття\" спостерігаються в усіх випадках.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-106",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-106/106emergenceklay.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-2006",
+          "title": "Надто страшний",
+          "blurb": "SCP-2006 стверджує, ніби його мета полягає в тому, щоб викликати почуття страху та/або жаху у якомога більшої кількості людей.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-2006",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2006/SCP%20Ro-Man.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-035",
+          "title": "Маска одержимості",
+          "blurb": "SCP-035 виглядає як біла порцелянова маска коміка, хоча часом воно змінює вигляд на маску трагіка.З очних і ротового отворів SCP-035 постійно витікає в'язка рідина, що викликає сильну корозію і розкладання.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-035",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-035/scp--035--002-new.gif",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-085",
+          "title": "Намальована \"Кассі\"",
+          "blurb": "SCP-085 є результатом експерименту між SCP-067 і SCP-914.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-085",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-085/scp085-03.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-131",
+          "title": "Зінички",
+          "blurb": "SCP-131-A — темно-помаранчевого кольору, SCP-131-B — гірчично-жовтого.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-131",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-131/131volgun.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-2851",
+          "title": "Червоний",
+          "blurb": "Вражений суб'єкт буде чути голос (SCP-2851-1), який постійно буде звертатись до нього.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-2851",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2851/300px-Color_icon_red.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-005",
+          "title": "Відмикачка",
+          "blurb": "SCP-005 зовні нагадує прикрашений ключ, який за характеристиками не відрізняється від серійно випущених ключів приблизно 1920-х років.Він був виявлений при спробі цивільної особи проникнути на особливо захищений об'єкт.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-005",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-005/SCP-005.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

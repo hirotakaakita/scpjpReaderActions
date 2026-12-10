@@ -274,6 +274,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "彼らは何を考えているのか",
+      "introduction": "言葉を交わせても、理解し合えるとは限らない。異常存在の選択や振る舞いから、その思考をのぞいてみる。",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-jp-1970",
+          "title": "13",
+          "blurb": "SCP-1970-JPはクラスΔ霊体1で構成されており、通常の方法で観測することはできませんが物理的干渉を受け付けます。",
+          "url": "http://scp-jp.wikidot.com/scp-1970-jp",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-1970-jp/Apollo13_D.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-4001",
+          "title": "ざこざこ同位体♡短小半減期♡",
+          "blurb": "SCP-4001-JPは、放射線の研究施設である[削除済]研究所に存在するタブレット端末です。SCP-4001-JPの異常性により、同オブジェクトを当該施設の敷地内で移動させることは可能ですが、敷地外への移動は不可能です。",
+          "url": "http://scp-jp.wikidot.com/scp-4001-jp",
+          "imageUrl": "https://scp-jp-storage.wdfiles.com/local--files/file:6538508-234-gkhd/mesugakinew.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-510",
+          "title": "蚊取閃光",
+          "blurb": "SCP-510-JPは生物的及び機械的な発声器官が無いにも関わらず、明らかな会話能力を有しており、コミュニケーションを試みる際には日本語を使用します。",
+          "url": "http://scp-jp.wikidot.com/scp-510-jp",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-510-jp/%E8%9A%8A%E5%8F%96%E9%96%83%E5%85%89.gif",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-1340",
+          "title": "エンジンにヒビが入ってしまった車",
+          "blurb": "運転席ドアに貼り付けられている非異常性のステッカーを除いては、標準的な車両との差異はありません。",
+          "url": "http://scp-jp.wikidot.com/scp-1340-jp",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-1340-jp/c3.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-1646",
+          "title": "全ては夢の中で",
+          "blurb": "貴方には、当報告書を閲覧することが義務付けられています。しかし、これが現実の画家による、非常に曖昧化された記憶からの転写であることには留意すべきです。",
+          "url": "http://scp-jp.wikidot.com/scp-1646-jp",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-1646-jp/many_finned_sea_serpent.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-022",
+          "title": "すてきなせんせい",
+          "blurb": "SCP-022-JPは人型のオブジェクトで、頭部が書籍で構成されています。一方、文章や音声での会話、あるいは身振りだけの場合、特異性は発現しません。",
+          "url": "http://scp-jp.wikidot.com/scp-022-jp",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-022-jp/022jp.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-3355",
+          "title": "美容室、顕現。",
+          "blurb": "महात्मा1号店は蓮華の花弁にて経営されている美容室です。両界曼荼羅の具現化とも言える室内には洒い場や智慧光放射装置等の一般的な設備に加え、当店ならではの金剛杵ヘッドスパ施術室も完備しています。",
+          "url": "http://scp-jp.wikidot.com/scp-3355-jp",
+          "imageUrl": "https://scp-jp-storage.wikidot.com/local--files/file:7455630-20-018n/F3D29F4A-316A-47C0-9CDE-0882A8DDB2EC.jpeg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-2601",
+          "title": "わたしとやよいちゃんとみゆきちゃんと",
+          "blurb": "SCP-2601-JPはコクヨ社のキャンパスノートの、破られた1ページに存在する創作内構造の総称です。SCP-2601-JPはデフォルメされた女児の形式をとり、ページ内に限定された移動能力と明確な自意識を有しています。",
+          "url": "http://scp-jp.wikidot.com/scp-2601-jp",
+          "imageUrl": "https://scp-jp-storage.wdfiles.com/local--files/file%3A2419995-34-m18g/%E3%82%84%E3%82%88%E3%81%84%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E3%81%BF%E3%82%86%E3%81%8D%E3%81%A1%E3%82%83%E3%82%93ver2.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

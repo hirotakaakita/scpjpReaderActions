@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Świadomy",
+      "introduction": "Poznaj temat „Świadomy” i porównaj podobieństwa oraz różnice między tymi anomaliami.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-035",
+          "title": "Dzierżawcza maska",
+          "blurb": "W takim przypadku wszelkie uchwycenia wizualne obiektu również się zmienią, by móc poprawnie odzwierciedlać aktualny wygląd obiektu.",
+          "url": "http://scp-pl.wikidot.com/scp-035",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-035/scp--035--002-new.gif",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-914",
+          "title": "Mechanizmy",
+          "blurb": "Podmiot jest niesamowicie skomplikowany, składa się z ponad ośmiu milionów ruchomych części stworzonych głównie z miedzi i cyny, ale również zaobserwowano drewno i tkaniny.",
+          "url": "http://scp-pl.wikidot.com/scp-914",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-914/gears.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-2006",
+          "title": "Zbyt upiorny",
+          "blurb": "SCP-2006 jest anomalnym, sferycznym bytem, mającym około pięćdziesiąt (50) [cm] średnicy, gdy znajduje się w swoim naturalnym stanie.",
+          "url": "http://scp-pl.wikidot.com/scp-2006",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-2006/SCP%20Ro-Man.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-1762",
+          "title": "Gdzie podziały się smoki",
+          "blurb": "SCP-1762-1 to proste, kartonowe pudełko o wymiarach 32 cm x 20 cm x 26 cm.Odsunięcie pokrywy, podczas gdy SCP-1762 nie jest w trakcie wypuszczania, ukaże puste wnętrze.",
+          "url": "http://scp-pl.wikidot.com/scp-1762",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1762/New-Dragon.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-6001",
+          "title": "Avalon",
+          "blurb": "Miałem naprawdę niesamowity dzień.",
+          "url": "http://scp-pl.wikidot.com/scp-6001",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6001/SCP-6000.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-4335",
+          "title": "Naruszenie środowiska",
+          "blurb": "SCP-4335 ma właściwości anomalne, ale zachowuje się jak standardowa istota w grze.",
+          "url": "http://scp-pl.wikidot.com/scp-4335",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-4335/mine.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-990",
+          "title": "Człowiek ze snu",
+          "blurb": "Jak dotąd żaden z pracowników nie spotkał SCP-990 w świecie rzeczywistym; jeżeli obiektem jest prawdziwy człowiek, należy go dopiero znaleźć.",
+          "url": "http://scp-pl.wikidot.com/scp-990",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-990/scp990-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-2571",
+          "title": "Park Cragglewood",
+          "blurb": "Szacuje się, że SCP-2571 ma wpływ na 0,05% populacji na świecie; jednak najnowsze dane sugerują, że ta liczba może wzrastać.",
+          "url": "http://scp-pl.wikidot.com/scp-2571",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-2571/craggle.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "智能",
+      "introduction": "圍繞「智能」，對比這些異常的共同點與差異。",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-zh-647",
+          "title": "嘴砲老人",
+          "blurb": "SCP-ZH-647為一把T65型操作槍，全長99.08公分，空槍時淨重3.35公斤。由於SCP-ZH-647實際上並不具備自由移動的能力，且槍管中被焊有阻鐵而不能自槍膛發射彈藥，該項目當前被分級為Safe。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-zh-647",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/TwT65.JPG",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-zh-113",
+          "title": "抹殺事情的真相",
+          "blurb": "A型態：項目外觀為壟罩其船身的大霧，其面積多為7km*7km(視氣候情況而定)，這個時候任何衛星或偵測裝置都無法捕捉項目的座標。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-zh-113",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-zh-022",
+          "title": "最後一次航行",
+          "blurb": "項目的劍尖仍殘留血跡，由於年代久遠，血跡無法判斷來自何種生物。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-zh-022",
+          "imageUrl": "https://i.imgur.com/qtX0e5a.jpeg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-7999",
+          "title": "來星星間找我",
+          "blurb": "SCP-7999指的是以下互有關聯的異常：",
+          "url": "http://scp-zh-tr.wikidot.com/scp-7999",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-7999/NestPortal.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-zh-098",
+          "title": "「寧靜」",
+          "blurb": "您正在查詢的標題為：關注組織 在多個資料庫中發現符合該標題的文件 請選擇欲查詢的資料來源，或按此取消 dummy 繁中原創 主站翻譯 dummy 俄文分部 韓文分部 中國分部 法文分部 波蘭分部 西語分部 泰文分部 日文分部 德文分部 義語…",
+          "url": "http://scp-zh-tr.wikidot.com/scp-zh-098",
+          "imageUrl": "https://i.imgur.com/p2qFU7d.jpeg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-zh-057",
+          "title": "暴躁小行星",
+          "blurb": "部分天體學家認為SCP-ZH-057本身或之上存在某種自主意識，而這些紫外光則是感知性個體的溝通手段。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-zh-057",
+          "imageUrl": "https://live.staticflickr.com/1737/42075207904_8d8e44ceaa_b.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-zh-698",
+          "title": "女神玳米雅贊與奧摩奇亞海嘯",
+          "blurb": "您正在查詢的標題為：關注組織 在多個資料庫中發現符合該標題的文件 請選擇欲查詢的資料來源，或按此取消 dummy 繁中原創 主站翻譯 dummy 俄文分部 韓文分部 中國分部 法文分部 波蘭分部 西語分部 泰文分部 日文分部 德文分部 義語…",
+          "url": "http://scp-zh-tr.wikidot.com/scp-zh-698",
+          "imageUrl": "https://i.imgur.com/ctAawGW.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-zh-363",
+          "title": "躺平仙人掌",
+          "blurb": "SCP-ZH-363為一株觀賞用仙人掌（Mammillaria plumosa）。雖具溝通能力，項目極少主動與他人溝通，根據項目的說法，減少溝通的原因為「沒有必要而且很累」。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-zh-363",
+          "imageUrl": "https://live.staticflickr.com/65535/52956809271_a6e85068d1_c.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }

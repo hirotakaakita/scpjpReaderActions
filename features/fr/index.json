@@ -365,6 +365,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-005",
+      "themeId": "sentient",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": "Intelligent",
+      "introduction": "Explorez le thème « Intelligent » et comparez les points communs et les différences de ces anomalies.",
+      "coverImage": "features/images/weekly-005-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-035",
+          "title": "Masque possessif",
+          "blurb": "Un liquide visqueux, hautement corrosif et dégénératif, suinte constamment des orifices buccaux et oculaires de SCP-035.",
+          "url": "http://fondationscp.wikidot.com/scp-035",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-035/scp--035--002.gif",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-914",
+          "title": "Le Mécanisme d'horlogerie",
+          "blurb": "Il est extrêmement complexe, avec plus de huit millions de pièces mobiles composées essentiellement d'étain et de cuivre (du bois et du tissu ont été remarqués).",
+          "url": "http://fondationscp.wikidot.com/scp-914",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-914/gears.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-131",
+          "title": "Les \"Eye Pods\"",
+          "blurb": "SCP-131-A est de couleur orange brûlé tandis que SCP-131-B est de couleur jaune moutarde.",
+          "url": "http://fondationscp.wikidot.com/scp-131",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-131/131volgun.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-990",
+          "title": "Le Rêveur",
+          "blurb": "Jusqu'à ce jour, aucun membre de la Fondation n’a rencontré SCP-990 dans le monde réel ; s'il correspond à un homme ayant existé, nous ne l’avons pas encore découvert.",
+          "url": "http://fondationscp.wikidot.com/scp-990",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-990/scp990-new.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-079",
+          "title": "Vieille IA",
+          "blurb": "En 1981, son propriétaire, █████ ██████ (décédé), un étudiant en deuxième année à l'Université de ███, tenta de coder par lui même une Intelligence Artificielle.",
+          "url": "http://fondationscp.wikidot.com/scp-079",
+          "imageUrl": "https://raw.githubusercontent.com/FondationSCP/module-de-credit/main/img/blank.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-1893",
+          "title": "Le Conte du minotaure",
+          "blurb": "Vous consultez actuellement l'Itération B de la documentation pour cette entité.Pour voir une autre itération, rafraîchissez la page après soixante secondes.",
+          "url": "http://fondationscp.wikidot.com/scp-1893",
+          "imageUrl": "https://raw.githubusercontent.com/FondationSCP/module-de-credit/main/img/blank.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-085",
+          "title": "\"Cassy\" dessinée à la main",
+          "blurb": "SCP-085 est le résultat d’une expérience menée entre SCP-067 et SCP-914.",
+          "url": "http://fondationscp.wikidot.com/scp-085",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-085/scp085-03.png",
+          "sourceTags": [
+            "sentient"
+          ]
+        },
+        {
+          "itemId": "scp-series-2006",
+          "title": "Trop effrayant",
+          "blurb": "SCP-2006 déclare que son objectif est de causer des sensations de peur et/ou d'horreur chez le plus d'êtres humains possible.",
+          "url": "http://fondationscp.wikidot.com/scp-2006",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-2006/SCP%20Ro-Man.jpg",
+          "sourceTags": [
+            "sentient"
+          ]
+        }
+      ]
     }
   ]
 }
