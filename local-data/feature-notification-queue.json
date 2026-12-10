@@ -11,13 +11,8 @@
       ]
     },
     "en": {
-      "lastSentWindow": "2026-11-18",
-      "items": [
-        {
-          "itemId": "weekly-005",
-          "titleJP": "Sentient"
-        }
-      ]
+      "lastSentWindow": "2026-12-09",
+      "items": []
     },
     "cn": {
       "lastSentWindow": "2026-11-18",
@@ -209,5 +204,5 @@
       ]
     }
   },
-  "updatedAt": "2026-11-25T18:43:28.292Z"
+  "updatedAt": "2026-12-10T00:25:10.250Z"
 }
