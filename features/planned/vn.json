@@ -4584,11 +4584,11 @@
           ]
         },
         {
-          "itemId": "scp-series-2976",
-          "title": "THUỘC QUYỀN QUẢN LÝ NHÂN VIÊN",
-          "blurb": "Nhân viên Wiki Tổ Chức SCP cho rằng việc giữ các tác phẩm của tác giả này trên trang có thể đang tiếp tay cho các vi phạm của tác giả này trong tương lai.",
-          "url": "https://scp-vn.wikidot.com/scp-2976",
-          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/main/logo_250.png",
+          "itemId": "scp-series-5140",
+          "title": "EVEREST",
+          "blurb": "Hiện chưa rõ số lượng chính xác của các cá thể SCP-5140, nhưng ước tính dao động trong khoảng từ 100 đến dưới 200 cá thể tại thời điểm tài liệu này được soạn.",
+          "url": "https://scp-vn.wikidot.com/scp-5140",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-5140/mount.png",
           "sourceTags": [
             "infectious"
           ]
@@ -6678,11 +6678,10 @@
           ]
         },
         {
-          "itemId": "scp-series-2976",
-          "title": "THUỘC QUYỀN QUẢN LÝ NHÂN VIÊN",
-          "blurb": "Nhân viên Wiki Tổ Chức SCP cho rằng việc giữ các tác phẩm của tác giả này trên trang có thể đang tiếp tay cho các vi phạm của tác giả này trong tương lai.",
-          "url": "https://scp-vn.wikidot.com/scp-2976",
-          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/main/logo_250.png",
+          "itemId": "scp-series-718",
+          "title": "Nhãn Cầu",
+          "blurb": "SCP-718 là một con mắt có kích thước gần bằng một quả bóng chày.Phần thân của nó là một cuống dài, mỏng có bản chất là gân và mạch máu.",
+          "url": "https://scp-vn.wikidot.com/scp-718",
           "sourceTags": [
             "mind_affecting",
             "infectious"

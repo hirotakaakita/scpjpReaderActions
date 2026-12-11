@@ -5616,6 +5616,42 @@
     ]
   },
   {
+    "id": "amanecer",
+    "aliases": [
+      "amanecer"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "amao",
     "aliases": [
       "amao"
@@ -22545,6 +22581,42 @@
     "id": "classicon2025",
     "aliases": [
       "classicon2025"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "classless",
+    "aliases": [
+      "classless"
     ],
     "missing": [
       "ru",
@@ -111142,6 +111214,42 @@
     ]
   },
   {
+    "id": "somnilab",
+    "aliases": [
+      "somnilab"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "somut-olmayan",
     "aliases": [
       "somut-olmayan"
@@ -186889,6 +186997,42 @@
     ]
   },
   {
+    "id": "tag-561f620c3bb95bbbba760798",
+    "aliases": [
+      "zagrożenie-memetyczne"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "tag-562c1d93fd66e757594cc5fd",
     "aliases": [
       "schwer-zu-zerstörendes-reptil"
@@ -199360,6 +199504,42 @@
     "id": "tag-64378f1fd5436253103c883d",
     "aliases": [
       "2018连写竞赛"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "tag-64478a76ce94dda7b00c696c",
+    "aliases": [
+      "200-vn"
     ],
     "missing": [
       "ru",
@@ -294735,6 +294915,42 @@
     ]
   },
   {
+    "id": "tag-d0500fce87c5c1b4ad7cf2c7",
+    "aliases": [
+      "无等级"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "tag-d0571468ce95f90f15c27eba",
     "aliases": [
       "trên-đỉnh-golgotha"
@@ -309609,6 +309825,42 @@
     "id": "tag-e0ec10d5b461b672700cbd0d",
     "aliases": [
       "đặc-vụ-laferrier"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "tag-e0fb1fb2b7ee588f0c42f162",
+    "aliases": [
+      "kiến-trúc"
     ],
     "missing": [
       "ru",
@@ -330990,6 +331242,42 @@
     ]
   },
   {
+    "id": "tag-fa340b879e0826009c91bcff",
+    "aliases": [
+      "挿絵添付"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "tag-fa474cc7427ff6768e4cee63",
     "aliases": [
       "takı"
@@ -349758,9 +350046,9 @@
     ]
   },
   {
-    "id": "tag-64478a76ce94dda7b00c696c",
+    "id": "tag-19d223f59168162294fc10bd",
     "aliases": [
-      "200-vn"
+      "beşist"
     ],
     "missing": [
       "ru",
@@ -349794,9 +350082,9 @@
     ]
   },
   {
-    "id": "amanecer",
+    "id": "tag-425b67f375217f016f732ba7",
     "aliases": [
-      "amanecer"
+      "dinî"
     ],
     "missing": [
       "ru",
@@ -349830,9 +350118,9 @@
     ]
   },
   {
-    "id": "classless",
+    "id": "tag-d822133c0086fa81a0a15340",
     "aliases": [
-      "classless"
+      "ektoentropní"
     ],
     "missing": [
       "ru",
@@ -349866,9 +350154,9 @@
     ]
   },
   {
-    "id": "tag-e0fb1fb2b7ee588f0c42f162",
+    "id": "fantasty",
     "aliases": [
-      "kiến-trúc"
+      "fantasty"
     ],
     "missing": [
       "ru",
@@ -349902,9 +350190,9 @@
     ]
   },
   {
-    "id": "somnilab",
+    "id": "fobiacon-2026",
     "aliases": [
-      "somnilab"
+      "fobiacon-2026"
     ],
     "missing": [
       "ru",
@@ -349938,9 +350226,44 @@
     ]
   },
   {
-    "id": "tag-561f620c3bb95bbbba760798",
+    "id": "tag-dc505daaf36b8617c1bf0bfb",
     "aliases": [
-      "zagrożenie-memetyczne"
+      "библиотека:наследие"
+    ],
+    "missing": [
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "tag-47c40b9dfdb53324700404f8",
+    "aliases": [
+      "โรมานซ์"
     ],
     "missing": [
       "ru",
@@ -349974,9 +350297,9 @@
     ]
   },
   {
-    "id": "tag-fa340b879e0826009c91bcff",
+    "id": "tag-01312b56c9f11d1c9c806539",
     "aliases": [
-      "挿絵添付"
+      "东萨莫色雷斯伊斯兰共和国"
     ],
     "missing": [
       "ru",
@@ -350010,9 +350333,81 @@
     ]
   },
   {
-    "id": "tag-d0500fce87c5c1b4ad7cf2c7",
+    "id": "tag-6790b5acabc0624f513135f1",
     "aliases": [
-      "无等级"
+      "千喉之兽"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "tag-ff4ca0db760e02279e9f25f3",
+    "aliases": [
+      "情報科学"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "tag-f86bf332898f7f63f866779c",
+    "aliases": [
+      "符号学"
     ],
     "missing": [
       "ru",

@@ -8197,6 +8197,12 @@
       ],
       "labels": {}
     },
+    "fantasty": {
+      "aliases": [
+        "fantasty"
+      ],
+      "labels": {}
+    },
     "fantasy": {
       "aliases": [
         "fantasy"
@@ -8470,6 +8476,12 @@
     "flower-heaven": {
       "aliases": [
         "flower-heaven"
+      ],
+      "labels": {}
+    },
+    "fobiacon-2026": {
+      "aliases": [
+        "fobiacon-2026"
       ],
       "labels": {}
     },
@@ -19613,6 +19625,12 @@
       ],
       "labels": {}
     },
+    "tag-01312b56c9f11d1c9c806539": {
+      "aliases": [
+        "东萨莫色雷斯伊斯兰共和国"
+      ],
+      "labels": {}
+    },
     "tag-01324e540d059cfc7acd971b": {
       "aliases": [
         "睡眠"
@@ -22966,6 +22984,12 @@
     "tag-19c2a2cab16aa0fea2e46bf1": {
       "aliases": [
         "очі"
+      ],
+      "labels": {}
+    },
+    "tag-19d223f59168162294fc10bd": {
+      "aliases": [
+        "beşist"
       ],
       "labels": {}
     },
@@ -28753,6 +28777,12 @@
       ],
       "labels": {}
     },
+    "tag-425b67f375217f016f732ba7": {
+      "aliases": [
+        "dinî"
+      ],
+      "labels": {}
+    },
     "tag-42708a7b536aee40f0702404": {
       "aliases": [
         "“神”"
@@ -29454,6 +29484,12 @@
     "tag-47c3f9bc1df1e2b8ea98406a": {
       "aliases": [
         "羞涩的人"
+      ],
+      "labels": {}
+    },
+    "tag-47c40b9dfdb53324700404f8": {
+      "aliases": [
+        "โรมานซ์"
       ],
       "labels": {}
     },
@@ -34366,6 +34402,12 @@
     "tag-678fe8acb3ac5f2ded050068": {
       "aliases": [
         "그레이엄-이사관"
+      ],
+      "labels": {}
+    },
+    "tag-6790b5acabc0624f513135f1": {
+      "aliases": [
+        "千喉之兽"
       ],
       "labels": {}
     },
@@ -51419,6 +51461,12 @@
       ],
       "labels": {}
     },
+    "tag-d822133c0086fa81a0a15340": {
+      "aliases": [
+        "ektoentropní"
+      ],
+      "labels": {}
+    },
     "tag-d825a9bc37505846d18b7e07": {
       "aliases": [
         "基金会4k"
@@ -52001,6 +52049,14 @@
       ],
       "labels": {
         "ru": "класс:кетер"
+      }
+    },
+    "tag-dc505daaf36b8617c1bf0bfb": {
+      "aliases": [
+        "библиотека:наследие"
+      ],
+      "labels": {
+        "ru": "библиотека:наследие"
       }
     },
     "tag-dc551fe868b33268b9643379": {
@@ -56109,6 +56165,12 @@
       ],
       "labels": {}
     },
+    "tag-f86bf332898f7f63f866779c": {
+      "aliases": [
+        "符号学"
+      ],
+      "labels": {}
+    },
     "tag-f88c8cf9c09f98c187dbc63d": {
       "aliases": [
         "ゲーマーズアゲインストウィード"
@@ -57084,6 +57146,12 @@
       "labels": {
         "ru": "свойство:вирус_прион"
       }
+    },
+    "tag-ff4ca0db760e02279e9f25f3": {
+      "aliases": [
+        "情報科学"
+      ],
+      "labels": {}
     },
     "tag-ff6c1b314e141157f576a6ae": {
       "aliases": [
