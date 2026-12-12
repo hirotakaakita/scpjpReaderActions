@@ -489,10 +489,6 @@
           "titleJP": "YOU'VE GO- YOU'VE GOT MAIL!"
         },
         {
-          "itemId": "scp-series-9526",
-          "titleJP": "[ACCESS DENIED]"
-        },
-        {
           "itemId": "scp-series-9534",
           "titleJP": "The Mirror Witch"
         },
@@ -906,10 +902,6 @@
           "titleJP": "国际跨性别现身日：打倒King"
         },
         {
-          "itemId": "scp-series-cn-4191",
-          "titleJP": "挣鹅心，又名鹅妈妈废冀背"
-        },
-        {
           "itemId": "scp-series-cn-4339",
           "titleJP": "[依据收容协议CN - 4339已编辑]"
         },
@@ -976,10 +968,6 @@
         {
           "itemId": "scp-series-cn-4850",
           "titleJP": "向火而生"
-        },
-        {
-          "itemId": "scp-series-cn-4918",
-          "titleJP": "停滞Standstill、候选人Candidate与花瓣物理学Petal Physics"
         }
       ],
       "lastSentWindow": "2026-11-15"
