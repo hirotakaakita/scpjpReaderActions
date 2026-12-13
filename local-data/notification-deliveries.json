@@ -2928,6 +2928,20 @@
       "startedAt": "2026-12-13T19:53:27.227Z",
       "messageName": "projects/scpjp-reader/messages/-8203496434072861342",
       "sentAt": "2026-12-13T19:53:30.443Z"
+    },
+    {
+      "id": "pig/2026-12-12",
+      "lang": "pig",
+      "window": "2026-12-12",
+      "items": [
+        {
+          "itemId": "scp-series-eo-416",
+          "titleJP": "SCP-EO-416"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-13T19:53:27.227Z"
     }
   ]
 }
