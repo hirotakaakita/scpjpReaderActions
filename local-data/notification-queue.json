@@ -1790,13 +1790,8 @@
       "lastSentWindow": null
     },
     "pig": {
-      "items": [
-        {
-          "itemId": "scp-series-eo-416",
-          "titleJP": "SCP-EO-416"
-        }
-      ],
-      "lastSentWindow": null
+      "items": [],
+      "lastSentWindow": "2026-12-12"
     },
     "ro": {
       "items": [],
