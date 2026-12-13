@@ -2900,6 +2900,32 @@
       "startedAt": "2026-12-05T22:37:57.798Z",
       "messageName": "projects/scpjp-reader/messages/-8977967519828554979",
       "sentAt": "2026-12-05T22:38:02.309Z"
+    },
+    {
+      "id": "int/2026-12-12",
+      "lang": "int",
+      "window": "2026-12-12",
+      "items": [
+        {
+          "itemId": "scp-series-kz-001",
+          "titleJP": "SCP-001-KZ"
+        },
+        {
+          "itemId": "scp-series-tl-067",
+          "titleJP": "SCP-067-TL"
+        },
+        {
+          "itemId": "scp-series-tl-547",
+          "titleJP": "SCP-547-TL: The Spectator"
+        },
+        {
+          "itemId": "scp-series-eo-416",
+          "titleJP": "SCP-EO-416"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-13T19:53:27.227Z"
     }
   ]
 }
