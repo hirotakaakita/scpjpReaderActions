@@ -480,6 +480,20 @@
       "startedAt": "2026-12-16T11:04:58.312Z",
       "messageName": "projects/scpjp-reader/messages/6150125380956724269",
       "sentAt": "2026-12-16T11:05:00.656Z"
+    },
+    {
+      "id": "zh-tr/2026-12-16",
+      "lang": "zh-tr",
+      "window": "2026-12-16",
+      "items": [
+        {
+          "itemId": "weekly-006",
+          "titleJP": "精神影響 × 生物"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-16T11:04:58.312Z"
     }
   ]
 }
