@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Geistesbeeinflussend × Biologisch",
+      "introduction": "Entdecke das Thema „Geistesbeeinflussend × Biologisch“ und vergleiche Gemeinsamkeiten und Unterschiede dieser Anomalien.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-003",
+          "title": "Biologisches Motherboard",
+          "blurb": "SCP-003 besteht aus zwei zusammengehörigen Komponenten verschiedener Herkunft, die als SCP-003-1 und SCP-003-2 bezeichnet werden.SCP-003-1 scheint aus Chitin, Haar und Nägeln unbekannter Herkunft zu bestehen.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-003",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-610",
+          "title": "Das hassende Fleisch",
+          "blurb": "Erste Berichte von SCP-610 kamen direkt von der russischen Regierung über verschlüsselte Leitungen.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-610",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-610/610-new.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-020",
+          "title": "Unsichtbarer Schimmel",
+          "blurb": "SCP-020 ist ein sich schnell ausbreitender pilzähnlicher Organismus, welcher die Fähigkeit besitzt, die Sinne und das Verhalten von Lebewesen, einschließlich Menschen, zu beeinflussen.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-020",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-020/scp020.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-042",
+          "title": "Ein ehemals geflügeltes Pferd",
+          "blurb": "SCP-042 ist ein Tier, welches vermutlich der Gattung Equus angehört.Sein Fell ist weiß mit einigen kleinen braunen Flecken.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-042",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-042/SCP-042-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-220",
+          "title": "Beider Gäste",
+          "blurb": "Es ist ungewiss, ob SCP-220 von einer psychischen Störung betroffen ist oder bewusst die Rolle von zwei Personen spielt.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-220",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-220/oldcouple%20%281%29-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1875",
+          "title": "Antiker Schachcomputer",
+          "blurb": "Ein stählerner Schachtisch, 72 x 72 x 64 cm, mit einem Acht-mal-acht-Standardraster aus 64 karierten Quadraten auf seiner Oberfläche.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-1875",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1875/1875-3.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-9926",
+          "title": "l'Ortolan",
+          "blurb": "SCP-9926 sind ein Stamm von Perlen mit anomalen psychoaktiven Eigenschaften.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-9926",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Two_halved_river_pearls%2C_natural_freshwater_pearls_on_lapis_lazuli.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3180",
+          "title": "Der Liebe nicht fremd",
+          "blurb": "SCP-3180 ist eine Unterart von Oryctolagus Cuniculus, beheimatet in Chatanooga Valley, Georgia.Mit Ausnahme dieses anomalen Effekts ist SCP-3180 mit dem gewöhnlichen Kaninchen identisch.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-3180",
+          "imageUrl": "https://i.imgur.com/s8yeGLj.jpg]",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

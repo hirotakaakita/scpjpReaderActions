@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "ส่งผลต่อจิตใจ × ชีวภาพ",
+      "introduction": "สำรวจหัวข้อ ส่งผลต่อจิตใจ × ชีวภาพ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-th-027",
+          "title": "สวรรค์น้ำผึ้ง",
+          "blurb": "SCP-027-TH เป็นรังผึ้งที่เป็นสีน้ำตาลที่มีขนาดใหญ่กว่ารังผึ้งที่พบเห็นตามธรรมชาติ รูปลักษณ์ภายนอกของ SCP-027-TH จะต่างจา…",
+          "url": "http://scp-th.wikidot.com/scp-027-th",
+          "imageUrl": "https://img1.pic.in.th/images/027-th.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-003",
+          "title": "เมนบอร์ดชีวภาพ",
+          "blurb": "SCP-003 ประกอบไปด้วยองค์ประกอบสองส่วนที่มีต้นกำเนิดต่างกัน คือ SCP-003-1 และ SCP-003-2 SCP-003-1 ดูเหมือนจะประกอบไปด้วยไ…",
+          "url": "http://scp-th.wikidot.com/scp-003",
+          "imageUrl": "https://scp-wiki.wikidot.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-020",
+          "title": "ราที่มองไม่เห็น",
+          "blurb": "SCP-020 เป็นสิ่งมีชีวิตแบบเห็ดราซึ่งแพร่กระจายได้อย่างรวดเร็วและสามารถส่งผลกระทบกับสัมผัสและพฤติกรรมของสัตว์รวมทั้งมนุษย…",
+          "url": "http://scp-th.wikidot.com/scp-020",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-020/scp020.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1387",
+          "title": "สายการบินนางนวลยักษ์",
+          "blurb": "SCP-1387 เป็นสัตว์จำพวกนกที่มีขนาดใหญ่มากซึ่งมีลักษณะเหมือนกับนกนางนวล วาดความนาวได้ประมาณ 20 เมตร โดยส่วนปีกนั้นแผ่ออกได้กว้างประมาณ 25 เมตร SCP-1387 นั้นไม่มีหัวใจ ระบบทางเดินหายใจ หรือระบบย่อยอาหาร ในตัวของมันนั้นเป็…",
+          "url": "http://scp-th.wikidot.com/scp-1387",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1387/index.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-042",
+          "title": "อดีตม้ามีปีก",
+          "blurb": "SCP-042 เป็นสัตว์ที่เชื่อว่าเป็นสมาชิกของสกุล Equus ขนของมันมีสีขาวและมีจุดสีน้ำตาลเล็กๆ ความสูงขณะยืนยู่ที่ 183 ซม. (18…",
+          "url": "http://scp-th.wikidot.com/scp-042",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-042/SCP-042-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-718",
+          "title": "ลูกตา",
+          "blurb": "SCP-718 เป็นลูกตา ขนาดประมาณลูกเบสบอล มันตั้งอยู่บนก้านยาวที่ประกอบจากเส้นเอ็นและเส้นเลือด มันสูง 1.22 เมตรและดูเหมือนจะ…",
+          "url": "http://scp-th.wikidot.com/scp-718",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-718/Bloodshotka1.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "เด็กผู้หญิง",
+          "blurb": "SCP-053 นั้นมีลักษณะเป็นเด็กหญิงอายุสามขวบ เธอพูดด้วยศัพท์ง่ายๆได้และมีพัฒนาการที่สูงกว่าปกติเล็กน้อย เป็นเด็กดีและไม่ค่…",
+          "url": "http://scp-th.wikidot.com/scp-053",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3565",
+          "title": "ทารกเนื้อสด",
+          "blurb": "ภาพระยะใกล้ของตัวอย่างจาก SCP-3565 หมายเลข #: SCP-3565 ระดับวัตถุ: Euclid มาตรการกักกันพิเศษ: ให้เก็บ SCP-3565 ไว้ในห้อง…",
+          "url": "http://scp-th.wikidot.com/scp-3565",
+          "imageUrl": "https://scp-th.wdfiles.com/local--resized-images/scp-3565/meat1/medium.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Воздействие на разум × Биологическое",
+      "introduction": "Изучите тему «Воздействие на разум × Биологическое» и сравните общие черты и различия этих аномалий.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-020",
+          "title": "SCP-020 - Незримая плесень",
+          "blurb": "Образцы объекта проявляют эффект неизвестного рода, делающий их невидимыми для непосредственного наблюдателя, в том числе при применении последним микроскопа.",
+          "url": "https://scpfoundation.net/scp-020",
+          "imageUrl": "http://scpfoundation.net/local--files/scp-020/scp-020.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-610",
+          "title": "SCP-610 - Ненавидящая плоть",
+          "blurb": "Первые сообщения об SCP-610 были получены от русского правительства через секретные каналы связи.",
+          "url": "https://scpfoundation.net/scp-610",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-610/610-new.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-6659",
+          "title": "SCP-6659 - МЕТАГНОСТИКА",
+          "blurb": "Соответствующий уровень допуска был временно понижен с УРОВНЯ 5: СОВЕРШЕННО СЕКРЕТНО до УРОВНЯ 4: СЕКРЕТНО .",
+          "url": "https://scpfoundation.net/scp-6659",
+          "imageUrl": "https://files.scpfoundation.net/local--files/scp-6659/Dei-4.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5917",
+          "title": "SCP-5917 - Карта Мультивселенной",
+          "blurb": "SCP-5917 - это общее обозначение двух объектов, обнаруженных на Лос-Фараллоновых островах.Считается, что оба объекта связаны с СО-5917.",
+          "url": "https://scpfoundation.net/scp-5917",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-5917/scroll.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-6739",
+          "title": "SCP-6739 - Отсутствие… Чего-то?",
+          "blurb": "SCP-6739 -- обозначение, присвоенное очевидному конкретному невидимому отсутствию в коллективной человеческой ноосфереfo…",
+          "url": "https://scpfoundation.net/scp-6739",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-6739/corner.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-081",
+          "title": "SCP-081 - Вирус самовозгорания",
+          "blurb": "SCP-081 - это заразный вирус, который является мутацией вируса ███████, но с █ сегментами в его РНК вместо █.Вирус заражает людей, но может распространяться крысами, которые являются пассивными носителями.",
+          "url": "https://scpfoundation.net/scp-081",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-081/scp081.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3133",
+          "title": "SCP-3133 - Сообщение для О5-05",
+          "blurb": "SCP-3133 – это компьютерная программа, разработанная д-ром Сиксом, с целью [УДАЛЕНО 3133/B].SCP-3133 обрела разум и способна создавать сильнодействующие когнитивные угрозы; по этой причине, у терминала нет экрана.",
+          "url": "https://scpfoundation.net/scp-3133",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-3133/Trolley_problem.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-352",
+          "title": "SCP-352 - «Баба-Яга»",
+          "blurb": "SCP-352 представляет собой очень старую, истощенную женщину неопределенного возраста и расы.SCP-352 говорит на старославянском языке, но с акцентом и диалектом, которые делают речь труднопереводимой.",
+          "url": "https://scpfoundation.net/scp-352",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-352/SCP-352.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

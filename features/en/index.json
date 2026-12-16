@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Mind-affecting × Biological",
+      "introduction": "Explore Mind-affecting × Biological: compare what these SCPs have in common and how their anomalies differ.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-610",
+          "title": "The Flesh that Hates",
+          "blurb": "A small military contingent was dispatched to the area and quickly withdrew at which point The Foundation was contacted to investigate.",
+          "url": "https://scp-wiki.wikidot.com/scp-610",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-610/610-new.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-003",
+          "title": "Biological Motherboard",
+          "blurb": "SCP-003-1 appears to be composed of chitin, hair, and nails of unknown biology, arranged in a configuration similar to that of a computer motherboard.",
+          "url": "https://scp-wiki.wikidot.com/scp-003",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1875",
+          "title": "Antique Chess Computer",
+          "blurb": "A steel chessboard table, 72 x 72 x 64 cm, with a standard eight-by-eight grid of 64 checkered squares painted on its surface.",
+          "url": "https://scp-wiki.wikidot.com/scp-1875",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1875/1875-3.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5005",
+          "title": "Lamplight",
+          "blurb": "Consequently, it is the most remote settlement created by a sentient creature and the most remote matter in existence.",
+          "url": "https://scp-wiki.wikidot.com/scp-5005",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-5005/lamplight1.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-020",
+          "title": "Unseen Mold",
+          "blurb": "SCP-020 is a fast-spreading fungal organism that is capable of affecting the senses and behavior of living creatures, including humans.",
+          "url": "https://scp-wiki.wikidot.com/scp-020",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-020/scp020.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3512",
+          "title": "The More You Know",
+          "blurb": "SCP-3512 is a phenomenon which leads to significant changes in the personality and psychological stability of certain women between the ages of 18 and 40.",
+          "url": "https://scp-wiki.wikidot.com/scp-3512",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3512/Sagrada3.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1659",
+          "title": "Directorate K",
+          "blurb": "SCP-1659 is a quasi-governmental organization transcending all known political boundaries and divisions.",
+          "url": "https://scp-wiki.wikidot.com/scp-1659",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1659/orgchart.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-6659",
+          "title": "METAGNOSTIC",
+          "blurb": "SCP-6659 is a Foundation-designed eigenweapon developed for the neutralization of hostile deific entities..Deicidium-class anomalies are employed by the Foundation in the decommissioning of other Anomalous phenomena.",
+          "url": "https://scp-wiki.wikidot.com/scp-6659",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6659/Flip.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

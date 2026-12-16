@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "精神影响 × 生物",
+      "introduction": "围绕“精神影响 × 生物”，对比这些异常的共同点与差异。",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-5005",
+          "title": "长夜孤灯",
+          "blurb": "SCP-5005位于多元宇宙域中现实原点以东3449维浪处，距离物质通常可永久存在之处87维浪，是目前已知最遥远的有知觉生物聚居地，也是现存已知最遥远的物质。SCP-5005-1为一个悬挂在SCP-5005上方的大型生物机械灯笼。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-5005",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-5005/lamplight1.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5411",
+          "title": "被诅咒的牧人",
+          "blurb": "SCP-5411是一个人形实体，拥有几种已被记录的异常特性和一个部落巫医的外貌。SCP-5411的异常特性包括传送、无形性、动物语言zoolingualism3、植物促动florakinesis和心灵促动psychokinesis。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-5411",
+          "imageUrl": "http://www.scpwiki.com/local--files/scp-5411/ban",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1131",
+          "title": "奥斯卡蚊",
+          "blurb": "SCP-1131是脉毛蚊属下的一种蚊类，外表上与正常蚊类相同。SCP-1131个体有一定的体型范围，平均约长8mm长，重约1.7mg。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-1131",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1131/1131-1.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5478",
+          "title": "印第安纳州，马克海文",
+          "blurb": "SCP-5478是封闭的马克海文市，一个位于印第安纳州中部的隔离社区。SCP-5478的内部主要由镇中心喷泉周围的相同住房单元组成，外围的周边有几家商店和办公室。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-5478",
+          "imageUrl": "http://scp-sandbox-3.wdfiles.com/local--files/collab%3Amarkhaven/IMG_20200921_002945.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-8972",
+          "title": "蛋人",
+          "blurb": "观察者可以轻易回想起涉及SCP-8972内心、或是存在于其中的一切信息；此外，他们也可以“模拟”出SCP-8972在假设情形下会作出何种反应。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-8972",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8972/catcher.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1387",
+          "title": "大海鸥航班",
+          "blurb": "SCP-1387是一巨型鸟类生物，外观类似海鸥，身长20米，翼展25米。SCP-1387没有心脏、循环系统或消化系统，其体腔内是一类似客机机舱的空间。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-1387",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1387/index.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3103",
+          "title": "复仇之翼",
+          "blurb": "当一个人和SCP-3103的距离在5米以内（这种情况只会发生在该个体和SCP-3103处于同一房间内），它会表现出典型的非异常棕榈凤头鹦鹉的遇险行为（大声尖叫，飘忽不定地飞来飞去）。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-3103",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-3103/PalmCockatoo",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-220",
+          "title": "二人相伴",
+          "blurb": "SCP-220是一位讲英语的混血男性人类，在2012年5月15日时的年龄为76岁。目前不清楚SCP-220这样做是受到了精神紊乱的影响，还是他故意一人分饰两角。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-220",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-220/oldcouple%20%281%29-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -424,6 +424,81 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Sinnespåverkan × Biologi",
+      "introduction": "Utforska temat Sinnespåverkan × Biologi och jämför likheter och skillnader mellan dessa anomalier.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-003",
+          "title": "Biologiskt Moderkort",
+          "blurb": "SCP-003-1 verkar vara sammansatt av kitin, hår och naglar av okänd biologi, arrangerade i en konfiguration som liknar en dator-moderkort.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-003",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-081",
+          "title": "Spontan Förbränningsvirus",
+          "blurb": "SCP-081 är ett smittsamt virus som verkar vara en muterad version av ███████-viruset, men med █-segment i sitt RNA istället för █.Viruset är människospecifikt, men sprids av råttor som agerar som passiva bärare.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-081",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-081/scp081.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-020",
+          "title": "Osedd Mögel",
+          "blurb": "SCP-020 är en snabbt spridande svamporganism som kan påverka sinnena och beteendet hos levande varelser, inklusive människor.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-020",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-020/scp020.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-042",
+          "title": "En Tidigare Bevingad Häst",
+          "blurb": "SCP-042 är ett djur som tros vara medlem av släktet Equus.Dess päls är vit med några små bruna fläckar.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-042",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-042/SCP-042-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Ung Tjej",
+          "blurb": "SCP-053 verkar vara en liten treårig flicka.Hon kan grundläggande tal och verkar vara något över genomsnittet i mental utveckling.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-053",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-088",
+          "title": "Ödlekungen",
+          "blurb": "Forskning har visat att SCP-088 är ungefär 6000 år gammal och kan utsöndra en mängd olika farliga biologiska föreningar från sin mun och sina händer.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-088",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

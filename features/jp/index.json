@@ -364,6 +364,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "生き物が心に触れるとき",
+      "introduction": "目の前にいる生き物と、いつの間にか変わっている自分の気持ち。異常が体ではなく心へ届く瞬間をたどる。",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-jp-1409",
+          "title": "雪、　　　無音、　　　　　　　白",
+          "blurb": "SCP-1409-JPは、山形県の█山に生息する原生生物に似た分類不明の生物です。SCP-1409-JP-1の範囲は時期により変化しますが、最大でも中心から半径2kmの範囲までとなっています。",
+          "url": "http://scp-jp.wikidot.com/scp-1409-jp",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--resized-images/scp-1409-jp/%E9%9C%A7%E3%81%AE%E6%A3%AE/medium.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-1783",
+          "title": "お船の中はうさぎでいっぱい",
+          "blurb": "SCP-1783-JPは船内にウサギ科の動物が大量に詰め込まれた状態の船舶です。",
+          "url": "http://scp-jp.wikidot.com/scp-1783-jp",
+          "imageUrl": "https://scp-jp-storage.wikidot.com/local--files/file:1869219-1-nrsq/A-3.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-755",
+          "title": "ナナホシホシテントウ",
+          "blurb": "SCP-755-JPはナナホシテントウ(Coccinella septempunctata)に酷似している昆虫です。SCP-755-JP-1へのAクラス記憶処理は異常性の除去に繋がりませんでした。",
+          "url": "http://scp-jp.wikidot.com/scp-755-jp",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-755-jp/ladybug.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-1027",
+          "title": "花",
+          "blurb": "SCP-1027-JPには、自身はヒトでなく一種の\"花\"であるとする特異な認識が有り、誰かが自身の姿を見て美しいと感じる事が、自身にとって最大の幸福であるとします。",
+          "url": "http://scp-jp.wikidot.com/scp-1027-jp",
+          "imageUrl": "https://scp-jp-storage.wikidot.com/local--files/file:7450069-571-lhii/Epiphyllum-oxypetalum-whitelight-front-long.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-610",
+          "title": "にくにくしいもの",
+          "blurb": "そして三時間以内に腕部・胸部などに重度の傷跡に酷似する組織が形成され、次の一時間のうちに傷跡は脚部・背部にまで及び、五時間以内に感染者を完全に食い尽くします。",
+          "url": "http://scp-jp.wikidot.com/scp-610",
+          "imageUrl": "https://scp-jp-storage.wikidot.com/local--files/file:2375337-842-6ezl/610-new.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-1259",
+          "title": "地獄の沙汰も金次第",
+          "blurb": "SCP-1259-JPは分類不明のつる植物であり、その外見は一般的な電柱の支線に類似しています。空気振動を感知する感覚細胞が存在し、周囲に存在する物体の移動を検知することが可能。",
+          "url": "http://scp-jp.wikidot.com/scp-1259-jp",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--resized-images/scp-1259-jp/wire/medium.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-945",
+          "title": "遠いどこかの、愛しい息子へ",
+          "blurb": "しかし生態面には明らかな異常が見られ、通常同種が結実に7~8年の歳月を要するのに対し、SCP-945-JPはその種子が蒔かれてからわずか3週間ほどで樹高約1.7mまで急速に成長し、果実をつける事が確認されています。",
+          "url": "http://scp-jp.wikidot.com/scp-945-jp",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-945-jp/Loquat.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-2317",
+          "title": "歩み",
+          "blurb": "SCP-2317-JPはアメリカ合衆国ハラク島に位置する人型実体です。また、外力によりSCP-2317-JPの姿勢および位置を変化させる試みも失敗しています。",
+          "url": "http://scp-jp.wikidot.com/scp-2317-jp",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-2317-jp/%E3%82%B0%E3%83%A9%E3%83%95.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

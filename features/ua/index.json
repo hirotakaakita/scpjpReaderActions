@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Вплив на психіку × Біологічне",
+      "introduction": "Дослідіть тему «Вплив на психіку × Біологічне» та порівняйте спільні риси й відмінності цих аномалій.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-003",
+          "title": "Біологічна материнська плата",
+          "blurb": "SCP-003-1 складається з хітину, волосся і нігтів невідомого біологічного виду, скріплених у конструкцію, схожу на комп'ютерну материнську плату.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-003",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-610",
+          "title": "Плоть, що ненавидить",
+          "blurb": "На місце прибув невеликий військовий контингент, який було швидко відкликано, після чого для розслідування було викликано Фонд.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-610",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-610/610-new.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Маленька дівчинка",
+          "blurb": "SCP-053 виглядає як маленька 3-річна дівчинка.Вона має базові мовні навички та рівень психічного розвитку трохи вищий за середній.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-053",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-020",
+          "title": "Невидима цвіль",
+          "blurb": "Зразки SCP-020 мають невідому властивість, яка робить їх фактично невидимими для безпосереднього спостереження навіть під мікроскопом.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-020",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-020/scp020.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-186",
+          "title": "Покласти кінець війнам",
+          "blurb": "У вцілілих свідоцтвах учасників це зіткнення згадується, як \"Битва у Гусятинських лісах\".",
+          "url": "http://scp-ukrainian.wikidot.com/scp-186",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-186/durand.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1659",
+          "title": "Директорат К",
+          "blurb": "Вона складається із принаймні 315,449 суб'єктів, яким властиве відчуття, що вони є частиною великої керівної організації, відомої її членам як «Директорат К».",
+          "url": "http://scp-ukrainian.wikidot.com/scp-1659",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1659/orgchart.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-352",
+          "title": "\"Баба-Яга\"",
+          "blurb": "SCP-352 виглядає, як дуже стара, виснажена жінка невизначеного віку й раси.SCP-352 розмовляє староруською мовою, але переклад дуже ускладнений її акцентом та діалектом.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-352",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-352/352/medium.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-042",
+          "title": "Раніше крилатий кінь",
+          "blurb": "SCP-042 — тварина, яка вважається представником роду коней (Equus).Масть об'єкта є білою, з невеликими коричневими плямами.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-042",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-042/SCP-042-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

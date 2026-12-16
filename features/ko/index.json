@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "정신 영향 × 생물",
+      "introduction": "「정신 영향 × 생물」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-003",
+          "title": "생물학적 마더보드",
+          "blurb": "SCP-003은 그 기원이 다른 두 개의 연관된 물체, SCP-003-1과 SCP-003-2로 구성된다.SCP-003-1은 알려지지 않은 생명체의 갑각, 털, 손톱으로 이루어져 있다.",
+          "url": "https://scpko.wikidot.com/scp-003",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-610",
+          "title": "증오의 살점",
+          "blurb": "최초의 SCP-610 보고 전달은 러시아 정부로부터 비공개 채널을 통해 직접 이루어졌다.이 전달 내용은 주로 특정 지역 농부들의 실종에 관한 것이었고, 처음에는 중요하게 고려되지 않았으나 이후 현지 경찰, 그 다음 주 경찰, 마침내 정부에서 파견한 요원마저 전부 72시간 내에 연락이 두절되었다.",
+          "url": "https://scpko.wikidot.com/scp-610",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-610/610-new.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-7898",
+          "title": "W는 벽이다",
+          "blurb": "SCP-7898은 거미형 기생생물로 인간 몸에 서식해 이동·번식을 한다.SCP-7898은 어둡고 건조하며 밀폐된 공간, 가장 흔하게는 집에 있는 벽이나 크롤스페이스에 거주한다.",
+          "url": "https://scpko.wikidot.com/scp-7898",
+          "imageUrl": "https://i.imgur.com/5NhrdXG.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5005",
+          "title": "등불",
+          "blurb": "SCP-5005는 인간 거주 구역으로, 중앙 현실성 범위를 기준으로 다중우주적 동쪽으로 3449웨론, 통상적인 경우 물질이 영구적으로 존재 가능한 범위 밖 87웨론 지점에 있다.따라서, 이는 지적 생명에 의해 만들어진 가장 외진 거주 구역이며, 존재하는 물질 중 가장 외진 곳에 있다.",
+          "url": "https://scpko.wikidot.com/scp-5005",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-5005/lamplight1.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1875",
+          "title": "앤틱 체스 컴퓨터",
+          "blurb": "72 x 72 x 64 cm의 스틸제 체스판 테이블이고, 8x8의 그리드에 따라 구분된 64개의 체크무늬 사각형이 표면에 새겨져 있다.그 구성물과 녹청에서, 연구 인력은 그 소재가 182█년에서 187█년 사이에 영국에서 주조된 주철인 것으로 확인하였다.",
+          "url": "https://scpko.wikidot.com/scp-1875",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-1875/1875-3.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-6771",
+          "title": "우유를 볼 수 없는 남자",
+          "blurb": "SCP-6771은 캐나다 혈통의 27세 남성이다.대상은 우유를 볼 수 없는 비변칙적 효과에 영향받고 있다.",
+          "url": "https://scpko.wikidot.com/scp-6771",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-6771/17134291469_46e93a80ef_b.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3133",
+          "title": "O5-05에게 보내는 이메일",
+          "blurb": "SCP-3133는 식스 박사가 [편집됨 3133/B]을 위해 만든 컴퓨터 프로그램이다.SCP-3133은 고등의 지성을 갖추고 있으며 고도로 강력한 인식재해를 만들어낼 수 있다.",
+          "url": "https://scpko.wikidot.com/scp-3133",
+          "imageUrl": "https://scp-wiki.wikidot.com/local--files/scp-3133/Trolley_problem.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-6659",
+          "title": "불가지초신론",
+          "blurb": "SCP-6659는 재단제 고유무기로 적대적 신격 독립체를 무효화하기 위해 제작되었다..데이시디움 등급 변칙은 다른 변칙 현상을 퇴역할 때 재단이 사용한다.본 장치는 세 가지의 서로 연결된 장치로 구성되어 있으며, 정신권 내에 현현한 신격 독립체의 밈복합체를 불안정하게 만들어 개념화를 막고, 그에 따라 숭배받는 것 또한 막는다.",
+          "url": "https://scpko.wikidot.com/scp-6659",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6659/Flip.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

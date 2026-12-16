@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "精神影響 × 生物",
+      "introduction": "圍繞「精神影響 × 生物」，對比這些異常的共同點與差異。",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-3133",
+          "title": "郵件致O5-05",
+          "blurb": "SCP-3133是Six博士為了[已編輯 3133/B]開發的電腦程序。若操作者並未在介面燈亮起後一分鐘內按下按鈕，SCP-3133將會變得有侵略傾向，並顯現次級效應，包括與網路的異常連接，使其能夠散播嚴重認知危害。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-3133",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-020",
+          "title": "隱形黴菌",
+          "blurb": "SCP-020是一種高散播性的菌類有機體並且能夠影響任何活體生物的感知與行為。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-020",
+          "imageUrl": "https://i.imgur.com/gF349X2.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-7898",
+          "title": "W是「牆壁」（Walls）",
+          "blurb": "SCP-7898是因移動及生育目的而居住於人體內的蛛網狀膜寄生生物。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-7898",
+          "imageUrl": "https://i.imgur.com/5NhrdXG.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1875",
+          "title": "古董行棋機",
+          "blurb": "桌身內含一台精密的機械及生物複合系統，藉由一台以俄羅斯國際象棋天才██████ ███████████的孿生女（定為SCP-1875-1/a及-1/b）的腦組織併合而成的分析引擎，以控制一個由64件電磁鐵組成的矩陣。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-1875",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1875/1875-3.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-610",
+          "title": "憎恨之血肉",
+          "blurb": "SCP-610的初期情報直接來自俄羅斯政府，當時我方曾藉由不可解密的訊息渠道接獲俄國對某特定地區農夫集體失蹤事件的通報。這些案件起初未受重視，然而當地員警、轄區警力，以及政府派遣的特務前往後均未能於72小時內進行回報。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-610",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-4228",
+          "title": "變色龍卡瑪",
+          "blurb": "SCP-4228是一部從未撥出的兒童節目系列作，劇名為「變色龍卡瑪的地球大冒險！每一集SCP-4228都有不同的高危害模因效應，能夠導致收看人類的作夢能力受損。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-4228",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-4228/SCP-4778-1.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5917",
+          "title": "多元宇宙地圖",
+          "blurb": "SCP-5917是指回收自奧斯法拉隆群島上的兩項物品。SCP-5917-1是先前鳥種未知的生物遺骸。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-5917",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-003",
+          "title": "生物主機板",
+          "blurb": "SCP-003包含兩項彼此相關的組件，兩者各自有不同的來源並被分類為SCP-003-1與SCP-003-2。SCP-003-1的組成成分是未知生物的幾丁質、毛髮與指甲，這些物體看起來被排列成類似電腦主機板的型制。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-003",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

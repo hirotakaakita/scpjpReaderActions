@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Wpływ na umysł × Biologiczny",
+      "introduction": "Poznaj temat „Wpływ na umysł × Biologiczny” i porównaj podobieństwa oraz różnice między tymi anomaliami.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-610",
+          "title": "Mięso, które nienawidzi",
+          "blurb": "Wczesne raporty dotyczące SCP-610 pochodziły bezpośrednio od rządu rosyjskiego, za pośrednictwem nieujawnionych kanałów.",
+          "url": "http://scp-pl.wikidot.com/scp-610",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-610/610-new.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Dziewczynka",
+          "blurb": "SCP-053 przypomina małą, trzyletnią dziewczynkę.Podmiot jest w stanie mówić w prosty sposób i wykazuje nieco dojrzalsze właściwości umysłowe niż większość dzieci w jej wieku.",
+          "url": "http://scp-pl.wikidot.com/scp-053",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-020",
+          "title": "Niewidzialna pleśń",
+          "blurb": "Próbki SCP-020 wykazują nieznany efekt, przez który są niewidoczne w czasie bezpośredniej obserwacji, nawet pod mikroskopem.",
+          "url": "http://scp-pl.wikidot.com/scp-020",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-020/scp020.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5917",
+          "title": "Mapa multiwersum",
+          "blurb": "SCP-5917 jest zbiorczym oznaczeniem na dwa obiekty pozyskane z wysp Os Farallóns.SCP-5917-2 to brązowy pergaminowy zwój zamykany w nieanomalnym srebrnym pojemniku.",
+          "url": "http://scp-pl.wikidot.com/scp-5917",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-5917/wing/medium.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-157",
+          "title": "Oszukujący drapieżnik",
+          "blurb": "Podobnie jak pozostałe niesporczaki SCP-157 jest wysoce odporny na obrażenia natury środowiskowej, a w razie braku pożywienia może osiągać stan kriobiotyczny.",
+          "url": "http://scp-pl.wikidot.com/scp-157",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-157/scp157-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-081",
+          "title": "Samorzutny wirus zapłonowy",
+          "blurb": "SCP-081 to wirus zaraźliwy, który najprawdopodobniej jest zmutowaną wersją wirusa ███████, lecz zamiast █ segmentów RNA ma ich █.Wirus atakuje ludzi, lecz szczury mogą go przenosić w sposób pasywny.",
+          "url": "http://scp-pl.wikidot.com/scp-081",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-081/scp081.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5664",
+          "title": "Uzależnienie od krwi",
+          "blurb": "SCP-5664 jest placówką.Dalsze szczegóły są niejasne, jako że większość informacji powiązanych z SCP-5664 została utracona.",
+          "url": "http://scp-pl.wikidot.com/scp-5664",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-5664/bld.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-042",
+          "title": "Były pegaz",
+          "blurb": "SCP-042 to przedstawiciel rodzaju ssaków z rodziny koniowatych.Osobnik posiada białe umaszczenie z niewielkimi, brązowymi plamami.",
+          "url": "http://scp-pl.wikidot.com/scp-042",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-042/SCP-042-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

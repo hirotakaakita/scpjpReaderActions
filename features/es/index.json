@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Influencia mental × Biológico",
+      "introduction": "Explora el tema «Influencia mental × Biológico» y compara las semejanzas y diferencias de estas anomalías.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-610",
+          "title": "La Carne Que Odia",
+          "blurb": "Estos informes se componían, fundamentalmente, de desapariciones de agricultores de la región y no fueron tomados en cuenta hasta que la policía local, seguido por la policía regional y, finalmente, el gobierno envió ag…",
+          "url": "http://lafundacionscp.wikidot.com/scp-610",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-610/SCP-610.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-003",
+          "title": "Placa Madre Biológica",
+          "blurb": "SCP-003-1 parece estar compuesto de quitina, pelo y uñas de biología desconocida, dispuestas en una configuración similar a la de una placa madre de computadora.",
+          "url": "http://lafundacionscp.wikidot.com/scp-003",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-003/scp-003.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1875",
+          "title": "La Antigua Máquina de Ajedrez",
+          "blurb": "Es una mesa de ajedrez metálica, de 72 x 72 x 64 cm, con un tablero cuadriculado estándar de 64 cuadrados pintado en una de sus caras.",
+          "url": "http://lafundacionscp.wikidot.com/scp-1875",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-1875/SCP-1875.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5005",
+          "title": "Farol",
+          "blurb": "Por consiguiente, es el asentamiento más remoto creado por una criatura consciente y la materia más remota existente.",
+          "url": "http://lafundacionscp.wikidot.com/scp-5005",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-5005/lamplight1.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-081",
+          "title": "Virus de Combustión Espontánea",
+          "blurb": "El virus es específico del humano, pero es transmitido por las ratas que actúan como portadores pasivos.",
+          "url": "http://lafundacionscp.wikidot.com/scp-081",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-081/scp081.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-029",
+          "title": "Hija de las Sombras",
+          "blurb": "SCP-029 parece ser una mujer púber de origen indoasiático.Aparenta sufrir de alopecia universal.",
+          "url": "http://lafundacionscp.wikidot.com/scp-029",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-029/SCP-029.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-4228",
+          "title": "Karma el Kamaleón",
+          "blurb": "El tema principal es la preservación de los recursos naturales, con los villanos del espectáculo personificando la deforestación y la extinción de los animales.",
+          "url": "http://lafundacionscp.wikidot.com/scp-4228",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-4228/SCP-4778-1.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-230",
+          "title": "El Hombre Más Gay con Vida",
+          "blurb": "SCP-230 es un hombre caucásico de contextura delgada y apariencia demacrada.SCP-230 mide 185 cm (6 ft 1 in) de alto, pesa 68.04 kg (150 lbs), y parece tener treinta años.",
+          "url": "http://lafundacionscp.wikidot.com/scp-230",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-230/230.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

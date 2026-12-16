@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Influência mental × Biológico",
+      "introduction": "Explore o tema «Influência mental × Biológico» e compare as semelhanças e diferenças entre estas anomalias.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-003",
+          "title": "Placa-mãe Biológica",
+          "blurb": "SCP-003-1 parece ser composto de quitina, cabelos e unhas de biologia desconhecida, dispostos em uma configuração semelhante à de uma placa-mãe de computador.",
+          "url": "http://scp-pt-br.wikidot.com/scp-003",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-610",
+          "title": "A Carne que Odeia",
+          "blurb": "Estes relatos consistiam primariamente de desaparecimentos de fazendeiros na região que não tiveram atenção relevante até que a policia local, a policia regional, e finalmente, um agente governamental falharam em relata…",
+          "url": "http://scp-pt-br.wikidot.com/scp-610",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-610/610-new.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-020",
+          "title": "Mofo Invisível",
+          "blurb": "SCP-020 é um organismo fúngico de rápida proliferação capaz de afetar os sentidos de seres vivos, inclusive de humanos.",
+          "url": "http://scp-pt-br.wikidot.com/scp-020",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-020/scp020.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1875",
+          "title": "Máquina de Xadrez Antiquada",
+          "blurb": "Uma mesa de xadrez de aço, 72 x 72 x 64 cm, com uma grade padrão de oito por oito de 64 quadrados quadriculados pintados em sua superfície.",
+          "url": "http://scp-pt-br.wikidot.com/scp-1875",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1875/1875-3.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-042",
+          "title": "Um Cavalo Anteriormente Alado",
+          "blurb": "SCP-042 é um animal que acredita-se ser do gênero Equus.",
+          "url": "http://scp-pt-br.wikidot.com/scp-042",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-042/SCP-042-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-081",
+          "title": "Vírus de Combustão Espontânea",
+          "blurb": "O vírus é especificadamente humano, mas é transmitido por ratos que atuam como portadores passivos.",
+          "url": "http://scp-pt-br.wikidot.com/scp-081",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-081/scp081.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-157",
+          "title": "Predador Mimético",
+          "blurb": "SCP-157 se apresenta normalmente como uma massa amorfa composta de milhões de organismos individuais.",
+          "url": "http://scp-pt-br.wikidot.com/scp-157",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-157/scp157-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-795",
+          "title": "Gato Dobrador de Realidade",
+          "blurb": "• SCP-795 poderá mudar a forma física de qualquer criatura viva que SCP-795 poder observar, dentro de um alcance de 30 m.• SCP-795 poderá fazer sugestões telepáticas para humanos dentro do alcance de efeito acima.",
+          "url": "http://scp-pt-br.wikidot.com/scp-795",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-795/cat-new.webp/medium.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

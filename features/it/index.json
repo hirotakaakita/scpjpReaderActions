@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Influenza mentale × Biologico",
+      "introduction": "Esplora il tema «Influenza mentale × Biologico» e confronta somiglianze e differenze di queste anomalie.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-003",
+          "title": "Scheda Madre Biologica",
+          "blurb": "I test finora svolti sembrano indicare che SCP-003-1 sia più antico dei primi modelli di circuiti stampati, con un ordine di diverse migliaia di anni.",
+          "url": "http://fondazionescp.wikidot.com/scp-003",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-610",
+          "title": "La Carne che Odia",
+          "blurb": "Un piccolo contingente militare venne inviato nell'area e si ritirò rapidamente; a quel punto la Fondazione venne contattata per investigare.",
+          "url": "http://fondazionescp.wikidot.com/scp-610",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-610/610-new.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-352",
+          "title": "\"Baba Yaga\"",
+          "blurb": "SCP-352 ha l'aspetto di una donna anziana emaciata di età e di razza indeterminata.SCP-352 parla russo antico, ma con un accento e un dialetto che rende la traduzione molto difficoltosa.",
+          "url": "http://fondazionescp.wikidot.com/scp-352",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-352/352",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-042",
+          "title": "Un Cavallo che fu Alato",
+          "blurb": "SCP-042 è un animale da ritenersi appartenente al genere Equus.",
+          "url": "http://fondazionescp.wikidot.com/scp-042",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-042/SCP-042-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-020",
+          "title": "Muffa Invisibile",
+          "blurb": "SCP-020 è un organismo fungino a rapida diffusione che è in grado di influenzare i sensi ed i comportamenti degli esseri viventi, inclusi gli umani.",
+          "url": "http://fondazionescp.wikidot.com/scp-020",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-020/scp020.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1875",
+          "title": "Computer da Scacchi Antico",
+          "blurb": "Un tavolo da scacchi in acciaio misurante 72 x 72 x 64 cm, con una scacchiera standard 8x8 dotata di 64 case sulla superficie.",
+          "url": "http://fondazionescp.wikidot.com/scp-1875",
+          "imageUrl": "http://www.scp-wiki.net/local--files/scp-1875/1875-IMG-1AB-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-081",
+          "title": "Virus della Combustione Spontanea",
+          "blurb": "Il virus è una specifica umana, ma si diffonde tramite i ratti che agiscono come trasportatori passivi.",
+          "url": "http://fondazionescp.wikidot.com/scp-081",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-081/scp081.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1799",
+          "title": "Mr. Laugh",
+          "blurb": "SCP-1799 è un maschio umanoide, approssimativamente alto 1.2 m, pesante 58 kg.SCP-1799 ha le caratteristiche fisiche di un clown generico.",
+          "url": "http://fondazionescp.wikidot.com/scp-1799",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1799/1799%20-%20Edited.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -328,6 +328,69 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Mind-affecting × Biological",
+      "introduction": "Explore Mind-affecting × Biological: compare what these SCPs have in common and how their anomalies differ.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-003",
+          "title": "Iologicalbay Otherboardmay",
+          "blurb": "Estingtay evealsray SCP-003-1 otay edatepray earliestyay ownknay ircuitcay oardsbay ybay ayay actorfay ofyay ousandsthay ofyay earsyay.",
+          "url": "https://scp-pig.wikidot.com/scp-003",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1087",
+          "title": "Itewhay Arsiertay",
+          "blurb": "SCP-1087's alivesay ontainscay anyay unknownyay emicalchay otnay aturallynay oducedpray inyay ethay imatepray odybay.",
+          "url": "https://scp-pig.wikidot.com/scp-1087",
+          "imageUrl": "https://scp-wiki.wikidot.com/local--files/scp-1087/400px-Tarsier-GG.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Oungyay Irlgay",
+          "blurb": "SCP-053 appearsyay otay ebay ayay allsmay 3-earyay-oldyay irlgay.Eshay isyay apablecay ofyay asicbay eechspay andyay appearsyay otay ebay ightlyslay aboveyay averageyay inyay entalmay evelopmentday.",
+          "url": "https://scp-pig.wikidot.com/scp-053",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-718",
+          "title": "Eyeballyay",
+          "blurb": "SCP-718 isyay anyay eyeyay, oughlyray ethay izesay ofyay ayay aseballbay.Ityay isyay upportedsay ybay ayay onglay, inthay alkstay ademay ofyay endontay andyay oodblay esselsvay.",
+          "url": "https://scp-pig.wikidot.com/scp-718",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-343",
+          "title": "\"Odgay\"",
+          "blurb": "SCP-343 isyay etainedday illinglyway inyay ishay amberchay, asyay ontainmentcay ashay ovedpray impossibleyay (eesay otesnay).",
+          "url": "https://scp-pig.wikidot.com/scp-343",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

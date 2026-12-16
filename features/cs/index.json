@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Ovlivnění mysli × Biologické",
+      "introduction": "Prozkoumejte téma „Ovlivnění mysli × Biologické“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-5005",
+          "title": "Lamplight",
+          "blurb": "Jedná se tedy o nejodlehlejší obydlenou oblast vytvořenou inteligentní formou života a nejodlehlejší existující hmotu.",
+          "url": "http://scp-cs.wikidot.com/scp-5005",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-5005/lamplight1.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-610",
+          "title": "Maso, které nenávidí",
+          "blurb": "Prvotní zprávy o SCP-610 přišly přímo od ruské vlády přes utajené kanály.Menší armádní tým byl vyslán do oblasti a rychle byl stažen, načež byla kontaktována Nadace kvůli vyšetření situace.",
+          "url": "http://scp-cs.wikidot.com/scp-610",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-610/610-new.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-020",
+          "title": "Neviditelná plíseň",
+          "blurb": "SCP-020 je rychle se šířící plísňový organismus schopný ovlivnit smysly a chování živých bytostí včetně lidí.",
+          "url": "http://scp-cs.wikidot.com/scp-020",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-020/scp020.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-6624",
+          "title": "Il Maestro del Rancore",
+          "blurb": "Aparatura se skládá ze 124 zachovalých lidských těl, systému bronzových trubic a měchů vyrobených z velkých velrybích plic a žaludku.",
+          "url": "http://scp-cs.wikidot.com/scp-6624",
+          "imageUrl": "https://i.imgur.com/XM7DOn2.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-003",
+          "title": "Biologická základní deska",
+          "blurb": "SCP-003-1 vypadá, jako by bylo vytvořené z organické celulózy (chitinu), vlasů a nehtů neznámého biologického původu.",
+          "url": "http://scp-cs.wikidot.com/scp-003",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-5776",
+          "title": "100% NAPROSTO URČITĚ KETER",
+          "blurb": "SCP-5776 je extrémně mocná entita, schopná způsobit devastující destrukci lidské civilizace.Docela děsivé, pokud se ptáte mě.",
+          "url": "http://scp-cs.wikidot.com/scp-5776",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-5776/Killer%20Marshmallow",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3209",
+          "title": "Motýl nudy",
+          "blurb": "SCP-3209 (Sevenia acedia) je anomální druh motýla, který se živí zájmem.SCP-3209 se krmí posazením na nosu subjektu a rychlým máváním křídly před jeho očima.",
+          "url": "http://scp-cs.wikidot.com/scp-3209",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--resized-images/scp-3209/butterfly/medium.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3512",
+          "title": "Čím víc víte",
+          "blurb": "Doposud bylo Nadací identifikováno a zadrženo devět takových žen a jedna další předpokládaná instance byla nalezena mrtvá ve svém domově.",
+          "url": "http://scp-cs.wikidot.com/scp-3512",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3512/Sagrada3.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

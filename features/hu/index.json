@@ -362,6 +362,98 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Elmebefolyásolás × Biológia",
+      "introduction": "Fedezze fel a(z) „Elmebefolyásolás × Biológia” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-003",
+          "title": "Biológiai Alaplap",
+          "blurb": "SCP-003-1-t egy ismeretlen biológiájú, látszólag kitinből,hajból, és körömből álló anyag alkotja, mely egy számítógép alaplapjához hasonló alakot vesz fel.",
+          "url": "https://scp-hu.wikidot.com/scp-003",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-020",
+          "title": "Észrevétlen Penész",
+          "blurb": "Az SCP-020-ból minták egy ismeretlen mechanizmusnak köszönhetően gyakorlatilag láthatatlanok közvetlen megfigyelés során, beleértve a mikroszkópos vizsgálatot is.",
+          "url": "https://scp-hu.wikidot.com/scp-020",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-020/scp020.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Fiatal Lány",
+          "blurb": "SCP-053 külseje megegyezik egy 3 éves kislányéval.Képes kezdetleges beszédre és a korához képest kicsivel átlag feletti értelmi képességeket mutat.",
+          "url": "https://scp-hu.wikidot.com/scp-053",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1295",
+          "title": "Megék Étkezője",
+          "blurb": "SCP-1295 egy kollektív csoportosulás, akik egy négy (4) idős férfiből álló csoport, akik pártfogolják „Meg’s Good Eatin”-t az ███ autópálya, ██ melletti éttermet, minden nap 09:00 és 18:00 között.",
+          "url": "https://scp-hu.wikidot.com/scp-1295",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-343",
+          "title": "\"Isten\"",
+          "blurb": "SCP-343 egy kinézetre rassz nélküli férfi humanoid, aki látszólag mindenható képességekkel rendelkezik.",
+          "url": "https://scp-hu.wikidot.com/scp-343",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-610",
+          "title": "A Hús mely Gyűlöl",
+          "blurb": "Egy kis katonai delegációt küldtek a területre és gyorsan visszavonultak, amint felvették a kapcsolatot az Alapítvánnyal, hogy kivizsgálják.",
+          "url": "https://scp-hu.wikidot.com/scp-610",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-029",
+          "title": "A Sötétség Leánya",
+          "blurb": "SCP-029 látszólag egy ázsiai-indiai származású, serdülő nő.Úgy tűnik, alopecia universalisban szenved.",
+          "url": "https://scp-hu.wikidot.com/scp-029",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-114",
+          "title": "Konfliktushozó",
+          "blurb": "SCP-114 egy afgán származású Pashtun nő, ki körülbelül 40 éves és 160 cm magas.Az SCP-114-es önkénytelenül elősegíti és fokozza a közelében lévő összes egyén közötti erőszakos konfliktusokat.",
+          "url": "https://scp-hu.wikidot.com/scp-114",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

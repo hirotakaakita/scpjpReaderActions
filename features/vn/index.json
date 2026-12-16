@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Ảnh hưởng tâm trí × Sinh học",
+      "introduction": "Khám phá chủ đề «Ảnh hưởng tâm trí × Sinh học» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-vn-420",
+          "title": "Chơi Đồ Thành Tiên",
+          "blurb": "Cấu trúc và quá trình trao đổi chất, cân bằng nội môi, sinh trưởng, sinh sản của các cá thể SCP-420-VN đều không có dấu hiệu dị thường.",
+          "url": "https://scp-vn.wikidot.com/scp-420-vn",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Carica_papaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-028.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-vn-286",
+          "title": "Nơi cuối Cầu vồng",
+          "blurb": "SCP-286-VN là một khu công nghiệp thuộc tỉnh ████ █████, Đông Nam Bộ, Việt Nam.",
+          "url": "https://scp-vn.wikidot.com/scp-286-vn",
+          "imageUrl": "https://scp-vn.wdfiles.com/local--files/scp-286-vn/bill-g9d338b691_1921.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-6659",
+          "title": "BAN TUỆ",
+          "blurb": "Thiết bị này bao gồm ba hệ thống liên kết với nhau, thực hiện tiêu hủy mục tiêu bằng cách phá bỏ sự cân bằng của các dị thể thần tính đang hiện hữu trong trí quyển, phòng chống chúng khái niệm hóa và gây nên hành động t…",
+          "url": "https://scp-vn.wikidot.com/scp-6659",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6659/Flip.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-003",
+          "title": "Bo Mạch Sinh Học",
+          "blurb": "Thử nghiệm cho thấy SCP-003-1 có trước các bảng mạch được biết đến sớm nhất với hệ số hàng ngàn năm.",
+          "url": "https://scp-vn.wikidot.com/scp-003",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-610",
+          "title": "Xác Thịt Căm Phẫn",
+          "blurb": "Những báo cáo ban đầu về SCP-610 được Chính phủ Nga trực tiếp gửi đến thông qua các kênh tuyệt mật.",
+          "url": "https://scp-vn.wikidot.com/scp-610",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-610/610-new.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-3180",
+          "title": "Chẳng Còn Xa Lạ Với Tình Yêu",
+          "blurb": "SCP-3180 là một phân loài của Oryctolagus Cuniculus bản địa tại Chattanooga Valley, Georgia.Ngoại trừ hiệu ứng dị thường này, SCP-3180 giống hệt loài thỏ thông thường.",
+          "url": "https://scp-vn.wikidot.com/scp-3180",
+          "imageUrl": "https://i.imgur.com/s8yeGLj.jpg]",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-6217",
+          "title": "Đột Sinh",
+          "blurb": "SCP-6217 là mã định danh cho một hiện tượng dị thường là nguyên nhân đằng sau Viễn cảnh Sụp đổ Hoá học Cấp-CC hiện đang tiếp diễn.Theo như dự kiến, SCP-6217 sẽ xoá sổ mọi dạng sống carbon trong vòng 3 2 1 năm.",
+          "url": "https://scp-vn.wikidot.com/scp-6217",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-6217/680px-Oiled_bird_3.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-6059",
+          "title": "NGƯƠI ĐÃ TỪNG ĐƯỢC KHAI SÁNG TRONG NHÀ BÓNG CHƯA?",
+          "blurb": "SCP-6059 là một sinh vật vô định hình có kích thước tương đương với một đứa trẻ đang tập đi.Dị thể là một hỗn hợp bao gồm nhựa, dịch nôn, sốt pizza, cùng phân và nước tiểu.",
+          "url": "https://scp-vn.wikidot.com/scp-6059",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/B%C3%A4llebad_%289572452124%29.jpg/1920px-B%C3%A4llebad_%289572452124%29.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

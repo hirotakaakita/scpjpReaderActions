@@ -455,6 +455,100 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Επίδραση στον νου × Βιολογία",
+      "introduction": "Εξερευνήστε το θέμα «Επίδραση στον νου × Βιολογία» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-003",
+          "title": "Βιολογική μητρική πλακέτα",
+          "blurb": "Το SCP-003-1 φαίνεται να αποτελείται από χιτίνη, τρίχες και νύχια άγνωστης φυσιολογίας, διατεταγμένα σε σχηματισμό παρόμοιο με μία μητρική πλακέτα ενός υπολογιστή.",
+          "url": "https://scp-el.wikidot.com/scp-003",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-020",
+          "title": "Αόρατη μούχλα",
+          "blurb": "Τα δείγματα του SCP-020 παρουσιάζουν άγνωστο αποτέλεσμα που τα κάνει αποτελεσματικά αόρατα στην άμεση παρατήρηση, ακόμη και όταν βρίσκονται κάτω από μικροσκόπιο.",
+          "url": "https://scp-el.wikidot.com/scp-020",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-020/scp020.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-452",
+          "title": "Αράχνη ονειροπαγίδας",
+          "blurb": "Το SCP-452 είναι μια αποικία του Latrodectus hesperus (μαύρη χήρα της Δυτικής Αμερικής) που δεν διακρίνεται από τις φυσιολογικές αράχνες του είδους του.",
+          "url": "https://scp-el.wikidot.com/scp-452",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-452/scp452.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-042",
+          "title": "Ένα πρώην φτερωτό άλογο",
+          "blurb": "Το SCP-042 είναι ένα ζώο που πιστεύεται ότι ανήκει στο γένος Equus.Η γούνα τους είναι λευκή με ένα μικρό καφέ σημείο.",
+          "url": "https://scp-el.wikidot.com/scp-042",
+          "imageUrl": "https://scp-el.wdfiles.com/local--files/scp-042/SCP-042.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Νεαρό Κορίτσι",
+          "blurb": "Το SCP-053 φαίνεται να είναι ένα μικρό κορίτσι ηλικίας 3 ετών.Έχει την ικανότητα βασικής ομιλίας και φαίνεται να έχει λίγο μεγαλύτερο νοητική ανάπτυξη από τον μέσο όρο.",
+          "url": "https://scp-el.wikidot.com/scp-053",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-610",
+          "title": "Η σάρκα που μισεί",
+          "blurb": "Οι αρχικές αναφορές του SCP-610 προήλθαν απευθείας από την Ρωσική κυβέρνηση μέσω μη κοινοποιήσιμων καναλιών.Μια μικρή στρατιωτική μονάδα στάλθηκε στην περιοχή και αποσύρθηκε γρήγορα όταν ειρθε στην προσοχή του ιδρύματος.",
+          "url": "https://scp-el.wikidot.com/scp-610",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-029",
+          "title": "Η Κόρη των σκιών",
+          "blurb": "Το SCP-029 φαίνεται να είναι μια έφηβη γυναίκα ασιατικής-ινδικής καταγωγής.Φαίνεται να πάσχει από καθολική αλωπεκία.",
+          "url": "https://scp-el.wikidot.com/scp-029",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-088",
+          "title": "Ο βασιλιάς της σαύρας",
+          "blurb": "Η έρευνα έδειξε ότι το SCP-088 είναι περίπου 8000 ετών και είναι ικανό να εκκρίνει μια ποικιλία βιολογικά επικίνδυνων ενώσεων από το στόμα και τα χέρια του.",
+          "url": "https://scp-el.wikidot.com/scp-088",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

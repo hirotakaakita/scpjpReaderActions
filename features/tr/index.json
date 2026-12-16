@@ -443,6 +443,101 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Zihinsel etki × Biyoloji",
+      "introduction": "“Zihinsel etki × Biyoloji” temasını keşfedin ve bu anomalilerin benzerliklerini ve farklarını karşılaştırın.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-003",
+          "title": "Biyolojik Anakart",
+          "blurb": "SCP-003-1, bir bilgisayar anakartınınkine benzer bir konfigürasyonda düzenlenmiş bilinmeyen biyolojiye sahip kitin, tüy ve tırnaktan oluşmuş şekilde görünür.",
+          "url": "https://scpvakfi.wikidot.com/scp-003",
+          "imageUrl": "https://scpvakfi.wdfiles.com/local--files/scp-003/SCP-003a-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-020",
+          "title": "Görünmez Küf",
+          "blurb": "SCP-020, insan dahil olmak üzere canlı varlıkların duyu ve davranışlarını değiştirebilen bir mantar organizmasıdır.SCP-020 örnekleri mikroskop altında olsa dahi, doğrudan gözlemi engelleyecek bir etki sergiler.",
+          "url": "https://scpvakfi.wikidot.com/scp-020",
+          "imageUrl": "https://scpvakfi.wdfiles.com/local--files/scp-020/scp020.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1799",
+          "title": "Mr. Laugh",
+          "blurb": "SCP-1799, 1.2 metre boyunda ve 58kg ağırlığında olan erkek bir insansıdır.SCP-1799'un fiziksel özellikleri bir palyaçoyu andırır: Saçı uzamaz, derisinin rengi yoktur, burnu kıpkırmızıdır ve uzun ayakları vardır.",
+          "url": "https://scpvakfi.wikidot.com/scp-1799",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1799/1799.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-081",
+          "title": "Kendiliğinden Yanan Virus",
+          "blurb": "SCP-081 ███████ virüsünün mutasyona uğramış hali gibi gözüken, ama RNA'sında █ yerine █ parçaları bulunan bulaşıcı bir virüstür.Virüs insanları etkiler, ama pasif taşıyıcı görevi gören fareler tarafından yayılır.",
+          "url": "https://scpvakfi.wikidot.com/scp-081",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-081/scp081.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-042",
+          "title": "Eskiden Kanatlı Bir At",
+          "blurb": "SCP-042, Equus cinsinin bir üyesi olduğuna inanılan bir hayvandır.Vakıf gözetiminde iken hem yemeği reddettiğinden, hem de fiziksel aktivite eksikliğinden dolayı kilosu önemli ölçüde azalmıştır.",
+          "url": "https://scpvakfi.wikidot.com/scp-042",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-042/SCP-042-new.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-343",
+          "title": "\"Tanrı\"",
+          "blurb": "SCP-343, görünüşte ırkı olmayan, insansı, bariz bir şekilde her şeye gücü yeten bir erkektir.SCP-343, muhafazasının imkansız olduğu kanıtlandığından dolayı kendi isteğiyle bölmesinde gözaltına alındı (notlara göz atın).",
+          "url": "https://scpvakfi.wikidot.com/scp-343",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Genç Kız",
+          "blurb": "SCP-053, 3 yaşında küçük bir kız gibi dış görüntüye sahiptir.Temel konuşma yeteneğine sahiptir ve zihinsel gelişimdeki ortalamanın biraz üzerinde görünmektedir.",
+          "url": "https://scpvakfi.wikidot.com/scp-053",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1504",
+          "title": "Joe Schmo",
+          "blurb": "Zarar görmeme özelliğine sahip sıradan bir adam.",
+          "url": "https://scpvakfi.wikidot.com/scp-1504",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }

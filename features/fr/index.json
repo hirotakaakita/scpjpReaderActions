@@ -455,6 +455,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-006",
+      "themeId": "mind_affecting-biological",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "title": "Influence mentale × Biologique",
+      "introduction": "Explorez le thème « Influence mentale × Biologique » et comparez les points communs et les différences de ces anomalies.",
+      "coverImage": "features/images/weekly-006-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-343",
+          "title": "\"Dieu\"",
+          "blurb": "SCP-343 est un homme, sans ethnie particulière, d'apparence humaine et doté d'une omnipotence visible.SCP-343 est retenu, avec son accord, dans sa chambre puisque son emprisonnement s'est révélé impossible (voir notes).",
+          "url": "http://fondationscp.wikidot.com/scp-343",
+          "imageUrl": "https://raw.githubusercontent.com/FondationSCP/module-de-credit/main/img/blank.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-610",
+          "title": "La Chair haineuse",
+          "blurb": "Les rapports initiaux de SCP-610 proviennent directement du gouvernement russe par des voies confidentielles.",
+          "url": "http://fondationscp.wikidot.com/scp-610",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-610/610-new.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-1504",
+          "title": "Joe l'idiot",
+          "blurb": "SCP-1504 est un homme Caucasien, mesurant 1,95 mètres de haut.L'apparence de SCP-1504 ne montre rien d'inhabituel, à l'exception d'une tâche de naissance sur son épaule droite.",
+          "url": "http://fondationscp.wikidot.com/scp-1504",
+          "imageUrl": "https://raw.githubusercontent.com/FondationSCP/module-de-credit/main/img/blank.png",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Petite Fille",
+          "blurb": "SCP-053 semble être une petite fille de trois (3) ans.Elle est capable de parler et semble avoir un développement mental légèrement supérieur à la moyenne.",
+          "url": "http://fondationscp.wikidot.com/scp-053",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-020",
+          "title": "Moisissure invisible",
+          "blurb": "SCP-020 est un organisme fongique à propagation rapide qui est susceptible d'affecter les sens et le comportement des êtres vivants, y compris les humains.",
+          "url": "http://fondationscp.wikidot.com/scp-020",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-020/scp020.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-003",
+          "title": "Carte-mère biologique",
+          "blurb": "SCP-003 est constitué de deux composants liés d'origine distincte, nommés SCP-003-1 et SCP-003-2.Les tests révèlent que SCP-003-1 est antérieur aux premiers circuits découverts de plusieurs milliers d'années.",
+          "url": "http://fondationscp.wikidot.com/scp-003",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-003/SCP-003a.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-352",
+          "title": "\"Baba Yaga\"",
+          "blurb": "SCP-352 apparaît comme une très vieille femme émaciée d'âge et de race indéterminée.SCP-352 parle le Russe ancien, mais avec un accent et un dialecte qui rendent la traduction très difficile.",
+          "url": "http://fondationscp.wikidot.com/scp-352",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-352/old-woman.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        },
+        {
+          "itemId": "scp-series-742",
+          "title": "Rétrovirus",
+          "blurb": "SCP-742 est un rétrovirus, environ ██ fois plus complexe que n'importe quel virus connu d'origine naturelle.Les cellules infectées sécrètent des hormones qui augmentent l'appétit.",
+          "url": "http://fondationscp.wikidot.com/scp-742",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-742/virus.jpg",
+          "sourceTags": [
+            "mind_affecting",
+            "biological"
+          ]
+        }
+      ]
     }
   ]
 }
