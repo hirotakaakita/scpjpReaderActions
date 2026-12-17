@@ -512,6 +512,20 @@
       "startedAt": "2026-12-17T19:18:11.080Z",
       "messageName": "projects/scpjp-reader/messages/3601617361219869428",
       "sentAt": "2026-12-17T19:18:13.470Z"
+    },
+    {
+      "id": "pt/2026-12-16",
+      "lang": "pt",
+      "window": "2026-12-16",
+      "items": [
+        {
+          "itemId": "weekly-006",
+          "titleJP": "Influência mental × Biológico"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-17T22:53:49.218Z"
     }
   ]
 }
