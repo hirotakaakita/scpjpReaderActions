@@ -172,13 +172,8 @@
       ]
     },
     "pig": {
-      "lastSentWindow": null,
-      "items": [
-        {
-          "itemId": "weekly-006",
-          "titleJP": "Mind-affecting × Biological"
-        }
-      ]
+      "lastSentWindow": "2026-12-16",
+      "items": []
     },
     "sl": {
       "lastSentWindow": "2026-11-25",
@@ -199,5 +194,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-16T11:04:58.312Z"
+  "updatedAt": "2026-12-17T19:18:11.080Z"
 }
