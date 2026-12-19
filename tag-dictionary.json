@@ -1123,6 +1123,12 @@
       ],
       "labels": {}
     },
+    "anhang": {
+      "aliases": [
+        "anhang"
+      ],
+      "labels": {}
+    },
     "animal": {
       "aliases": [
         "animal"
@@ -9757,6 +9763,12 @@
       ],
       "labels": {}
     },
+    "holiday-anthology": {
+      "aliases": [
+        "holiday-anthology"
+      ],
+      "labels": {}
+    },
     "holly-light": {
       "aliases": [
         "holly-light"
@@ -15273,6 +15285,12 @@
       ],
       "labels": {}
     },
+    "perception": {
+      "aliases": [
+        "perception"
+      ],
+      "labels": {}
+    },
     "percival-darke": {
       "aliases": [
         "percival-darke"
@@ -15981,6 +15999,12 @@
       ],
       "labels": {}
     },
+    "professor-funtastic": {
+      "aliases": [
+        "professor-funtastic"
+      ],
+      "labels": {}
+    },
     "professor-hutchinson": {
       "aliases": [
         "professor-hutchinson"
@@ -16116,6 +16140,12 @@
     "psw": {
       "aliases": [
         "psw"
+      ],
+      "labels": {}
+    },
+    "psychological": {
+      "aliases": [
+        "psychological"
       ],
       "labels": {}
     },
@@ -25943,6 +25973,12 @@
       ],
       "labels": {}
     },
+    "tag-2cf3340d4678634daed873fd": {
+      "aliases": [
+        "2026-즉흥경연-ko"
+      ],
+      "labels": {}
+    },
     "tag-2cf43436d18c6590f023c196": {
       "aliases": [
         "со_лпи:выпуск_76"
@@ -26008,6 +26044,12 @@
     "tag-2d65e43c181a024390874aab": {
       "aliases": [
         "뒤틀린-솔밭"
+      ],
+      "labels": {}
+    },
+    "tag-2d6bc4c5c89979101df3f483": {
+      "aliases": [
+        "absurdní"
       ],
       "labels": {}
     },
@@ -34845,6 +34887,12 @@
       ],
       "labels": {}
     },
+    "tag-6ab592f79a6738111b209e25": {
+      "aliases": [
+        "洪與虹博士"
+      ],
+      "labels": {}
+    },
     "tag-6abc9e8b55fa0a156c1b8065": {
       "aliases": [
         "yeniden-yazılan"
@@ -35654,6 +35702,12 @@
     "tag-6f92b588b1a52ec5342ca057": {
       "aliases": [
         "室内"
+      ],
+      "labels": {}
+    },
+    "tag-6fa058f527402ab511481dbc": {
+      "aliases": [
+        "存在しない色"
       ],
       "labels": {}
     },
@@ -39704,6 +39758,12 @@
     "tag-8a3f9d302d10f8a1b3d6c43f": {
       "aliases": [
         "mecânico"
+      ],
+      "labels": {}
+    },
+    "tag-8a4092b8328dadae2f88dfae": {
+      "aliases": [
+        "antología-festiva"
       ],
       "labels": {}
     },
@@ -46831,6 +46891,12 @@
       ],
       "labels": {}
     },
+    "tag-bab62726ffb4156c077f7dcf": {
+      "aliases": [
+        "형식부"
+      ],
+      "labels": {}
+    },
     "tag-babaf5748c3b994a2da5a288": {
       "aliases": [
         "đặc-sắc"
@@ -51613,6 +51679,12 @@
       ],
       "labels": {}
     },
+    "tag-d9134fb574f90b0af837e1fb": {
+      "aliases": [
+        "fantasía"
+      ],
+      "labels": {}
+    },
     "tag-d92ce5033cb4944ee02b2ecb": {
       "aliases": [
         "tiến-sĩ-lillihammer"
@@ -56248,6 +56320,12 @@
     "tag-f93241c93ddd9f103936f85e": {
       "aliases": [
         "скелет"
+      ],
+      "labels": {}
+    },
+    "tag-f938d95dc8feda862c4c7713": {
+      "aliases": [
+        "kuş"
       ],
       "labels": {}
     },
