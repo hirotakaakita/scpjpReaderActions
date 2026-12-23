@@ -608,6 +608,20 @@
       "startedAt": "2026-12-23T18:27:51.549Z",
       "messageName": "projects/scpjp-reader/messages/1949434363700339017",
       "sentAt": "2026-12-23T18:28:01.217Z"
+    },
+    {
+      "id": "fr/2026-12-23",
+      "lang": "fr",
+      "window": "2026-12-23",
+      "items": [
+        {
+          "itemId": "weekly-007",
+          "titleJP": "Humanoïde × Influence mentale"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-23T18:27:51.549Z"
     }
   ]
 }
