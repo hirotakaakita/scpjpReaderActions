@@ -624,6 +624,20 @@
       "startedAt": "2026-12-23T18:27:51.549Z",
       "messageName": "projects/scpjp-reader/messages/3025287031291110032",
       "sentAt": "2026-12-23T18:28:04.154Z"
+    },
+    {
+      "id": "it/2026-12-23",
+      "lang": "it",
+      "window": "2026-12-23",
+      "items": [
+        {
+          "itemId": "weekly-007",
+          "titleJP": "Umanoide × Influenza mentale"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-23T18:27:51.549Z"
     }
   ]
 }
