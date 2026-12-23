@@ -528,6 +528,20 @@
       "startedAt": "2026-12-17T22:53:49.218Z",
       "messageName": "projects/scpjp-reader/messages/-8306290075952621689",
       "sentAt": "2026-12-17T22:53:51.261Z"
+    },
+    {
+      "id": "cn/2026-12-23",
+      "lang": "cn",
+      "window": "2026-12-23",
+      "items": [
+        {
+          "itemId": "weekly-007",
+          "titleJP": "人形 × 精神影响"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-23T11:55:17.272Z"
     }
   ]
 }
