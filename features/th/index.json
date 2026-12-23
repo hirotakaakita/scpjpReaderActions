@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "รูปร่างมนุษย์ × ส่งผลต่อจิตใจ",
+      "introduction": "สำรวจหัวข้อ รูปร่างมนุษย์ × ส่งผลต่อจิตใจ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-122",
+          "title": "ไม่มีสัตว์ประหลาดอีกแล้ว",
+          "blurb": "SCP-122 เป็นไฟกลางคืนพลาสติกที่มีรูปร่างเหมือนดวงดาว ซึ่งคาดว่าถูกผลิตขึ้นระหว่างปี 1960 ถึง 1980 เมื่ออยู่ในสถานะมีพลัง…",
+          "url": "http://scp-th.wikidot.com/scp-122",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-122/Night_light.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-352",
+          "title": "บาบายากา",
+          "blurb": "SCP-352 มีลักษณะเป็นผู้หญิงที่ชราและผอมมากซึ่งไม่สามารถระบุอายุหรือเชื้อชาติได้ SCP-352 พูดภาษารัสเซียยุคก่อน แต่มีสำเนี…",
+          "url": "http://scp-th.wikidot.com/scp-352",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-352/old-woman.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "หลังเลิกเรียนที่ปิดตัวลง",
+          "blurb": "SCP-026 เป็นอาคารโรงเรียนรัฐบาลสาม (3) ชั้นที่ถูกสร้างขึ้นในปี ████ มีปีกที่เชื่อมต่อกับห้องโถงกลางอยู่สอง (2) ปีก ในปี …",
+          "url": "http://scp-th.wikidot.com/scp-026",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-026/SCP-026-A-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1460",
+          "title": "ชายที่อยู่ในฝัน",
+          "blurb": "SCP-1460 คือมนุษย์เพษชายเอเชีย-อเมริกันอายุ 32 ปีที่มีชื่อว่า [ข้อมูลถูกลบ] ,และเคยอาศัยอยู่ในเมือง ██████ รัฐ█████████ …",
+          "url": "http://scp-th.wikidot.com/scp-1460",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1460/scp1460.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1790",
+          "title": "เลย์ลา",
+          "blurb": "SCP-1790 เป็นความทรงจำและบุคลิกที่สะสมกันของมนุษย์ซึ่งสามารถคงอยู่หลังการเวียชีวิตได้โดยถ่ายทอดตนเองไปยังจิตของเด็กเกิดใ…",
+          "url": "http://scp-th.wikidot.com/scp-1790",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1790/mug1.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1080",
+          "title": "สถานที่รับเลี้ยงเด็ก",
+          "blurb": "SCP-1080 เป็นห้องสี่เหลี่ยมสีดำขนาดใหญ่ กว้าง 2 เมตร ยาว 3 เมตร และลึก 1.5 เมตร ให้ความรู้สึกว่าห้องแยกจากกันทั้งขนาดและ…",
+          "url": "http://scp-th.wikidot.com/scp-1080",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1080/scp-1080.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-230",
+          "title": "ชายผู้เกย์สุดๆ",
+          "blurb": "SCP-230 เป็นชายเชื้อสายคอเคเซียนซึ่งมีรูปร่างผอมบาง สูง 185 ซม.",
+          "url": "http://scp-th.wikidot.com/scp-230",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-230/Compound-3D-balls.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1799",
+          "title": "นาย”ขำขัน”",
+          "blurb": "SCP-1799 เป็นกึ่งมนุษย์เพศชายสูงราวๆ 1.2 ม.",
+          "url": "http://scp-th.wikidot.com/scp-1799",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1799/1799.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

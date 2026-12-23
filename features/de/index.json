@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Humanoid × Geistesbeeinflussend",
+      "introduction": "Entdecke das Thema „Humanoid × Geistesbeeinflussend“ und vergleiche Gemeinsamkeiten und Unterschiede dieser Anomalien.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-701",
+          "title": "Die Tragödie des gehängten Königs",
+          "blurb": "Historische Schätzungen gehen davon aus, dass das Stück in den vergangenen dreihundert Jahren zwischen █████ und █████ Leben gekostet hat.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-701",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-701/Volgun701.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "Die geschlossene Schule",
+          "blurb": "SCP-026 ist ein dreiteiliges (3) öffentliches Schulgebäude, das in ████ gebaut wurde.Das Gebäude weist starke Raumanomalien auf.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-026",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-026/SCP-026-A-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-7027",
+          "title": "A steht für Auslöschung",
+          "blurb": "Die Anomalie manifestiert sich zunächst als ein schwarzer, kreisförmiger Punkt mit einem Durchmesser von 15 bis 25 mm in der Mitte der Stirn der betroffenen Personen.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-7027",
+          "imageUrl": "https://i.imgur.com/KV77hvE.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-6005",
+          "title": "Cascadia",
+          "blurb": "SCP-6005 bezeichnet das Verschwinden von 1.943 Menschen in stark bewaldeten Bereichen der Bioregion Kaskadien zwischen 1985 und heute.Von keinem dieser Individuen sind jemals Spuren gefunden worden.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-6005",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-6005/dogmountain.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1348",
+          "title": "Innerstes Heiligtum",
+          "blurb": "Nach der ersten Entdeckung durch IAEO-Überwachungsgeräte am 03.06.2006 wurde angenommen, dass der Komplex einen syrischen Reaktor beherbergt.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-1348",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1348/1348-2.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1080",
+          "title": "Die Kinderkrippe",
+          "blurb": "Trotz der Ähnlichkeit enthält der Tank kein Wasser und hat keine Fenster.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-1080",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1080/scp-1080.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-352",
+          "title": "\"Baba Yaga\"",
+          "blurb": "SCP-352 hat das Erscheinungsbild einer sehr alten, faltigen Frau unbekannten Alters und Abstammung.SCP-352 spricht Altrussisch, allerdings mit einem Akzent und Dialekt, der eine Übersetzung sehr schwierig macht.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-352",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-352/352",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1529",
+          "title": "König des Berges",
+          "blurb": "SCP-1529 ist ein humanoides Individuum, das in der Nähe des Gipfels des Mt.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-1529",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1529/1529.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

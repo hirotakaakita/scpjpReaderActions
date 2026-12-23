@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Гуманоїд × Вплив на психіку",
+      "introduction": "Дослідіть тему «Гуманоїд × Вплив на психіку» та порівняйте спільні риси й відмінності цих аномалій.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-701",
+          "title": "\"Трагедія про Повішеного Короля\"",
+          "blurb": "Згідно з історичними оцінками, за останні три сотні років через цю п'єсу загинуло від █████ до █████ людей.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-701",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-701/Volgun701.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-122",
+          "title": "Більше ніяких монɔтрів",
+          "blurb": "Виявлено, що SCP-122 у включеному стані може випромінювати відчуття спокою, комфорту та безпеки для тих, хто знаходиться в радіусі приблизно 20 кілометрів.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-122",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-122/Night_light.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-5998",
+          "title": "Чоловік, Асцендент",
+          "blurb": "Тіло, яке під час виявлення було накрите товстою ковдрою, нагадує людину з кількома фізичними вадами (шість пальців на кожній з рук, три ока, кістяні вирости на спині).",
+          "url": "http://scp-ukrainian.wikidot.com/scp-5998",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--resized-images/scp-5998/mary/medium.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "Залишені після уроків",
+          "blurb": "SCP-026 — це триповерхова будівля школи, побудована у ████.Будівля складається з двох блоків, об'єднаних центральним фойє.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-026",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-026/SCP-026-A-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-784",
+          "title": "Різдвяний настрій",
+          "blurb": "SCP-784 — це мікрорайон у містечку ████, штат Техас.SCP-784 завжди покритий 12-33 см снігу, хоча на території SCP-784 відсутня будь-яка несезонна погода.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-784",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-784/scp-784-2.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-8332",
+          "title": "Чого може вартувати година?",
+          "blurb": "12-01-2024, 09:37:16 за північноамериканським східним часом, молодший науковий співробітник Джон Малер (SCP-8332-A), у віці 33 років, раптово зазнав повної зупинки серця в поєднанні з важкими, спонтанними травмами, нане…",
+          "url": "http://scp-ukrainian.wikidot.com/scp-8332",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8332/archive1",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1799",
+          "title": "Пан Сміх",
+          "blurb": "SCP-1799 — це гуманоїд чоловічої статі, зростом приблизно 1,2 метра, вагою 58 кілограмів.Об'єкт за фізичними характеристиками відповідає звичайному клоуну.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-1799",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1799/1799.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Маленька дівчинка",
+          "blurb": "SCP-053 виглядає як маленька 3-річна дівчинка.Вона має базові мовні навички та рівень психічного розвитку трохи вищий за середній.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-053",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

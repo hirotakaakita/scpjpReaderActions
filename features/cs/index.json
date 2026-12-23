@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Humanoidní × Ovlivnění mysli",
+      "introduction": "Prozkoumejte téma „Humanoidní × Ovlivnění mysli“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-701",
+          "title": "Tragédie o Oběšeném králi",
+          "blurb": "Hraní této hry je spojené s náhlým psychotickým a sebevražedným chováním mezi herci i diváky, spolu s manifestací záhadné postavy klasifikované jako SCP-701-1.",
+          "url": "http://scp-cs.wikidot.com/scp-701",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-701/Volgun701.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-6665",
+          "title": "BLACKBOX",
+          "blurb": "SCP-6665 sestává z 15 metrů vysokého biomechanického kuželovitého zařízení, levitačně ukotveného do vertikální polohy v areálu Oblasti-01.",
+          "url": "http://scp-cs.wikidot.com/scp-6665",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6665/nurse.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-352",
+          "title": "\"Baba Yaga\"",
+          "blurb": "SCP-352 se zdá být jako velice stará a vyhladovělá žena s nejasnou rasou a věkem.SCP-352 mluví starou ruštinou, ale s akcentem a dialektem, což velice komplikuje překlad.",
+          "url": "http://scp-cs.wikidot.com/scp-352",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-352/352",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-9923",
+          "title": "MÉDIUM A POSEL",
+          "blurb": "SCP-9923 je částečně vyplněná rovnice a nic víc:",
+          "url": "http://scp-cs.wikidot.com/scp-9923",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-9923/cloud-gate.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-4270",
+          "title": "Kadí Benjamin Harrison v Oválné pracovně??",
+          "blurb": "SCP-4270 je zachovalé tělo Benjamina Harrisona, 23.Další informace týkající se SCP-4270 jsou omezeny na personál s povolením úrovně 3/4270 nebo vyšším.",
+          "url": "http://scp-cs.wikidot.com/scp-4270",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-4270/benharris.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-9991",
+          "title": "Lapupu",
+          "blurb": "Před zastavením veškeré výroby bylo distribuováno odhadem 50 000 kusů.",
+          "url": "http://scp-cs.wikidot.com/scp-9991",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-9991/lapupu1.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Mladá dívka",
+          "blurb": "SCP-053 je malá, tříletá holčička.Je schopna základní mluvy a zdá se, že je napřed v mentálním vývoji.",
+          "url": "http://scp-cs.wikidot.com/scp-053",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-2284",
+          "title": "Mr. Lež",
+          "blurb": "SCP-2284 je humanoid mužského pohlaví původem z Indie a je téměř identický s SCP-2148.",
+          "url": "http://scp-cs.wikidot.com/scp-2284",
+          "imageUrl": "http://scp-cs.wikidot.com/local--files/scp-2284/Zru%C5%A1it.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

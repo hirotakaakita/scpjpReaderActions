@@ -2,84 +2,84 @@
   "version": 1,
   "languages": {
     "jp": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "en": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "cn": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "cs": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "de": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "es": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "fr": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "int": {
       "featureId": "weekly-001",
       "publishedAt": "2026-11-11T10:00:00.000Z"
     },
     "it": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "ko": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "ru": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "pl": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "pt": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "th": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "ua": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "vn": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "zh-tr": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "ar": {
       "featureId": "weekly-005",
       "publishedAt": "2026-12-09T10:00:00.000Z"
     },
     "el": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "hu": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "pig": {
       "featureId": "weekly-006",
@@ -94,12 +94,12 @@
       "publishedAt": "2026-12-09T10:00:00.000Z"
     },
     "sv": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     },
     "tr": {
-      "featureId": "weekly-006",
-      "publishedAt": "2026-12-16T10:00:00.000Z"
+      "featureId": "weekly-007",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
     }
   }
 }

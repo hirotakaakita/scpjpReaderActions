@@ -499,6 +499,70 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Människoliknande × Sinnespåverkan",
+      "introduction": "Utforska temat Människoliknande × Sinnespåverkan och jämför likheter och skillnader mellan dessa anomalier.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-026",
+          "title": "Fasthållande Efter Skolan",
+          "blurb": "SCP-026 är en offentlig skolbyggnad med tre (3) våningar byggd år ████.Den har två (2) flyglar anslutna till en central foajé.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-026",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-026/SCP-026-A-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-356",
+          "title": "Figurer På Stranden",
+          "blurb": "För närvarande finns det någonstans mellan 30 och 50 av dessa figurer, även om det är svårt om inte omöjligt att få ett riktigt huvudräkning.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-356",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-356/dbtw.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-701",
+          "title": "Den Hängda Kungens Tragedi",
+          "blurb": "Uppsättningar av pjäsen har kunnat kopplas till plötsliga psykoser och suicidalitet hos såväl skådespelare som publik, men har också vid flera tillfällen tyckts frammana ett självständigt objekt i form av en humanoid fi…",
+          "url": "https://scp-nd.wikidot.com/sv:scp-701",
+          "imageUrl": "http://scp-nd.wdfiles.com/local--files/sv%3Ascp-701/scp-701-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Ung Tjej",
+          "blurb": "SCP-053 verkar vara en liten treårig flicka.Hon kan grundläggande tal och verkar vara något över genomsnittet i mental utveckling.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-053",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-088",
+          "title": "Ödlekungen",
+          "blurb": "SCP-088 är en humanoid med reptil liknande drag som verkar ha mumifierats i en slö hållning.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-088",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Гуманоид × Воздействие на разум",
+      "introduction": "Изучите тему «Гуманоид × Воздействие на разум» и сравните общие черты и различия этих аномалий.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-701",
+          "title": "SCP-701 - «Трагедия о повешенном короле»",
+          "blurb": "Исторические данные свидетельствуют о том, что пьеса унесла жизни от █████ до █████ человек в течение последних трехсот лет.",
+          "url": "https://scpfoundation.net/scp-701",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-701/Volgun701.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "SCP-026 - Оставшиеся после уроков",
+          "blurb": "SCP-026 представляет собой трехэтажное здание школы, построенной в ████.Здание состоит из двух блоков, объединенных центральным фойе.",
+          "url": "https://scpfoundation.net/scp-026",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-026/SCP-026-A-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-4773",
+          "title": "SCP-4773-2",
+          "blurb": "SCP-4773-2 - бурый плюшевый медведь, набитый ватой и покрытый синтетическим мехом.Время от времени SCP-4773-2 взлетает на высоту от 10 до 70 см от пола и совершает разнонаправленные движения.",
+          "url": "https://scpfoundation.net/scp-4773",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-4773/scp-4773-Times-ru.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1529",
+          "title": "SCP-1529 - Царь горы",
+          "blurb": "SCP-1529 выглядит как человек среднего роста и телосложения и с головы до ног закутан в альпинистское обмундирование белого цвета, или одежду, похожую на него.",
+          "url": "https://scpfoundation.net/scp-1529",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-1529/1529-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-414",
+          "title": "SCP-414 - Лекарство горше болезни",
+          "blurb": "Степень асоциальности может варьироваться от легкой интровертности до полной социальной изоляции.",
+          "url": "https://scpfoundation.net/scp-414",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-414/414.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-2254",
+          "title": "SCP-2254 - Демон Ла Ир и Долина похоти",
+          "blurb": "SCP-2254 — агрессивная, крупная нематериальная сущность, содержащаяся в окрестностях Фаллона, Алабама.SCP-2254 невидим для невооружённого глаза и может быть обнаружен только с помощью инфракрасных камер.",
+          "url": "https://scpfoundation.net/scp-2254",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-2254/kaktus1.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-220",
+          "title": "SCP-220 - Два друга",
+          "blurb": "SCP-220 выказывает симптомы диссоциативного расстройства личности, поочередно обращаясь к себе и ведя себя как одна из двух личностей.",
+          "url": "https://scpfoundation.net/scp-220",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-220/oldcouple%2520%25281%2529-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-6699",
+          "title": "SCP-6699 - Ризома нашего ума",
+          "blurb": "Ризома была предложена Делёзом и Гваттари (1980) в \"Тысяче Плато\" в противовес древовидной структуре, связывающей содержимое с центром.",
+          "url": "https://scpfoundation.net/scp-6699",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-6699/Network2.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

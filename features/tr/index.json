@@ -538,6 +538,100 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "İnsansı × Zihinsel etki",
+      "introduction": "“İnsansı × Zihinsel etki” temasını keşfedin ve bu anomalilerin benzerliklerini ve farklarını karşılaştırın.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-026",
+          "title": "Okul Sonrası Ceza",
+          "blurb": "SCP-026 ████'da inşa edilmiş üç (3) katlı bir devlet okulu binasıdır.Binanın ana salonuna çıkan iki (2) kanadı bulunmaktadır.",
+          "url": "https://scpvakfi.wikidot.com/scp-026",
+          "imageUrl": "https://scpvakfi.wdfiles.com/local--files/scp-026/026-A.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-701",
+          "title": "Asılmış Kral'ın Trajedisi",
+          "blurb": "Tarihi hesaplamalar, oyun yüzünden son üç yüz yılda alınan can sayınının █████ ile █████ arasında olduğunu tahmin etmektedir.",
+          "url": "https://scpvakfi.wikidot.com/scp-701",
+          "imageUrl": "https://scpvakfi.wdfiles.com/local--files/scp-701/Volgun701.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-122",
+          "title": "Artık Canavarlar Yok",
+          "blurb": "SCP-122 Kayan yıldız tasarımında bir çocuk gece lambasıdır.Güç beslemeli bir durumda olduğunda, SCP-122 14-20 lx arasında çıkar.",
+          "url": "https://scpvakfi.wikidot.com/scp-122",
+          "imageUrl": "https://scpvakfi.wdfiles.com/local--files/scp-122/122.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1799",
+          "title": "Mr. Laugh",
+          "blurb": "SCP-1799, 1.2 metre boyunda ve 58kg ağırlığında olan erkek bir insansıdır.SCP-1799'un fiziksel özellikleri bir palyaçoyu andırır: Saçı uzamaz, derisinin rengi yoktur, burnu kıpkırmızıdır ve uzun ayakları vardır.",
+          "url": "https://scpvakfi.wikidot.com/scp-1799",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1799/1799.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1295",
+          "title": "Meg's Diner",
+          "blurb": "SCP-1295, her gün saat 9:00 ve 18:00 arası, ███ otoyolu ██'da olan \"Meg'in Güzel Y'mekleri\" isminde bir lokantanın müşterisi olan, 4 kişiden oluşan bir grup yetişkin erkeğe topluca verilmiş isimdir.",
+          "url": "https://scpvakfi.wikidot.com/scp-1295",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-126",
+          "title": "Görünmez Arkadaş",
+          "blurb": "SCP-126, kadın sesiyle birden fazla dilde konuşma ve menzil içindeki herhangi bir kişiyle sohbet etme yeteneğine sahip, duyarlı bir varlıktır.",
+          "url": "https://scpvakfi.wikidot.com/scp-126",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-953",
+          "title": "Polimorfik İnsansı",
+          "blurb": "SCP-953 yaklaşık 8 kg ağırlığında dişi bir Kızıl Tilkidir (Vulpes vulpes); omurgası 26.omur civarında dokuz ayrı kuyruğa ayrılmaktadır.",
+          "url": "https://scpvakfi.wikidot.com/scp-953",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-088",
+          "title": "Sürüngen Kral",
+          "blurb": "Buna rağmen, SCP-088, yalnızca mevcut muhafaza alanından daha misafirperver bir ortama tekrar maruz kalırsa iyileşebileceği bir hazırda bekletme durumundadır.",
+          "url": "https://scpvakfi.wikidot.com/scp-088",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Humanoidalny × Wpływ na umysł",
+      "introduction": "Poznaj temat „Humanoidalny × Wpływ na umysł” i porównaj podobieństwa oraz różnice między tymi anomaliami.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-701",
+          "title": "Tragedia Powieszonego Króla",
+          "blurb": "Historyczne szacunki wskazują, iż na przestrzeni ostatnich trzystu lat sztukę obejrzało od █████ do █████ osób.",
+          "url": "http://scp-pl.wikidot.com/scp-701",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-701/Volgun701.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "Szkolny areszt",
+          "blurb": "SCP-026 to trzypiętrowy budynek szkoły publicznej, wybudowanej w roku ████.Budynek wykazuje anomalie przestrzenne.",
+          "url": "http://scp-pl.wikidot.com/scp-026",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-026/SCP-026-A-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-3840",
+          "title": "Stoimy na straży twej",
+          "blurb": "SCP-3840 jest wychudzonym humanoidem, który manifestuje się na terenie Kanadyjskiej tajgi.",
+          "url": "http://scp-pl.wikidot.com/scp-3840",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-3840/Spray-Valley-Szmurlo.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-2284",
+          "title": "Pan Kłamstwo",
+          "blurb": "SCP-2284 jest humanoidem płci męskiej pochodzenia indyjskiego, który jest prawie identyczny genetycznie co SCP-2148.",
+          "url": "http://scp-pl.wikidot.com/scp-2284",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-2284/Cancel.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-4773",
+          "title": "i pluszowy miś",
+          "blurb": "SCP-4773-2 to brązowy pluszowy miś, wykonany ze sztucznego futra i bawełny.Ze względu na wydarzenia uważa się, że anomalia posiada dodatkowe efekty wpływające na umysł.",
+          "url": "http://scp-pl.wikidot.com/scp-4773",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-4773/Times.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-2852",
+          "title": "Kuzyn Johnny",
+          "blurb": "Instancje SCP-2852 przybierają wygląd białego mężczyzny w średnim wieku.Oczy instancji SCP-2852, choć z daleka wyglądają nieanomalnie, są osadzone w gniazdach bez żadnego połączenia nerwowego.",
+          "url": "http://scp-pl.wikidot.com/scp-2852",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2852/scpdad.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-122",
+          "title": "Koniec z potworami",
+          "blurb": "Kiedy SCP-122 znajdzie się w stanie zasilania wydziela uczucie spokoju, przyjemności i bezpieczeństwa osobom, które znajdują się w zasięgu ok. 20 km od obiektu.",
+          "url": "http://scp-pl.wikidot.com/scp-122",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-122/Night_light.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-8972",
+          "title": "Wydmuszka",
+          "blurb": "SCP-8972 to ludzki mężczyzna w wieku 50 lat.Wszystkie osoby, które wyraźnie zobaczą twarz SCP-8972, bezpośrednio lub pośrednio, zyskają pełną wiedzę co do psychiki podmiotu — tj.",
+          "url": "http://scp-pl.wikidot.com/scp-8972",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8972/catcher.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

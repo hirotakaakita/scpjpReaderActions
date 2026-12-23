@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Hình người × Ảnh hưởng tâm trí",
+      "introduction": "Khám phá chủ đề «Hình người × Ảnh hưởng tâm trí» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-5998",
+          "title": "Nhân Loại, Thăng Hoa",
+          "blurb": "SCP-5998 là một xác chết đóng băng trong tư thế quỳ gối ở phía nam Bắc Cực, tại tọa độ 86°07'10.6\"N, 69°13'10.6\"W.SCP-5998 vẫn chưa bị phân hủy kể từ khi được phát hiện.",
+          "url": "https://scp-vn.wikidot.com/scp-5998",
+          "imageUrl": "https://scp-vn.wdfiles.com/local--resized-images/scp-5998/mary/medium.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-6503",
+          "title": "Summus Pontifex Legitimus, hay còn gọi là Mecha Công Giáo",
+          "blurb": "Tài liệu sau đề cập đến một dị thể hiện được quản thúc chung bởi Tổ Chức và Chân Trời Khởi Nguyên.Các thuật ngữ thông thường trong bài đã được sửa đổi để tương thích với tài liệu AGS của Chân Trời Khởi Nguyên.",
+          "url": "https://scp-vn.wikidot.com/scp-6503",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6503/wald",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-5010",
+          "title": "Bà Già Thám Tử",
+          "blurb": "Không quá 3 cá nhân được có mặt đồng thời trong vùng lân cận của SRU này, trừ khi theo lệnh của một nghiên cứu viên cấp cao.",
+          "url": "https://scp-vn.wikidot.com/scp-5010",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--resized-images/scp-5010/MissMabel2.5/medium.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-701",
+          "title": "Bi Kịch Của Vua Treo Cổ",
+          "blurb": "SCP-701, Bi Kịch của Vua Treo Cổ, là một vở bi kịch về trả thù được viết vào thời Caroline, chia thành 5 hồi.Theo ước tính lịch sự thì số người chết vì vở kịch nằm giữa █████ và █████ trong suốt ba trăm năm vừa qua.",
+          "url": "https://scp-vn.wikidot.com/scp-701",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-701/Volgun701.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "Cấm Túc Sau Giờ Học",
+          "blurb": "SCP-026 là một ngôi trường công lập ba (3) tầng được xây dựng vào năm ████.Ngôi trường này gồm hai (2) dãy phòng học hai bên kết nối với một tiền sảnh nằm ở trung tâm.",
+          "url": "https://scp-vn.wikidot.com/scp-026",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-026/SCP-026-A-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-2852",
+          "title": "Anh Họ Johnny",
+          "blurb": "Các cá thể SCP-2852 có vẻ ngoài giống với một người đàn ông trung niên da trắng.Cơ thể chúng được cấu tạo từ mô cơ vân, với tóc và răng cấu tạo từ chitin theo cách tương tự như các loài họ Cicadidae về mặt hóa học.",
+          "url": "https://scp-vn.wikidot.com/scp-2852",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2852/scpdad.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-6766",
+          "title": "Để Biết Mọi Đá Sỏi",
+          "blurb": "SCP-6766 là một Thực thể Siêu linh Dạng người Cấp-V1 có bản chất ôn hòa.Hàng ngày có hàng ngàn trường hợp xuất hiện SCP-6766 được ghi nhận bởi camera giám sát ở nhiều nơi trên thế giới.",
+          "url": "https://scp-vn.wikidot.com/scp-6766",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6766/with_staff.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-4773",
+          "title": "và một con gấu nhồi bông",
+          "blurb": "SCP-4773-2 thường xuyên trôi nổi cách mặt đất trong khoảng từ 10 đến 70 centimét thành từng giai đoạn ngắt quãng và di chuyển không theo quy luật nào.",
+          "url": "https://scp-vn.wikidot.com/scp-4773",
+          "imageUrl": "https://scp-vn.wdfiles.com/local--files/scp-4773/Times.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

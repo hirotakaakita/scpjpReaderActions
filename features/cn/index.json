@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "人形 × 精神影响",
+      "introduction": "围绕“人形 × 精神影响”，对比这些异常的共同点与差异。",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-2600",
+          "title": "空盒子",
+          "blurb": "SCP-2600是一套共计八台的CRT1电视。一名男性个体，被确认为是█████ ████████，KGB的在美国工作的前特工，已于1991逝世。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-2600",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-2600/2600",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-352",
+          "title": "“雅加婆婆”",
+          "blurb": "SCP-352看起来是一个非常年迈且瘦弱的女性，有着不确定的年龄和种族。SCP-352的内部表现出与普通人类女性没有区别，有着肌肉，骨骼以及符合其年龄的器官。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-352",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-352/352",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-8022",
+          "title": "以梦为马，一砖一瓦",
+          "blurb": "SCP-8022是一标准的8英寸x2.25英寸x4英寸（20.32厘米x2.54厘米x10.16厘米）红色粘土砖。应当注意的是，SCP-8022的异常效应并不会为受击对象带来任何保护，以使其免于钝力打击所致的潜在身体或精神创伤。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-8022",
+          "imageUrl": "http://scpsandboxcn.wikidot.com/local--files/dr-c10v3r-scp-8033/Brick.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "课后禁闭",
+          "blurb": "SCP-026是一栋建筑于████年的三层公立学校建筑。它在于████年因为发现其平面图与蓝图不匹配而被废弃（见采访记录026-01）。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-026",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-026/SCP-026-A-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-3840",
+          "title": "人民护卫者",
+          "blurb": "SCP-3840是一名瘦弱的人型生物，出现在加拿大的北部森林区。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-3840",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-3840/Spray-Valley-Szmurlo.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-9365",
+          "title": "美国最新一位亿万富豪",
+          "blurb": "SCP-9365是25岁的孟加拉裔男性Muhammad Hossain（绰号“Bahul”），现居加利福利亚州洛杉矶市。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-9365",
+          "imageUrl": "https://scp-sandbox-3.wdfiles.com/local--files/feathersnore/Babul.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-4917",
+          "title": "法律与梦神",
+          "blurb": "SCP-4917是西部梦神理念圈的执法与司法系统。若人员在睡眠中且在西部梦神集团内犯罪，其将被人形执法实体（编号为SCP-4917-A）逮捕，并依照梦神梦境法1在法庭审判（编号为SCP-4917-B）中被判处刑罚。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-4917",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-4917/dreampolice.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-4694",
+          "title": "超时空传销",
+          "blurb": "SCP-4694是一自发产生的超维现象，在本现实内显现为一多层级营销公司（MLM）1。作为一名已认可的合作伙伴，你将参与自我肯定、正向行动（比如家庭祝福）、公司超越世界的学习机会、以及，如果你是一位无生育能力的人类男性，那家庭角色复位。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-4694",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--resized-images/scp-4694/Agent2/medium.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

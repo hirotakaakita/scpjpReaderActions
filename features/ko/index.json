@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "인간형 × 정신 영향",
+      "introduction": "「인간형 × 정신 영향」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-701",
+          "title": "목매달린 왕의 비극",
+          "blurb": "SCP-701은 목매달린 왕의 비극이라는 캐롤라인 시대의 5막짜리 복수극이다.이 연극을 공연하면 갑작스런 정신병적 행동과 자살 행동을 보이며, 이러한 행동은 관객과 공연자 모두에게 나타난다.",
+          "url": "https://scpko.wikidot.com/scp-701",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-701/Volgun701.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-5856",
+          "title": "사회적 상호작용",
+          "blurb": "SCP-5856은 사회조작sociokinetic 및 원격 감정이입이 가능한 인간형 독립체로, 회의실 안에 영구 혼미 상태를 유지하고 있다.SCP-5856은 자신의 존재를 어떤 형태로든 알고 있는 독립체와의 모든 긴밀한 사회적 유대 관계를 조작할 수 있다.",
+          "url": "https://scpko.wikidot.com/scp-5856",
+          "imageUrl": "https://topia.wdfiles.com/local--files/malice-norm/dtbmw.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-4773",
+          "title": "와 봉제 곰 인형",
+          "blurb": "SCP-4773-2는 갈색의 봉제 곰인형으로 인조 모피와 솜으로 이루어져 있다.SCP-4773-2는 주기적으로 바닥에서 10에서 70 센티미터 정도 떨어져서 부양하여, 불규칙한 패턴으로 이동한다.",
+          "url": "https://scpko.wikidot.com/scp-4773",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-4773/Times.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "소녀",
+          "blurb": "SCP-053은 3살 정도의 소녀로 보인다.기본적인 말을 할 수 있으며, 정신 발달은 평균보다 약간 높은 것으로 보인다.",
+          "url": "https://scpko.wikidot.com/scp-053",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-053/SCP-0053.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-5904",
+          "title": "비인적자원",
+          "blurb": "구성요소 코드 보기 SCP-5904-C 특수 격리 절차: SCP-5904 비디오테이프는 제43기지에 있는 3번 고성능 데이터 보관시설에 저장한다.I/O METATRON은 비칸데르니드 테크니컬미디어 상표가 붙은 비디오테이프를 찾아 온라인상에서 관련 목록을 탐색한다.",
+          "url": "https://scpko.wikidot.com/scp-5904",
+          "imageUrl": "https://scp-wiki.wikidot.com/local--files/grigori-karpin-s-author-page/Tape3-corrected",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-5648",
+          "title": "(항상 치아와 함께하는) 록펠러 박사",
+          "blurb": "SCP-5648은 안경을 쓴 백인 노년 남성의 모습을 한 인간형 개체다.SCP-5648의 피부는 매우 건조하여, 움직이거나 누군가와 물리적 접촉을 할 때마다 피부가 벗겨지거나 상당량의 각질이 생긴다.",
+          "url": "https://scpko.wikidot.com/scp-5648",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-5648/53250235_767c56f97c_b.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-4855",
+          "title": "쇠 덫 같은 마음",
+          "blurb": "SCP-4855는 74세의 아프리카계 미국인 여성으로, 법적 성명은 에드위나 드레이크이며, 노스 다코타 ██████████에 거주한다.SCP-4855는 정보, 심리, 밈, 항밈 변칙에 면역이다.",
+          "url": "https://scpko.wikidot.com/scp-4855",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-4855/SCP-4855-ver%202",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-2852",
+          "title": "사촌 조니",
+          "blurb": "SCP-2852 개체는 중년의 백인 남성의 모습을 하고 있다.생물학적으로 SCP-2852 개체의 세포는 유전적으로 인간의 것과 동일하다.",
+          "url": "https://scpko.wikidot.com/scp-2852",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-2852/scpdad.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Humanoide × Influencia mental",
+      "introduction": "Explora el tema «Humanoide × Influencia mental» y compara las semejanzas y diferencias de estas anomalías.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-701",
+          "title": "La Tragedia del Rey Ahorcado",
+          "blurb": "Las estimaciones históricas ubican el número de vidas tomadas por la obra entre █████ y █████ dentro del período desde hace trescientos años.",
+          "url": "http://lafundacionscp.wikidot.com/scp-701",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-701/Volgun701.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-5998",
+          "title": "El Hombre Ascendente",
+          "blurb": "SCP-5998 es un cuerpo arrodillado, disecado y congelado ubicado al sur del Polo Norte (en 86°07'10.6\"N, 69°13'10.6\"W).Este mundo de horrores y antiguas distorsiones en la realidad está fundamentalmente roto.",
+          "url": "http://lafundacionscp.wikidot.com/scp-5998",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-5998/mary.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-414",
+          "title": "A Pesar de Todo, Creo Que Prefiero Seguir Enfermo",
+          "blurb": "SCP-414 comienzan cuando un humanoide en una máscara circular, referido como SCP-414-1, aparece en frente de un humano objetivo.",
+          "url": "http://lafundacionscp.wikidot.com/scp-414",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-414/scp-414.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1529",
+          "title": "Rey de la Montaña",
+          "blurb": "SCP-1529 es un individuo humanoide que reside cerca de la cumbre del monte Everest en Nepal, por encima de la marca de los 8.000 metros conocida como la \"zona de la muerte\", donde se cree que la aclimatación humana es i…",
+          "url": "http://lafundacionscp.wikidot.com/scp-1529",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-1529/1529.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-6699",
+          "title": "El Rizoma de Nuestras Mentes",
+          "blurb": "!NIVEL 5: ALTO SECRETO!El acceso o la difusión no autorizados de estos archivos se castiga con la amnestización forzosa y el despido de la Fundación SCP.",
+          "url": "http://lafundacionscp.wikidot.com/scp-6699",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-6699/SCP-6699-1.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-2852",
+          "title": "Primo Johnny",
+          "blurb": "Biológicamente, las células de las instancias de SCP-2852 son genéticamente idénticas y humanas; sin embargo, las instancias no tienen órganos identificables.",
+          "url": "http://lafundacionscp.wikidot.com/scp-2852",
+          "imageUrl": "https://imgur.com/eXtwXNk.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "Retención después de la Escuela",
+          "blurb": "SCP-026 es una escuela pública de tres (3) pisos construida en ████.El edificio demuestra anomalías espaciales.",
+          "url": "http://lafundacionscp.wikidot.com/scp-026",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-026/SCP-026-A-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-2254",
+          "title": "El Demonio La Hire y el Valle de la Lujuria",
+          "blurb": "La forma de SCP-2254 es la de un humanoide extremadamente distorsionado, de unos 12,8 m de altura, con los brazos extremadamente distendidos y seis piernas2, cuello y cara deformes, cabello grueso a lo largo de los homb…",
+          "url": "http://lafundacionscp.wikidot.com/scp-2254",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-2254/SCP-2254.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

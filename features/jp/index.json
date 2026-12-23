@@ -462,6 +462,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "その人のそばで変わるもの",
+      "introduction": "顔を合わせる。声を聞く。一緒に過ごす。人の姿をした存在との距離が、心に何をもたらすのか。",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-jp-4000",
+          "title": "忌名",
+          "blurb": "\"管理者\"は初期の財団において最高意思決定権を持つ個人(図 2.1)のために設けられた役職でしたが、その権限が後に発足した13名のメンバーからなるO5評議会へと順次に移譲されたことから、当該の称号は長らく名誉職位としてのみ用いられていまし…",
+          "url": "http://scp-jp.wikidot.com/scp-4000-jp",
+          "imageUrl": "https://scp-jp-storage.wdfiles.com/local--files/file%3A5644609-250-jsri/SCP-4000-JP.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-1442",
+          "title": "限りある命",
+          "blurb": "SCP-1442-JPを中心とした推定半径約2.5 mの範囲で脳機能が完全に停止した人物 (総称として“SCP-1442-JP-A”に指定) は、機能停止から約10秒が経過した時点で全ての生命活動を再開します。",
+          "url": "http://scp-jp.wikidot.com/scp-1442-jp",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-1442-jp/SCP1442JPB.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-2955",
+          "title": "亡きCN兄貴の為のセプテット",
+          "blurb": "主にSCP-2650-JP異常性によって、当報告書が作成宇宙（以下、基底宇宙）から下位創作世界へ転移した人物に発現する変容現象であり、その下位創作世界の登場人物と一致する評価される外見的特徴に変容します。",
+          "url": "http://scp-jp.wikidot.com/scp-2955-jp",
+          "imageUrl": "https://scp-jp-storage.wdfiles.com/local--files/file%3A3461191-12-f1cs/d-4505.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-2931",
+          "title": "あの子だけのおともだち",
+          "blurb": "SCP-2931-JPは認識災害を有する異常な絵画群の総称です。",
+          "url": "http://scp-jp.wikidot.com/scp-2931-jp",
+          "imageUrl": "https://scp-jp-storage.wdfiles.com/local--files/file%3A4589204-47-tynx/%E3%82%88%E3%82%8B",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-2493",
+          "title": "破顔",
+          "blurb": "SCP-2493-JPは異常な性質を有する明晰夢です。周囲の建造物に異常な点は見られないものの、人間を含めた生命体は確認できない。",
+          "url": "http://scp-jp.wikidot.com/scp-2493-jp",
+          "imageUrl": "https://scp-jp-storage.wikidot.com/local--files/file:4294355-14-939v/F7C155FB-85F6-4A3D-949B-C6920D85B9E1.jpeg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-411",
+          "title": "尊い犠牲",
+          "blurb": "SCP-411-JPは40代の男性のように見える、身長1.91m、体重79.6kgの人型生物です。",
+          "url": "http://scp-jp.wikidot.com/scp-411-jp",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-411-jp/411jp.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-1343",
+          "title": "日奉柃",
+          "blurb": "SCP-1343-JPの保持する「日奉」姓は財団が収容している複数の人型異常存在が有する稀有な姓と一致しており、それらとの関連性の調査が進行中です。",
+          "url": "http://scp-jp.wikidot.com/scp-1343-jp",
+          "imageUrl": "https://scp-jp-storage.wikidot.com/local--files/file:3671347-50-8j1d/Hisagi.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-1455",
+          "title": "「私が望んだことだから」",
+          "blurb": "SCP-1455-JP-Aはモンゴロイド系の女性に見える実体です。ただし、衣装及びSCP-1455-JP-Aの耐久性、運動性能は一般的な布製品や同年代の人間の女性と同等のものです。",
+          "url": "http://scp-jp.wikidot.com/scp-1455-jp",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-1455-jp/shoujo.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -549,6 +549,98 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Ανθρωπόμορφα × Επίδραση στον νου",
+      "introduction": "Εξερευνήστε το θέμα «Ανθρωπόμορφα × Επίδραση στον νου» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-701",
+          "title": "Η Τραγωδία του Κρεμασμένου Βασιλιά",
+          "blurb": "Οι ιστορικές εκτιμήσεις τοποθετούν τον αριθμό των ζωών που διεκδικεί το έργο μεταξύ █████ και █████ τα τελευταία τριακόσια χρόνια.",
+          "url": "https://scp-el.wikidot.com/scp-701",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-701/Volgun701.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-122",
+          "title": "Όχι Άλλα Τέρατα",
+          "blurb": "Το SCP-122 είναι ένα παιδικό φωτάκι νυχτός στο σχεδιασμό ενός στυλιζαρισμένου αστέριου.Όταν βρίσκεται σε κατάσταση τροφοδοσίας, το SCP-122 αφήνει μεταξύ 14-20 lx.",
+          "url": "https://scp-el.wikidot.com/scp-122",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-122/122-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "Κράτηση σχολείου",
+          "blurb": "Το SCP-026 είναι ένα τριώροφο (3) κτίριο δημόσιου σχολείου που χτίστηκε το ████.Διαθέτει δύο (2) πτέρυγες που συνδέονται με ένα κεντρικό φουαγιέ.",
+          "url": "https://scp-el.wikidot.com/scp-026",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-600",
+          "title": "\"Αυτός ο τύπος\"",
+          "blurb": "Το άτομο είναι γενικά χωρίς χαρακτηριστικά του προσώπου, εξωτερικά αυτιά, νύχια, μαλλιά, γεννητικά όργανα και πρωκτό.",
+          "url": "https://scp-el.wikidot.com/scp-600",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-343",
+          "title": "\"Θεός\"",
+          "blurb": "SCP-343 ανακαλύφθηκε περπατώντας στους δρόμους της Πράγας και συνελήφθη από ένα μέλος του προσωπικού που είδε να εξαφανίζεται για να επανεμφανιστεί σε μια ταράτσα.",
+          "url": "https://scp-el.wikidot.com/scp-343",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-056",
+          "title": "Ένα όμορφο άτομο",
+          "blurb": "Η πιο συνηθισμένη μορφή του είναι ένας όμορφος άντρας ηλικίας περίπου 25 ετών, ντυμένος με ρούχα παρόμοιας εμφάνισης με αυτό του προσωπικού που το φυλάσσει, αλλά υψηλής ποιότητας και αισθητικής αξίας.",
+          "url": "https://scp-el.wikidot.com/scp-056",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-305",
+          "title": "Ο Ψιθυριστής",
+          "blurb": "Οι απομακρυσμένες εγγραφές του SCP-305 δείχνουν ότι παραμένει σταθερό ανά πάσα στιγμή, ακόμη και όταν αλληλεπιδρά με ανθρώπινα υποκείμενα.",
+          "url": "https://scp-el.wikidot.com/scp-305",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-126",
+          "title": "Αόρατη Φίλη",
+          "blurb": "Το SCP-126 είναι ευαίσθητο, με τη δυνατότητα να μιλά σε πολλές γλώσσες με γυναικεία φωνή και να συνομιλεί με οποιοδήποτε θέμα εντός εμβέλειας.",
+          "url": "https://scp-el.wikidot.com/scp-126",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

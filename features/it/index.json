@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Umanoide × Influenza mentale",
+      "introduction": "Esplora il tema «Umanoide × Influenza mentale» e confronta somiglianze e differenze di queste anomalie.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-701",
+          "title": "La Tragedia del Re Impiccato",
+          "blurb": "Secondo le stime storiche, il numero di vittime causate da questo spettacolo teatrale negli ultimi 300 anni è compreso fra █████ e █████.",
+          "url": "http://fondazionescp.wikidot.com/scp-701",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-701/Volgun701.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "Punizione Dopo Scuola",
+          "blurb": "È stata dichiarata inagibile nel ████ dopo che è stato scoperto che il piano terra non corrispondeva ai progetti dell'edificio (vedi Registro Interrogatorio 026-01).",
+          "url": "http://fondazionescp.wikidot.com/scp-026",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-026/SCP-026-A-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-2852",
+          "title": "Cugino Johnny",
+          "blurb": "Biologicamente, le cellule delle istanze di SCP-2852 sono geneticamente identiche a quelle umane; tuttavia, le istanze non hanno organi identificabili.",
+          "url": "http://fondazionescp.wikidot.com/scp-2852",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-2852/scpdad.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-6624",
+          "title": "Il Maestro del Rancore",
+          "blurb": "SCP-6624 è un apparato capace di riprodurre musica corale possedente specifici attributi anomali in base alla composizione.",
+          "url": "http://fondazionescp.wikidot.com/scp-6624",
+          "imageUrl": "https://i.imgur.com/Zg2TWoL.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-122",
+          "title": "Niente Più Mostri",
+          "blurb": "In base a quanto riportato, quando è acceso, SCP-122 è in grado di trasmettere un senso di calma, conforto e sicurezza agli individui nel raggio di circa 20 km.",
+          "url": "http://fondazionescp.wikidot.com/scp-122",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-122/Night_light.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-2254",
+          "title": "Il Demone La Hire e la Valle della Lussuria",
+          "blurb": "SCP-2254 è una gigantesca entità incorporea ostile confinata nella cittadina di Fallon, in Alabama.SCP-2254 è invisibile a occhio nudo e lo si può osservare solo tramite videocamere a infrarossi.",
+          "url": "http://fondazionescp.wikidot.com/scp-2254",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2254/littleriver.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-5998",
+          "title": "Uomo, Ascendente",
+          "blurb": "SCP-5998 è un cadavere essiccato e congelato in una posizione inginocchiata.È situato verso la zona sud del Polo Nord, presso le coordinate 86°07'10.6 \"N, 69°13'10.6\" W.",
+          "url": "http://fondazionescp.wikidot.com/scp-5998",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-5998/mary",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-5358",
+          "title": "Vlorschidia",
+          "blurb": "Le proprietà anomale di SCP-5358-1 si attivano ogni volta che un soggetto visualizza l'intera istanza senza interruzioni.",
+          "url": "http://fondazionescp.wikidot.com/scp-5358",
+          "imageUrl": "https://fondazionescp.wdfiles.com/local--files/scp-5358/posterinstance-IT.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

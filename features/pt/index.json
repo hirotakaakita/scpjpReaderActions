@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Humanoide × Influência mental",
+      "introduction": "Explore o tema «Humanoide × Influência mental» e compare as semelhanças e diferenças entre estas anomalias.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-701",
+          "title": "A Tragédia do Rei Enforcado",
+          "blurb": "SCP-701, A Tragédia do Rei Enforcado, é uma tragédia de vingança da era Carolina em cinco atos.Estimativas históricas apontam o número de vidas clamadas pela peça entre █████ e █████ durante os trezentos anos passados.",
+          "url": "http://scp-pt-br.wikidot.com/scp-701",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-701/Volgun701.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "Detenção Depois das Aulas",
+          "blurb": "SCP-026 é uma escola pública de três (3) andares construída em ████.O prédio apresenta anomalias espaciais.",
+          "url": "http://scp-pt-br.wikidot.com/scp-026",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-026/SCP-026-A-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-2852",
+          "title": "Primo Johnny",
+          "blurb": "SCP-2852 é uma entidade anômala, que geralmente se assemelha a um homem branco de meia-idade.Biologicamente, as células de SCP-2852 são geneticamente idênticas e humanas; No entanto, não possui órgãos identificáveis.",
+          "url": "http://scp-pt-br.wikidot.com/scp-2852",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-2852/scpdad.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-122",
+          "title": "chega de monstros.",
+          "blurb": "Como tal, sabe-se que alivia os sintomas das condições psicológicas atualmente predominantes nos indivíduos.",
+          "url": "http://scp-pt-br.wikidot.com/scp-122",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-122/Night_light.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1529",
+          "title": "Rei da Montanha",
+          "blurb": "SCP-1529 é um indivíduo humanoide residente próximo ao cume do Mt.Everest em Nepal, acima dos 8.000 metros na marca da \"zona da morte\" onde acredita-se que a adaptação climática humana é impossível.",
+          "url": "http://scp-pt-br.wikidot.com/scp-1529",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1529/1529.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-2600",
+          "title": "A Caixa Vazia",
+          "blurb": "Todas as saídas externas foram cobertas e as informações de direitos autorais na parte inferior da unidade foram substituídas por uma etiqueta que diz \"MK-PRO-8-POL\".",
+          "url": "http://scp-pt-br.wikidot.com/scp-2600",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-2600/2600",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-352",
+          "title": "\"Baba Yaga\"",
+          "blurb": "SCP-352 parece ser uma mulher velha e emaciada de idade e raça indeterminadas.SCP-352 fala em russo antigo, mas com um sotaque e dialeto que tornam tradução muito difícil.",
+          "url": "http://scp-pt-br.wikidot.com/scp-352",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-352/352",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-220",
+          "title": "Companhia de Dois",
+          "blurb": "SCP-220 é um humano multirracial do sexo masculino, falante do inglês e com 76 anos de idade em 15/05/12.",
+          "url": "http://scp-pt-br.wikidot.com/scp-220",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-220/oldcouple%20%281%29-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

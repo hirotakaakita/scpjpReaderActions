@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Humanoïde × Influence mentale",
+      "introduction": "Explorez le thème « Humanoïde × Influence mentale » et comparez les points communs et les différences de ces anomalies.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-701",
+          "title": "La Tragédie du Roi Pendu",
+          "blurb": "Les estimations historiques évaluent le nombre de victimes de cette pièce entre █████ et █████ au cours des trois cent (300) dernières années.",
+          "url": "http://fondationscp.wikidot.com/scp-701",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-701/Volgun701.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-303",
+          "title": "L'Homme à la porte",
+          "blurb": "Les témoins décrivent SCP-303 comme une silhouette humanoïde, nue, asexuée, émaciée, avec une peau d’un brun rougeâtre.",
+          "url": "http://fondationscp.wikidot.com/scp-303",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-303/SCP303.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-600",
+          "title": "\"Ce type\"",
+          "blurb": "SCP-600 est un humanoïde d'environ 1,7 m de hauteur, avec une stature approximative d'un homme adulte de poids moyen pour sa hauteur.",
+          "url": "http://fondationscp.wikidot.com/scp-600",
+          "imageUrl": "https://raw.githubusercontent.com/FondationSCP/module-de-credit/main/img/blank.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-2284",
+          "title": "M. Menteur",
+          "blurb": "SCP-2284 est un humanoïde mâle d'origine indienne, presque génétiquement identique à SCP-2148.",
+          "url": "http://fondationscp.wikidot.com/scp-2284",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-2284/Change.PNG",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-122",
+          "title": "Plus aucun monstre",
+          "blurb": "SCP-122 est une veilleuse pour enfants dont le motif représente une étoile filante stylisée.Quand il est dans son état actif, SCP-122 émet entre 14 et 20 Lux.",
+          "url": "http://fondationscp.wikidot.com/scp-122",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-122/122-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-3002",
+          "title": "Tentatives d'assassinat de la pensée",
+          "blurb": "Les détenus affectés sont tous capables de se rappeler un jour spécifique de leur enfance.",
+          "url": "http://fondationscp.wikidot.com/scp-3002",
+          "imageUrl": "https://raw.githubusercontent.com/FondationSCP/module-de-credit/main/img/blank.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "Retenue scolaire",
+          "blurb": "SCP-026 est le bâtiment d'une école publique de trois (3) étages bâti en ████.Le bâtiment montre des anomalies spatiales.",
+          "url": "http://fondationscp.wikidot.com/scp-026",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-026/026-A.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1799",
+          "title": "M. Rigolo",
+          "blurb": "SCP-1799 est un humanoïde de sexe masculin, mesurant approximativement 1,2 mètres de haut et pesant 58 kg.",
+          "url": "http://fondationscp.wikidot.com/scp-1799",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--resized-images/scp-1799/New1799/medium.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

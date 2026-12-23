@@ -454,6 +454,98 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Emberalak × Elmebefolyásolás",
+      "introduction": "Fedezze fel a(z) „Emberalak × Elmebefolyásolás” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-1348",
+          "title": "Belső Szentély",
+          "blurb": "Amikor az IAEA megfigyelői 2006/06/03-án felfedezték, a komplexumban egy szíriai reaktornak adott otthont.",
+          "url": "https://scp-hu.wikidot.com/scp-1348",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1348/1348-2.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-701",
+          "title": "Az Akasztott Király Tragédiája",
+          "blurb": "SCP-701, Az Akasztott Király Tragédiája, egy I.Az Akasztott Király Tragédiája előadások nem mindig végződnek kitöréssel.",
+          "url": "https://scp-hu.wikidot.com/scp-701",
+          "imageUrl": "https://scp-hu.wdfiles.com/local--files/scp-701/Volgun701.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "Iskolautáni Visszatérés",
+          "blurb": "SCP-026 egy háromszintes állami iskolaépület ami ████████ lett építve.Az Alapítvány figyelmébe került miután számos eltűnések a területen az elhagyatott épület meglátogatásához voltak fűzve.",
+          "url": "https://scp-hu.wikidot.com/scp-026",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-056",
+          "title": "Egy Gyönyörű Személy",
+          "blurb": "SCP-056 változó méretű, nemű, és kinézetű lény, mely ezen tulajdonságai a környezetétől, különösen a körülötte lévő érző lényektől függően változtatja.",
+          "url": "https://scp-hu.wikidot.com/scp-056",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-029",
+          "title": "A Sötétség Leánya",
+          "blurb": "SCP-029 látszólag egy ázsiai-indiai származású, serdülő nő.Úgy tűnik, alopecia universalisban szenved.",
+          "url": "https://scp-hu.wikidot.com/scp-029",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1295",
+          "title": "Megék Étkezője",
+          "blurb": "SCP-1295 egy kollektív csoportosulás, akik egy négy (4) idős férfiből álló csoport, akik pártfogolják „Meg’s Good Eatin”-t az ███ autópálya, ██ melletti éttermet, minden nap 09:00 és 18:00 között.",
+          "url": "https://scp-hu.wikidot.com/scp-1295",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-343",
+          "title": "\"Isten\"",
+          "blurb": "SCP-343 egy kinézetre rassz nélküli férfi humanoid, aki látszólag mindenható képességekkel rendelkezik.",
+          "url": "https://scp-hu.wikidot.com/scp-343",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-053",
+          "title": "Fiatal Lány",
+          "blurb": "SCP-053 külseje megegyezik egy 3 éves kislányéval.Képes kezdetleges beszédre és a korához képest kicsivel átlag feletti értelmi képességeket mutat.",
+          "url": "https://scp-hu.wikidot.com/scp-053",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "Humanoid × Mind-affecting",
+      "introduction": "Explore Humanoid × Mind-affecting: compare what these SCPs have in common and how their anomalies differ.",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-2852",
+          "title": "Cousin Johnny",
+          "blurb": "Instances of SCP-2852 have the appearance of a middle-aged white male.Biologically, the cells of SCP-2852 instances are genetically identical and human; however, instances do not have any identifiable organs.",
+          "url": "https://scp-wiki.wikidot.com/scp-2852",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2852/scpdad.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-026",
+          "title": "Afterschool Retention",
+          "blurb": "SCP-026 is a three (3) story public school building built in ████.The building demonstrates spatial anomalies.",
+          "url": "https://scp-wiki.wikidot.com/scp-026",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-026/SCP-026-A-new.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1529",
+          "title": "King of the Mountain",
+          "blurb": "SCP-1529 is a humanoid individual residing near the summit of Mt.Everest in Nepal, above the 8,000 meter \"death zone\" mark where human acclimatization is believed to be impossible.",
+          "url": "https://scp-wiki.wikidot.com/scp-1529",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1529/1529.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-4773",
+          "title": "and a stuffed bear",
+          "blurb": "SCP-4773-2 is a brown, stuffed bear composed of synthetic fur and cotton.Due to events, it is suspected that the anomaly possesses some secondary mind-affecting effects.",
+          "url": "https://scp-wiki.wikidot.com/scp-4773",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-4773/Times.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-122",
+          "title": "no more monstɘrs.",
+          "blurb": "When in a powered state, SCP-122 has been reported to be able to exude a sense of calmness, comfort, and safety to those within a roughly 20-kilometer radius.",
+          "url": "https://scp-wiki.wikidot.com/scp-122",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-122/Night_light.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-8008",
+          "title": "Time Pervert",
+          "blurb": "Tachyon bursts usually indicate significant alterations to consensus history (CK-Class reality restructuring scenarios).",
+          "url": "https://scp-wiki.wikidot.com/scp-8008",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8008/timepervertsplash2.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-1348",
+          "title": "Inner Sanctum",
+          "blurb": "Per intergovernmental compact with the Israeli and Syrian governments, Foundation agents responded, containing SCP-1348-01, 02, and 03 and constructing the Site 87 Containment Unit.",
+          "url": "https://scp-wiki.wikidot.com/scp-1348",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1348/1348-2.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-6005",
+          "title": "Cascadia",
+          "blurb": "SCP-6005 refers to the disappearances of 1,943 people in heavily wooded areas of the Cascadia bioregion between 1985 and the present day.No trace of any of these individuals has ever been found.",
+          "url": "https://scp-wiki.wikidot.com/scp-6005",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6005/dogmountain.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }

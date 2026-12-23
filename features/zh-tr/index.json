@@ -553,6 +553,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-007",
+      "themeId": "humanoid-mind_affecting",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "title": "人形 × 精神影響",
+      "introduction": "圍繞「人形 × 精神影響」，對比這些異常的共同點與差異。",
+      "coverImage": "features/images/weekly-007-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-zh-995",
+          "title": "消 失 的 五 分 鐘",
+          "blurb": "正在公路上面奔馳行駛的你，是被基金會派來調查這條公路的第一批研究員，你只知道它曾經是一個被規定好的編號異常，但它具有符號危害2的強烈性質，而你必須要將這一切的事實視為真，不能反駁在這份文件中的任何一點事實。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-zh-995",
+          "imageUrl": "https://i.ibb.co/yXqXfrv/Picsart-22-04-26-00-14-46-670.jpg",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-zh-094",
+          "title": "失敗作",
+          "blurb": "當受試者吸入足量濃度時，該藥劑理論上將使受試者心中產生積極正向的情緒，並表現出較高的抗壓力。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-zh-094",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-zh-666",
+          "title": "被生命所厭惡者",
+          "blurb": "SCP-ZH-666為一成年人類男性，實際年齡不詳，外表約為20至30歲左右的黑髮黃種人，無明顯外表缺陷與特徵，而氧氣被證實是不需要的。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-zh-666",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-zh-745",
+          "title": "第陸參籤：渡黑水記",
+          "blurb": "本檔案建成於八月中旬，此時以鹿港鎮溟求村為中心的彰化縣及鄰近縣市正在遭受明顯違背氣候系統的異常豪雨天候，雨水已淹沒該村超過四成的面積。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-zh-745",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-3002",
+          "title": "活埋想法的嘗試",
+          "blurb": "SCP-3002是一段特殊記憶，為印第安納州拉法葉鄰近的南石監獄85%的囚犯所共有。Fairbank醫生在心理學相關的論壇對共有記憶的描述，最後被正因另一異常在監控該論壇的特工留意，從而使基金會注意到此事。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-3002",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-zh-937",
+          "title": "丙子籤：鬼島",
+          "blurb": "該實體並沒有固定的尺寸或外型，但基本特徵是擁有類似人類女性的外貌，倖存者的目擊報告（無論是現實世界或非現實世界的體驗）都指出該實體有黑色的長髮，其餘特徵則無一定的描述。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-zh-937",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-zh-554",
+          "title": "幫我開三槍",
+          "blurb": "SCP-ZH-554是會發生在Site-ZH-11的典型事件，由時間異常部觀測發現後確認為異常。SCP-ZH-554的成因未知，超形上學部懷疑該事件屬於敘事異常，相關研究正在進行中。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-zh-554",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        },
+        {
+          "itemId": "scp-series-6665",
+          "title": "黑條",
+          "blurb": "SCP-6665是黑條計畫，當前負責了基金會數據庫中，所有機密資訊的編輯作業。SCP-6665由15公尺高的生物力學圓錐裝置構成，位於Site-01內部的垂直懸浮裝置之中。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-6665",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "humanoid",
+            "mind_affecting"
+          ]
+        }
+      ]
     }
   ]
 }
