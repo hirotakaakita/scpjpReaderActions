@@ -640,6 +640,20 @@
       "startedAt": "2026-12-23T18:27:51.549Z",
       "messageName": "projects/scpjp-reader/messages/-5376392800624850459",
       "sentAt": "2026-12-23T18:28:07.268Z"
+    },
+    {
+      "id": "pl/2026-12-23",
+      "lang": "pl",
+      "window": "2026-12-23",
+      "items": [
+        {
+          "itemId": "weekly-007",
+          "titleJP": "Humanoidalny × Wpływ na umysł"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-23T18:27:51.549Z"
     }
   ]
 }
