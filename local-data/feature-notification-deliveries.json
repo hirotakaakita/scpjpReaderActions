@@ -560,6 +560,20 @@
       "startedAt": "2026-12-23T11:55:17.272Z",
       "messageName": "projects/scpjp-reader/messages/-2962050912936176660",
       "sentAt": "2026-12-23T11:55:22.777Z"
+    },
+    {
+      "id": "cs/2026-12-23",
+      "lang": "cs",
+      "window": "2026-12-23",
+      "items": [
+        {
+          "itemId": "weekly-007",
+          "titleJP": "Humanoidní × Ovlivnění mysli"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-23T18:27:51.549Z"
     }
   ]
 }
