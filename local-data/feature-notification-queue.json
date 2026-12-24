@@ -2,13 +2,8 @@
   "version": 1,
   "pending": {
     "jp": {
-      "lastSentWindow": "2026-11-18",
-      "items": [
-        {
-          "itemId": "weekly-007",
-          "titleJP": "その人のそばで変わるもの"
-        }
-      ]
+      "lastSentWindow": "2026-12-23",
+      "items": []
     },
     "en": {
       "lastSentWindow": "2026-12-09",
@@ -149,5 +144,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-23T18:27:51.549Z"
+  "updatedAt": "2026-12-24T10:52:24.133Z"
 }
