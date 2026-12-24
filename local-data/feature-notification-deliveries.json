@@ -736,6 +736,20 @@
       "startedAt": "2026-12-24T10:52:24.133Z",
       "messageName": "projects/scpjp-reader/messages/6574228663643822252",
       "sentAt": "2026-12-24T10:52:31.047Z"
+    },
+    {
+      "id": "ua/2026-12-23",
+      "lang": "ua",
+      "window": "2026-12-23",
+      "items": [
+        {
+          "itemId": "weekly-007",
+          "titleJP": "Гуманоїд × Вплив на психіку"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-24T17:31:10.727Z"
     }
   ]
 }
