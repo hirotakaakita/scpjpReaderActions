@@ -74,13 +74,8 @@
       ]
     },
     "ua": {
-      "lastSentWindow": "2026-11-18",
-      "items": [
-        {
-          "itemId": "weekly-007",
-          "titleJP": "Гуманоїд × Вплив на психіку"
-        }
-      ]
+      "lastSentWindow": "2026-12-23",
+      "items": []
     },
     "vn": {
       "lastSentWindow": "2026-11-18",
@@ -139,5 +134,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-24T10:52:24.133Z"
+  "updatedAt": "2026-12-24T17:31:10.727Z"
 }
