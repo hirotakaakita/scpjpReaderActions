@@ -720,6 +720,20 @@
       "startedAt": "2026-12-24T10:52:24.133Z",
       "messageName": "projects/scpjp-reader/messages/4205386034736974636",
       "sentAt": "2026-12-24T10:52:26.695Z"
+    },
+    {
+      "id": "ko/2026-12-23",
+      "lang": "ko",
+      "window": "2026-12-23",
+      "items": [
+        {
+          "itemId": "weekly-007",
+          "titleJP": "인간형 × 정신 영향"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-24T10:52:24.133Z"
     }
   ]
 }
