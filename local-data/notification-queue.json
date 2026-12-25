@@ -2,11 +2,109 @@
   "version": 1,
   "pending": {
     "jp": {
-      "items": [],
+      "items": [
+        {
+          "itemId": "scp-series-1392",
+          "titleJP": "機能する瀉血しゃけつ器"
+        },
+        {
+          "itemId": "scp-series-1573",
+          "titleJP": "最近の子供ときたら"
+        },
+        {
+          "itemId": "scp-series-5415",
+          "titleJP": "ゴモラの百二十日"
+        },
+        {
+          "itemId": "scp-series-5994",
+          "titleJP": "ブタではブタを塗り替えられない"
+        },
+        {
+          "itemId": "scp-series-8024",
+          "titleJP": "テュポーン"
+        },
+        {
+          "itemId": "scp-series-8994",
+          "titleJP": "\"呪文盗み\""
+        },
+        {
+          "itemId": "scp-series-9415",
+          "titleJP": "セカンドチャンス"
+        },
+        {
+          "itemId": "scp-series-9496",
+          "titleJP": "アップ・ヘリー・アー: 自分の望みは自分が知ってるだろ？"
+        },
+        {
+          "itemId": "scp-series-jp-2239",
+          "titleJP": "どんなカタチになっても……だからね？"
+        },
+        {
+          "itemId": "scp-series-jp-3078",
+          "titleJP": "戦術求解部門と人型マインスイーパー"
+        },
+        {
+          "itemId": "scp-series-jp-3877",
+          "titleJP": "肉体は死んでも肉体は死なない"
+        },
+        {
+          "itemId": "scp-series-jp-4081",
+          "titleJP": "ばいんばいん"
+        },
+        {
+          "itemId": "scp-series-jp-4905",
+          "titleJP": "物語に不可欠な印刷機"
+        }
+      ],
       "lastSentWindow": "2026-12-19"
     },
     "en": {
-      "items": [],
+      "items": [
+        {
+          "itemId": "scp-series-9526",
+          "titleJP": "How Director Dearil Lost His Balls"
+        },
+        {
+          "itemId": "scp-series-9567",
+          "titleJP": "[ACCESS DENIED]"
+        },
+        {
+          "itemId": "scp-series-9574",
+          "titleJP": "Lapis ad Legendum (or, The Reading Stone)"
+        },
+        {
+          "itemId": "scp-series-9586",
+          "titleJP": "Vessels of the Vagabond"
+        },
+        {
+          "itemId": "scp-series-9617",
+          "titleJP": "The Ever-Growing Burl?"
+        },
+        {
+          "itemId": "scp-series-9624",
+          "titleJP": "Errant Enigma"
+        },
+        {
+          "itemId": "scp-series-9634",
+          "titleJP": "Red Nose Bumper"
+        },
+        {
+          "itemId": "scp-series-9637",
+          "titleJP": "Portunalia: What's Behind Door Number Ⅰ"
+        },
+        {
+          "itemId": "scp-series-9641",
+          "titleJP": "Bathrooms Wiki"
+        },
+        {
+          "itemId": "scp-series-9675",
+          "titleJP": "International Day of Human Spaceflight: Our Summit"
+        },
+        {
+          "itemId": "joke-scps-341",
+          "titleJP": "Hmm… D-341, yeah, that's a good number."
+        }
+      ],
       "lastSentWindow": "2026-12-19"
     },
     "cn": {
@@ -494,6 +592,42 @@
         {
           "itemId": "scp-series-cn-4649",
           "titleJP": "[禁止访问]"
+        },
+        {
+          "itemId": "scp-series-9637",
+          "titleJP": "波图努斯节：I号门后面是什么"
+        },
+        {
+          "itemId": "scp-series-9675",
+          "titleJP": "国际载人航天日：我们的巅峰"
+        },
+        {
+          "itemId": "scp-series-9689",
+          "titleJP": "友谊日：负担"
+        },
+        {
+          "itemId": "scp-series-9701",
+          "titleJP": "但是你听说过兔子在月球上的故事吗？"
+        },
+        {
+          "itemId": "scp-series-cn-4287",
+          "titleJP": "八面体"
+        },
+        {
+          "itemId": "scp-series-cn-4323",
+          "titleJP": "不小心坐进去的"
+        },
+        {
+          "itemId": "scp-series-cn-4373",
+          "titleJP": "天上飘的是什么"
+        },
+        {
+          "itemId": "scp-series-cn-4593",
+          "titleJP": "历史程序书"
+        },
+        {
+          "itemId": "scp-series-cn-4735",
+          "titleJP": "记录了试题的试卷"
         }
       ],
       "lastSentWindow": "2026-11-15"
@@ -665,6 +799,14 @@
         {
           "itemId": "scp-series-es-396",
           "titleJP": "En el Cielo Azafranado"
+        },
+        {
+          "itemId": "scp-series-9829",
+          "titleJP": "Día de Pi: El Círculo de la Vida"
+        },
+        {
+          "itemId": "joke-scps-666-and-a-half-j",
+          "titleJP": "Las Rugientes Llamas del Infierno"
         }
       ],
       "lastSentWindow": "2026-11-15"
@@ -694,6 +836,22 @@
         {
           "itemId": "scp-series-7832",
           "titleJP": "Juste. Trois. Mots."
+        },
+        {
+          "itemId": "scp-series-4538",
+          "titleJP": "Flash ! Bam ! Alakazam !"
+        },
+        {
+          "itemId": "scp-series-6124",
+          "titleJP": "Passage de vaches"
+        },
+        {
+          "itemId": "scp-series-9035",
+          "titleJP": "Fondationland®"
+        },
+        {
+          "itemId": "scp-series-fr-825",
+          "titleJP": "1"
         }
       ],
       "lastSentWindow": "2026-11-08"
@@ -707,12 +865,61 @@
         {
           "itemId": "scp-series-it-273",
           "titleJP": "\"Cave Idus Martias\""
+        },
+        {
+          "itemId": "scp-series-it-237",
+          "titleJP": "Eterna Velocità Onnipresente"
         }
       ],
       "lastSentWindow": "2026-11-15"
     },
     "ko": {
-      "items": [],
+      "items": [
+        {
+          "itemId": "scp-series-4287",
+          "titleJP": "P. 피죤 올림"
+        },
+        {
+          "itemId": "scp-series-5703",
+          "titleJP": "로리 해먼드, 크리스마스는 집에서"
+        },
+        {
+          "itemId": "scp-series-6837",
+          "titleJP": "쿵 쾅 쿵 쾅"
+        },
+        {
+          "itemId": "scp-series-6895",
+          "titleJP": "니콜라스 경이 우리 마을에 오신대"
+        },
+        {
+          "itemId": "scp-series-ko-1092",
+          "titleJP": "퍼스트 펭귄 효과"
+        },
+        {
+          "itemId": "scp-series-ko-1351",
+          "titleJP": "치유"
+        },
+        {
+          "itemId": "scp-series-ko-1352",
+          "titleJP": "목격"
+        },
+        {
+          "itemId": "scp-series-ko-1406",
+          "titleJP": "삵(칡 아님)"
+        },
+        {
+          "itemId": "scp-series-ko-1571",
+          "titleJP": "확보·격리·보호 SCP 재단 1571화"
+        },
+        {
+          "itemId": "scp-series-ko-1587",
+          "titleJP": "검회색의 오피스"
+        },
+        {
+          "itemId": "scp-series-ko-1826",
+          "titleJP": "달이 뜨는 밤"
+        }
+      ],
       "lastSentWindow": "2026-12-19"
     },
     "pl": {
@@ -744,12 +951,21 @@
         {
           "itemId": "scp-series-pl-403",
           "titleJP": "Portal"
+        },
+        {
+          "itemId": "scp-series-4475",
+          "titleJP": "Cześć i dzięki za mleko"
         }
       ],
       "lastSentWindow": "2026-11-08"
     },
     "pt": {
-      "items": [],
+      "items": [
+        {
+          "itemId": "scp-series-6067",
+          "titleJP": "Reciclone"
+        }
+      ],
       "lastSentWindow": "2026-12-19"
     },
     "th": {
@@ -859,6 +1075,10 @@
         {
           "itemId": "scp-series-1737",
           "titleJP": "Trọng Tài"
+        },
+        {
+          "itemId": "scp-series-vn-116",
+          "titleJP": "Đàm Đạo Âm Nhạc"
         }
       ],
       "lastSentWindow": "2026-11-08"
@@ -896,6 +1116,18 @@
         {
           "itemId": "scp-series-zh-513",
           "titleJP": "《第II版誤傳部新進人員測驗》"
+        },
+        {
+          "itemId": "scp-series-9178",
+          "titleJP": "[ACCESS DENIED]"
+        },
+        {
+          "itemId": "scp-series-9426",
+          "titleJP": "[ACCESS DENIED]"
+        },
+        {
+          "itemId": "scp-series-9635",
+          "titleJP": "[ACCESS DENIED]"
         }
       ],
       "lastSentWindow": "2026-11-08"
@@ -1249,6 +1481,10 @@
         {
           "itemId": "scp-series-6780",
           "titleJP": "SCP-6780 - «здаровье от дадо» при поддержке Vikander-Kneed"
+        },
+        {
+          "itemId": "scp-series-067-ua",
+          "titleJP": "SCP-067-UA - Антропоцентризм"
         }
       ],
       "lastSentWindow": "2026-11-15"
@@ -1348,10 +1584,14 @@
         {
           "itemId": "scp-series-462",
           "titleJP": "Kaçış Arabası"
+        },
+        {
+          "itemId": "scp-series-996",
+          "titleJP": "Kırık Topoloji"
         }
       ],
       "lastSentWindow": null
     }
   },
-  "updatedAt": "2026-12-20T22:45:39.801Z"
+  "updatedAt": "2026-12-25T13:52:10.077Z"
 }

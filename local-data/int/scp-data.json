@@ -1,8 +1,8 @@
 {
   "totalCount": 24,
   "language": "int",
-  "timestamp": "2026-12-19T12:25:37.389Z",
-  "duration": 21,
+  "timestamp": "2026-12-25T13:47:05.491Z",
+  "duration": 20,
   "status": "completed",
   "statistics": {
     "translated": 24,
@@ -41,13 +41,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "bd797ee18f9c09d385469cdc1d541d7af8c40e26289fc1dc435c7e498b33a31e"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "144ac584f2409fb0cc4d0642a2d45e27af24e60c6ccbe379e7f0c1655f5dd26a"
     },
     {
       "itemId": "scp-series-int-002",
@@ -84,13 +84,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "4d610915e28e3054e05d160cc4e129f79bca7fa18ede9c2f4a8268d01b26315e"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "a3d07a99685002fd641ded3db6ed1bfe82138205f42bcf8ab93694fbd00f8f84"
     },
     {
       "itemId": "scp-series-int-003",
@@ -179,13 +179,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "cd32202457edc294d0d3f958ce270c868fc057e7961776e2b4045533cc364e33"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "eb1e1bc753032d53dae9b27d3df9b787c2dc384b7d222bfbe7c3323ed14c8616"
     },
     {
       "itemId": "scp-series-int-004",
@@ -230,13 +230,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "db66d39b0db31f9315cd196dca67ffaa659942a780eb90178b2ec61ba189d315"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "c7def732f6912cbec1062af597d96f5ed6a35d72faf940a41debdf60fd421bf6"
     },
     {
       "itemId": "scp-series-int-005",
@@ -317,13 +317,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "a3fe858b844ac2373c0b7d63e089425d29c410e7baffd76699426ad350635a77"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "2be6849f982beb27f2b7384ff9466a479e3da5cb8c7129cb9a06a5e6103386c9"
     },
     {
       "itemId": "scp-series-int-006",
@@ -372,13 +372,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "28f08965cb3f92f0d1b33df2c2597f9b82d576a83ad0c63c1db67a0a96ef9631"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "ed6faaf8cd135b97daf6acfb981c398266f806b067695477c721fa7028087718"
     },
     {
       "itemId": "scp-series-int-007",
@@ -451,13 +451,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "3d8c0bfff5da494971a79b24444bce72e0caf225cbd74eb7c47e744a56225b4e"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "1f5b5ec70fc3435d1f2bab066079105aaab43b6e6aa5c0bf82c593226c747f18"
     },
     {
       "itemId": "scp-series-int-008",
@@ -534,13 +534,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "2c2c6bb51aef794aeca2b909205d282f8ad05f0d541e1497d8b7a780b1e9fa29"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "95f1d3726e67839d11d7a31430ebd702a16dfe79d975d74bfebefe08a91deb06"
     },
     {
       "itemId": "scp-series-int-009",
@@ -609,13 +609,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "915aeddc9af5623561a952a6703d5532f1d67790cc6af72c8232c8ec1291bfd6"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "15373386ea5a33010c61bc99e1235fef7f6768e4e9d6d798596874ad90b6e44a"
     },
     {
       "itemId": "scp-series-int-010",
@@ -700,13 +700,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "fad2a2634f35173fe93bf81d670861ba5fb14cbafed307c27bb06225d9a21247"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "aa42423ffbe00261867ff490f0f4d7362795f0abe523711768d33886a085fa24"
     },
     {
       "itemId": "scp-series-int-011",
@@ -763,13 +763,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "65196ae54e372669464f3e5abb66a00c4ed8990ed7208db4084b1d24943ec894"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "9df2b6c6a8c28d58dd78659409bf570af822af39b42a78924e5df13d26584b46"
     },
     {
       "itemId": "scp-series-int-012",
@@ -830,13 +830,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "272016971d0d8ff1db6fba2a97d5187cc02aed396c2009db4ed16e91c89a2bca"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "5c0bf8e9ba45206e1d9b438c7c03a0a93a07c7951988360b5cf5f496c2994107"
     },
     {
       "itemId": "scp-series-int-013",
@@ -889,13 +889,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "400b1cd0418fe9040219db84f14dde1c999699abd35752a7168d2a645b8b8564"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "2c296e6045e99e52dac441c16a67422bbdd3cd1528615f652b7286cd5f4ba3df"
     },
     {
       "itemId": "scp-series-int-014",
@@ -956,13 +956,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "eaac68195ae0b0456b07c8bd1d39129f500d68a0fbdee4af8d2f02e97c374002"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "f8fa7938282f63e1eb9030d9c75335acd42ffadc98f0e04b73791212bb1ad303"
     },
     {
       "itemId": "scp-series-int-015",
@@ -1007,13 +1007,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "1032da96a723d0c8e84f2ef717f90e1cbe186fb3d6f5f39082eceec929a773d9"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "46659882ebc990a165a066d9676d3d5e9ab2c6b5c0adfee1d075b7453e705fdf"
     },
     {
       "itemId": "scp-series-int-021",
@@ -1090,13 +1090,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "8554ce9d59b7815f873535fd6762c48728d7f9994b220c28ad0d4892a1f66551"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "f9817a8678cb6fc1b761e7f47f8fea6e2889af533a4e5f5cec69f8ba399fe1cb"
     },
     {
       "itemId": "scp-series-int-042",
@@ -1149,13 +1149,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "2af177422ec5e7fa0fc8cfdd9e9684c1ff5b9b66e2491d7d24015f3ad83416c9"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "73130ea655ab0275b5696dbae3d1d7cf4c796f6925afd8de02bdbcad893a61fa"
     },
     {
       "itemId": "scp-series-int-045",
@@ -1252,13 +1252,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "c0cf6807a7b9b1a88205b001c7b0ae3d368796f5a4057c8996159362df577cda"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "f4d7cdfcc980dc42d15e2e6aa13e21bff43ee98a8d925d30fe6900f6183c7446"
     },
     {
       "itemId": "scp-series-int-050",
@@ -1323,13 +1323,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "a6516e1b18250b8dc1f4cc4c7bdf017011f14a4d5b832b0a3c55af121f373725"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "3a3973ef921bb50432e22c605409f71ae2649a3a2e5f99c57aa1bfbd58913c79"
     },
     {
       "itemId": "scp-series-int-055",
@@ -1362,13 +1362,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "95a524f6c23fa88f67d9b742368e1112af4c18b77f61229609e7073b8295d53c"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "5b4f9eb9a7262982937204a28f071aab4d447ad29141c1c45dfb66ac49f19ff8"
     },
     {
       "itemId": "scp-series-int-057",
@@ -1449,13 +1449,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "3e5b732e90dd9ada135c626de465653fd62ce81e7c347d81c8973d08884dc4e6"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "8795bf25b5bfb21b51a4cf4439c99630de6514c050653ed3d009738bd0bb6156"
     },
     {
       "itemId": "scp-series-int-075",
@@ -1572,13 +1572,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "db62ef9ef11132df6bf309c0967c9e93ec58c79c6b4379995c812b6afe46eb03"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "ca711fa9c5599e6618e0483f535dd4921da337f7207e4353e11ad966890cdd39"
     },
     {
       "itemId": "scp-series-int-097",
@@ -1643,13 +1643,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "46d863d000ba1bd244e54a845053ec6be939c35406c2f4729c04ddbd9a0a0eb9"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "aee6b7664ee895bebd3b5b2ee9a4d5c1c8cbba6bbb627439cc52bdf2688fe8ec"
     },
     {
       "itemId": "scp-series-int-099",
@@ -1706,13 +1706,13 @@
       "extractedFrom": "int-hub",
       "pageType": "scp-series-int",
       "contentType": "scp",
-      "lastUpdated": "2026-12-18T08:12:32.523Z",
+      "lastUpdated": "2026-12-25T07:34:29.228Z",
       "createdAt": "2026-08-01T10:55:17.661Z",
       "translatedLanguages": [
         "int"
       ],
-      "descriptionCheckedAt": "2026-12-19T12:04:26.279Z",
-      "descriptionContentSha256": "a8e8df4fbd64a7e88770979b9ed8fb5757eb81621c8f4ee4175969a9529899cd"
+      "descriptionCheckedAt": "2026-12-25T12:14:28.509Z",
+      "descriptionContentSha256": "e3fe81db86a9c51bd06efddd35549273f85e4aa1c5f35957d1110c3e41392ca8"
     }
   ],
   "tagSchemaVersion": 2

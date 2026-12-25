@@ -6732,6 +6732,42 @@
     ]
   },
   {
+    "id": "anhang",
+    "aliases": [
+      "anhang"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "animal",
     "aliases": [
       "animal"
@@ -58290,6 +58326,42 @@
     ]
   },
   {
+    "id": "holiday-anthology",
+    "aliases": [
+      "holiday-anthology"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "holly-light",
     "aliases": [
       "holly-light"
@@ -90515,6 +90587,42 @@
     ]
   },
   {
+    "id": "perception",
+    "aliases": [
+      "perception"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "percival-darke",
     "aliases": [
       "percival-darke"
@@ -94640,6 +94748,42 @@
     ]
   },
   {
+    "id": "professor-funtastic",
+    "aliases": [
+      "professor-funtastic"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "professor-hutchinson",
     "aliases": [
       "professor-hutchinson"
@@ -95435,6 +95579,42 @@
     "id": "psw",
     "aliases": [
       "psw"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "psychological",
+    "aliases": [
+      "psychological"
     ],
     "missing": [
       "ru",
@@ -153007,6 +153187,42 @@
     ]
   },
   {
+    "id": "tag-2cf3340d4678634daed873fd",
+    "aliases": [
+      "2026-즉흥경연-ko"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "tag-2cf43436d18c6590f023c196",
     "aliases": [
       "со_лпи:выпуск_76"
@@ -153369,6 +153585,42 @@
     "id": "tag-2d65e43c181a024390874aab",
     "aliases": [
       "뒤틀린-솔밭"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "tag-2d6bc4c5c89979101df3f483",
+    "aliases": [
+      "absurdní"
     ],
     "missing": [
       "ru",
@@ -205145,6 +205397,42 @@
     ]
   },
   {
+    "id": "tag-6ab592f79a6738111b209e25",
+    "aliases": [
+      "洪與虹博士"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "tag-6abc9e8b55fa0a156c1b8065",
     "aliases": [
       "yeniden-yazılan"
@@ -209893,6 +210181,42 @@
     "id": "tag-6f92b588b1a52ec5342ca057",
     "aliases": [
       "室内"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "tag-6fa058f527402ab511481dbc",
+    "aliases": [
+      "存在しない色"
     ],
     "missing": [
       "ru",
@@ -233725,6 +234049,42 @@
     "id": "tag-8a3f9d302d10f8a1b3d6c43f",
     "aliases": [
       "mecânico"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
+    "id": "tag-8a4092b8328dadae2f88dfae",
+    "aliases": [
+      "antología-festiva"
     ],
     "missing": [
       "ru",
@@ -275514,6 +275874,42 @@
     ]
   },
   {
+    "id": "tag-bab62726ffb4156c077f7dcf",
+    "aliases": [
+      "형식부"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "tag-babaf5748c3b994a2da5a288",
     "aliases": [
       "đặc-sắc"
@@ -303465,6 +303861,42 @@
     ]
   },
   {
+    "id": "tag-d9134fb574f90b0af837e1fb",
+    "aliases": [
+      "fantasía"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "tag-d92ce5033cb4944ee02b2ecb",
     "aliases": [
       "tiến-sĩ-lillihammer"
@@ -330630,6 +331062,42 @@
     ]
   },
   {
+    "id": "tag-f938d95dc8feda862c4c7713",
+    "aliases": [
+      "kuş"
+    ],
+    "missing": [
+      "ru",
+      "en",
+      "ja",
+      "zh",
+      "cs",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "th",
+      "uk",
+      "vi",
+      "zh-Hant",
+      "ar",
+      "cy",
+      "da",
+      "el",
+      "hu",
+      "nl",
+      "nb",
+      "ro",
+      "hr",
+      "sl",
+      "sv",
+      "tr"
+    ]
+  },
+  {
     "id": "tag-f9391d51e81936e92596d30e",
     "aliases": [
       "kényszer"
@@ -350441,9 +350909,9 @@
     ]
   },
   {
-    "id": "tag-2cf3340d4678634daed873fd",
+    "id": "nesne",
     "aliases": [
-      "2026-즉흥경연-ko"
+      "nesne"
     ],
     "missing": [
       "ru",
@@ -350477,9 +350945,9 @@
     ]
   },
   {
-    "id": "tag-2d6bc4c5c89979101df3f483",
+    "id": "tag-8fd885a007a1ea168dda6e0b",
     "aliases": [
-      "absurdní"
+      "世界构建"
     ],
     "missing": [
       "ru",
@@ -350513,369 +350981,9 @@
     ]
   },
   {
-    "id": "anhang",
+    "id": "tag-9635312a71dac6ec689e9810",
     "aliases": [
-      "anhang"
-    ],
-    "missing": [
-      "ru",
-      "en",
-      "ja",
-      "zh",
-      "cs",
-      "de",
-      "es",
-      "fr",
-      "it",
-      "ko",
-      "pl",
-      "pt",
-      "th",
-      "uk",
-      "vi",
-      "zh-Hant",
-      "ar",
-      "cy",
-      "da",
-      "el",
-      "hu",
-      "nl",
-      "nb",
-      "ro",
-      "hr",
-      "sl",
-      "sv",
-      "tr"
-    ]
-  },
-  {
-    "id": "tag-8a4092b8328dadae2f88dfae",
-    "aliases": [
-      "antología-festiva"
-    ],
-    "missing": [
-      "ru",
-      "en",
-      "ja",
-      "zh",
-      "cs",
-      "de",
-      "es",
-      "fr",
-      "it",
-      "ko",
-      "pl",
-      "pt",
-      "th",
-      "uk",
-      "vi",
-      "zh-Hant",
-      "ar",
-      "cy",
-      "da",
-      "el",
-      "hu",
-      "nl",
-      "nb",
-      "ro",
-      "hr",
-      "sl",
-      "sv",
-      "tr"
-    ]
-  },
-  {
-    "id": "tag-d9134fb574f90b0af837e1fb",
-    "aliases": [
-      "fantasía"
-    ],
-    "missing": [
-      "ru",
-      "en",
-      "ja",
-      "zh",
-      "cs",
-      "de",
-      "es",
-      "fr",
-      "it",
-      "ko",
-      "pl",
-      "pt",
-      "th",
-      "uk",
-      "vi",
-      "zh-Hant",
-      "ar",
-      "cy",
-      "da",
-      "el",
-      "hu",
-      "nl",
-      "nb",
-      "ro",
-      "hr",
-      "sl",
-      "sv",
-      "tr"
-    ]
-  },
-  {
-    "id": "holiday-anthology",
-    "aliases": [
-      "holiday-anthology"
-    ],
-    "missing": [
-      "ru",
-      "en",
-      "ja",
-      "zh",
-      "cs",
-      "de",
-      "es",
-      "fr",
-      "it",
-      "ko",
-      "pl",
-      "pt",
-      "th",
-      "uk",
-      "vi",
-      "zh-Hant",
-      "ar",
-      "cy",
-      "da",
-      "el",
-      "hu",
-      "nl",
-      "nb",
-      "ro",
-      "hr",
-      "sl",
-      "sv",
-      "tr"
-    ]
-  },
-  {
-    "id": "tag-f938d95dc8feda862c4c7713",
-    "aliases": [
-      "kuş"
-    ],
-    "missing": [
-      "ru",
-      "en",
-      "ja",
-      "zh",
-      "cs",
-      "de",
-      "es",
-      "fr",
-      "it",
-      "ko",
-      "pl",
-      "pt",
-      "th",
-      "uk",
-      "vi",
-      "zh-Hant",
-      "ar",
-      "cy",
-      "da",
-      "el",
-      "hu",
-      "nl",
-      "nb",
-      "ro",
-      "hr",
-      "sl",
-      "sv",
-      "tr"
-    ]
-  },
-  {
-    "id": "perception",
-    "aliases": [
-      "perception"
-    ],
-    "missing": [
-      "ru",
-      "en",
-      "ja",
-      "zh",
-      "cs",
-      "de",
-      "es",
-      "fr",
-      "it",
-      "ko",
-      "pl",
-      "pt",
-      "th",
-      "uk",
-      "vi",
-      "zh-Hant",
-      "ar",
-      "cy",
-      "da",
-      "el",
-      "hu",
-      "nl",
-      "nb",
-      "ro",
-      "hr",
-      "sl",
-      "sv",
-      "tr"
-    ]
-  },
-  {
-    "id": "professor-funtastic",
-    "aliases": [
-      "professor-funtastic"
-    ],
-    "missing": [
-      "ru",
-      "en",
-      "ja",
-      "zh",
-      "cs",
-      "de",
-      "es",
-      "fr",
-      "it",
-      "ko",
-      "pl",
-      "pt",
-      "th",
-      "uk",
-      "vi",
-      "zh-Hant",
-      "ar",
-      "cy",
-      "da",
-      "el",
-      "hu",
-      "nl",
-      "nb",
-      "ro",
-      "hr",
-      "sl",
-      "sv",
-      "tr"
-    ]
-  },
-  {
-    "id": "psychological",
-    "aliases": [
-      "psychological"
-    ],
-    "missing": [
-      "ru",
-      "en",
-      "ja",
-      "zh",
-      "cs",
-      "de",
-      "es",
-      "fr",
-      "it",
-      "ko",
-      "pl",
-      "pt",
-      "th",
-      "uk",
-      "vi",
-      "zh-Hant",
-      "ar",
-      "cy",
-      "da",
-      "el",
-      "hu",
-      "nl",
-      "nb",
-      "ro",
-      "hr",
-      "sl",
-      "sv",
-      "tr"
-    ]
-  },
-  {
-    "id": "tag-6fa058f527402ab511481dbc",
-    "aliases": [
-      "存在しない色"
-    ],
-    "missing": [
-      "ru",
-      "en",
-      "ja",
-      "zh",
-      "cs",
-      "de",
-      "es",
-      "fr",
-      "it",
-      "ko",
-      "pl",
-      "pt",
-      "th",
-      "uk",
-      "vi",
-      "zh-Hant",
-      "ar",
-      "cy",
-      "da",
-      "el",
-      "hu",
-      "nl",
-      "nb",
-      "ro",
-      "hr",
-      "sl",
-      "sv",
-      "tr"
-    ]
-  },
-  {
-    "id": "tag-6ab592f79a6738111b209e25",
-    "aliases": [
-      "洪與虹博士"
-    ],
-    "missing": [
-      "ru",
-      "en",
-      "ja",
-      "zh",
-      "cs",
-      "de",
-      "es",
-      "fr",
-      "it",
-      "ko",
-      "pl",
-      "pt",
-      "th",
-      "uk",
-      "vi",
-      "zh-Hant",
-      "ar",
-      "cy",
-      "da",
-      "el",
-      "hu",
-      "nl",
-      "nb",
-      "ro",
-      "hr",
-      "sl",
-      "sv",
-      "tr"
-    ]
-  },
-  {
-    "id": "tag-bab62726ffb4156c077f7dcf",
-    "aliases": [
-      "형식부"
+      "节日文选"
     ],
     "missing": [
       "ru",
