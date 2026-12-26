@@ -1101,37 +1101,8 @@
       "lastSentWindow": null
     },
     "tr": {
-      "items": [
-        {
-          "itemId": "scp-series-1982",
-          "titleJP": "First Southern Fifthist"
-        },
-        {
-          "itemId": "scp-series-174",
-          "titleJP": "Ventriloquist's Dummy"
-        },
-        {
-          "itemId": "scp-series-346",
-          "titleJP": "Pterodaktil \"Pterry\""
-        },
-        {
-          "itemId": "scp-series-347",
-          "titleJP": "Görünmez Kadın"
-        },
-        {
-          "itemId": "scp-series-365",
-          "titleJP": "Pool Noodle"
-        },
-        {
-          "itemId": "scp-series-462",
-          "titleJP": "Kaçış Arabası"
-        },
-        {
-          "itemId": "scp-series-996",
-          "titleJP": "Kırık Topoloji"
-        }
-      ],
-      "lastSentWindow": null
+      "items": [],
+      "lastSentWindow": "2026-12-26"
     }
   },
   "updatedAt": "2026-12-26T16:40:57.353Z"
