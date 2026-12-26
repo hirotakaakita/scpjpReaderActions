@@ -4280,6 +4280,44 @@
       "startedAt": "2026-12-26T16:40:57.353Z",
       "messageName": "projects/scpjp-reader/messages/-4035486202657069037",
       "sentAt": "2026-12-26T16:41:00.092Z"
+    },
+    {
+      "id": "tr/2026-12-26",
+      "lang": "tr",
+      "window": "2026-12-26",
+      "items": [
+        {
+          "itemId": "scp-series-1982",
+          "titleJP": "First Southern Fifthist"
+        },
+        {
+          "itemId": "scp-series-174",
+          "titleJP": "Ventriloquist's Dummy"
+        },
+        {
+          "itemId": "scp-series-346",
+          "titleJP": "Pterodaktil \"Pterry\""
+        },
+        {
+          "itemId": "scp-series-347",
+          "titleJP": "Görünmez Kadın"
+        },
+        {
+          "itemId": "scp-series-365",
+          "titleJP": "Pool Noodle"
+        },
+        {
+          "itemId": "scp-series-462",
+          "titleJP": "Kaçış Arabası"
+        },
+        {
+          "itemId": "scp-series-996",
+          "titleJP": "Kırık Topoloji"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-26T16:40:57.353Z"
     }
   ]
 }
