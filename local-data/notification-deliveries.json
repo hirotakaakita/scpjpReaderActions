@@ -3860,6 +3860,60 @@
       "startedAt": "2026-12-26T10:46:16.776Z",
       "messageName": "projects/scpjp-reader/messages/5664287969586479754",
       "sentAt": "2026-12-26T10:46:19.194Z"
+    },
+    {
+      "id": "ko/2026-12-26",
+      "lang": "ko",
+      "window": "2026-12-26",
+      "items": [
+        {
+          "itemId": "scp-series-4287",
+          "titleJP": "P. 피죤 올림"
+        },
+        {
+          "itemId": "scp-series-5703",
+          "titleJP": "로리 해먼드, 크리스마스는 집에서"
+        },
+        {
+          "itemId": "scp-series-6837",
+          "titleJP": "쿵 쾅 쿵 쾅"
+        },
+        {
+          "itemId": "scp-series-6895",
+          "titleJP": "니콜라스 경이 우리 마을에 오신대"
+        },
+        {
+          "itemId": "scp-series-ko-1092",
+          "titleJP": "퍼스트 펭귄 효과"
+        },
+        {
+          "itemId": "scp-series-ko-1351",
+          "titleJP": "치유"
+        },
+        {
+          "itemId": "scp-series-ko-1352",
+          "titleJP": "목격"
+        },
+        {
+          "itemId": "scp-series-ko-1406",
+          "titleJP": "삵(칡 아님)"
+        },
+        {
+          "itemId": "scp-series-ko-1571",
+          "titleJP": "확보·격리·보호 SCP 재단 1571화"
+        },
+        {
+          "itemId": "scp-series-ko-1587",
+          "titleJP": "검회색의 오피스"
+        },
+        {
+          "itemId": "scp-series-ko-1826",
+          "titleJP": "달이 뜨는 밤"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-26T10:46:16.776Z"
     }
   ]
 }
