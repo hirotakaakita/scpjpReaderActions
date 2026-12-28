@@ -6,45 +6,8 @@
       "lastSentWindow": "2026-12-26"
     },
     "en": {
-      "items": [
-        {
-          "itemId": "scp-series-9574",
-          "titleJP": "Lapis ad Legendum (or, The Reading Stone)"
-        },
-        {
-          "itemId": "scp-series-9586",
-          "titleJP": "Vessels of the Vagabond"
-        },
-        {
-          "itemId": "scp-series-9617",
-          "titleJP": "The Ever-Growing Burl?"
-        },
-        {
-          "itemId": "scp-series-9624",
-          "titleJP": "Errant Enigma"
-        },
-        {
-          "itemId": "scp-series-9634",
-          "titleJP": "Red Nose Bumper"
-        },
-        {
-          "itemId": "scp-series-9637",
-          "titleJP": "Portunalia: What's Behind Door Number Ⅰ"
-        },
-        {
-          "itemId": "scp-series-9641",
-          "titleJP": "Bathrooms Wiki"
-        },
-        {
-          "itemId": "scp-series-9675",
-          "titleJP": "International Day of Human Spaceflight: Our Summit"
-        },
-        {
-          "itemId": "joke-scps-341",
-          "titleJP": "Hmm… D-341, yeah, that's a good number."
-        }
-      ],
-      "lastSentWindow": "2026-12-19"
+      "items": [],
+      "lastSentWindow": "2026-12-26"
     },
     "cn": {
       "items": [
@@ -1105,5 +1068,5 @@
       "lastSentWindow": "2026-12-26"
     }
   },
-  "updatedAt": "2026-12-26T16:40:57.353Z"
+  "updatedAt": "2026-12-28T00:21:09.459Z"
 }
