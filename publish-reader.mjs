@@ -160,84 +160,6 @@ async function verify(url, entry) {
     }
   }
 }
-const destinations = [];
-function storage(prefix, endpoint, region) {
-  const bucket = env[prefix + '_BUCKET'];
-  const base = env[prefix + '_URL'];
-  if (!bucket && !base) return;
-  assert(bucket && base && /^https:\/\/[\w.-]+$/.test(base));
-  const key = env[prefix + '_ACCESS_KEY_ID'],
-    secret = env[prefix + '_SECRET_ACCESS_KEY'];
-  assert(key && secret);
-  const runAws = (...args) =>
-    execFileSync(
-      'aws',
-      [...args, '--endpoint-url', endpoint, '--region', region],
-      {
-        encoding: 'utf8',
-        maxBuffer: 32 * 1024 * 1024,
-        env: {
-          PATH: env.PATH,
-          HOME: env.HOME,
-          AWS_ACCESS_KEY_ID: key,
-          AWS_SECRET_ACCESS_KEY: secret,
-          AWS_REQUEST_CHECKSUM_CALCULATION: 'when_required',
-          AWS_PAGER: '',
-        },
-      },
-    );
-  const upload = (src, path, cache) =>
-    runAws(
-      's3',
-      'cp',
-      src,
-      's3://' + bucket + '/' + path,
-      '--only-show-errors',
-      '--cache-control',
-      cache,
-      '--content-type',
-      path.endsWith('.json') ? 'application/json' : 'application/octet-stream',
-    );
-  function checkSpace() {
-    // Dedicated buckets only. Leave headroom for indexes and overlapping control updates.
-    const contents =
-      JSON.parse(
-        runAws(
-          's3api',
-          'list-objects-v2',
-          '--bucket',
-          bucket,
-          '--query',
-          'Contents[].[Key,Size]',
-          '--output',
-          'json',
-        ),
-      ) || [];
-    const sizes = new Map(contents);
-    for (const entry of Object.values(files))
-      sizes.set(entry.tag + '/' + entry.asset, entry.bytes);
-    const projected = [...sizes.values()].reduce((n, size) => n + size, 0);
-    const limit = prefix === 'YANDEX' ? 900000000 : 9000000000;
-    console.log(prefix, 'projected bytes', projected);
-    assert(
-      projected <= limit,
-      prefix + ' storage budget exceeded. Review retained generations.',
-    );
-  }
-  destinations.push({ base, upload, checkSpace });
-}
-if (!manga) {
-  if (env.R2_BUCKET) assert(/^[a-f0-9]{32}$/.test(env.CLOUDFLARE_ACCOUNT_ID));
-  storage(
-    'R2',
-    'https://' + env.CLOUDFLARE_ACCOUNT_ID + '.r2.cloudflarestorage.com',
-    'auto',
-  );
-  storage('YANDEX', 'https://storage.yandexcloud.net', 'ru-central1');
-}
-const pages = manga && env.PAGES_PROJECT;
-if (pages)
-  assert(env.CLOUDFLARE_API_TOKEN && /^https:\/\/[\w.-]+$/.test(env.PAGES_URL));
 const indexName = kind + '.json';
 const ref = 'reader-index-v1';
 const current = await github(
@@ -246,9 +168,7 @@ const current = await github(
   true,
 );
 const previous = current && JSON.parse(Buffer.from(current.content, 'base64'));
-const mirrors = destinations.map((d) => d.base);
-if (pages) mirrors.push(env.PAGES_URL);
-const fingerprint = hash(JSON.stringify([files, mirrors]));
+const fingerprint = hash(JSON.stringify([files, []]));
 // Keep an independent bootstrap asset on Releases for clients without Raw access.
 const pointerTag = 'reader-index-v1-' + kind;
 async function publishPointer(data) {
@@ -296,13 +216,12 @@ if (
   console.log('No change');
   process.exit(0);
 }
-if (kind === 'weekly') for (const d of destinations) d.checkSpace();
 const index = {
   version: 1,
   repo,
   kind,
   fingerprint,
-  mirrors,
+  mirrors: [], // Retain the v1 index shape for already built clients.
   generatedAt: new Date().toISOString(),
   files,
 };
@@ -350,11 +269,6 @@ for (const [group, paths] of groups) {
       const failed = await checks.shift();
       if (failed) throw failed;
     }
-    for (const d of destinations) {
-      const object = tag + '/' + entry.asset;
-      d.upload(path, object, 'public,max-age=31536000,immutable');
-      await verify(d.base + '/' + object, entry);
-    }
   }
   for (const check of checks) {
     const failed = await check;
@@ -362,46 +276,8 @@ for (const [group, paths] of groups) {
   }
   console.log('Verified', tag);
 }
-if (pages) {
-  const root = fs.mkdtempSync(env.RUNNER_TEMP + '/pages-');
-  for (const path of Object.keys(files)) {
-    fs.mkdirSync(root + '/' + path.slice(0, path.lastIndexOf('/')), {
-      recursive: true,
-    });
-    fs.copyFileSync(path, root + '/' + path);
-  }
-  execFileSync(
-    'npx',
-    [
-      '--yes',
-      'wrangler@4.54.0',
-      'pages',
-      'deploy',
-      root,
-      '--project-name',
-      pages,
-      '--branch',
-      'production',
-    ],
-    {
-      stdio: 'inherit',
-      env: {
-        PATH: env.PATH,
-        HOME: env.HOME,
-        CI: 'true',
-        CLOUDFLARE_ACCOUNT_ID: env.CLOUDFLARE_ACCOUNT_ID,
-        CLOUDFLARE_API_TOKEN: env.CLOUDFLARE_API_TOKEN,
-      },
-    },
-  );
-  for (const [p, e] of Object.entries(files))
-    await verify(env.PAGES_URL + '/' + p, e);
-}
 const data = Buffer.from(JSON.stringify(index));
 assert(data.length < 950000);
-const tmp = env.RUNNER_TEMP + '/' + indexName;
-fs.writeFileSync(tmp, data);
-const digest = { bytes: data.length, sha256: hash(data) };
 const head = await github('/commits/master');
 if (head.sha !== env.SOURCE_SHA) {
   const diff = await github('/compare/' + env.SOURCE_SHA + '...' + head.sha);
@@ -418,10 +294,6 @@ if (head.sha !== env.SOURCE_SHA) {
       ),
     'Source changed, rerun',
   );
-}
-for (const d of destinations) {
-  d.upload(tmp, indexName, 'no-cache,max-age=0,must-revalidate');
-  await verify(d.base + '/' + indexName, digest);
 }
 const branch = await github('/git/ref/heads/' + ref, null, true);
 if (!branch) {

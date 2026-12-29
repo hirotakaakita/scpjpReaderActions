@@ -56,20 +56,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           CHANNEL: ${{ matrix.channel }}
           REVERIFY: ${{ inputs.reverify }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          R2_BUCKET: ${{ vars.R2_BUCKET }}
-          R2_URL: ${{ vars.R2_URL }}
-          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-          YANDEX_BUCKET: ${{ vars.YANDEX_BUCKET }}
-          YANDEX_URL: ${{ vars.YANDEX_URL }}
-          YANDEX_ACCESS_KEY_ID: ${{ secrets.YANDEX_ACCESS_KEY_ID }}
-          YANDEX_SECRET_ACCESS_KEY: ${{ secrets.YANDEX_SECRET_ACCESS_KEY }}
-          PAGES_PROJECT: ${{ vars.PAGES_PROJECT }}
-          PAGES_URL: ${{ vars.PAGES_URL }}
         run: |
           export SOURCE_SHA=$(git rev-parse HEAD)
-          for kind in ${CHANNEL:-control weekly manga}; do
-            node publish-reader.mjs "$kind" publish
-          done
+          node publish-reader.mjs "$CHANNEL" publish
