@@ -94,7 +94,11 @@ const auth = {Authorization:'Bearer '+token,Accept:'application/vnd.github+json'
 async function request(url,options={},missing=false) {
   const r=await fetch(url,{signal:AbortSignal.timeout(90000),...options});
   if (missing && r.status===404) return null;
-  if (!r.ok) throw Error(url.split('?')[0]+' HTTP '+r.status);
+  if (!r.ok) {
+    const message=url.startsWith(api)||url.startsWith('https://uploads.github.com/') ?
+      (await r.json().catch(()=>({}))).message : '';
+    throw Error(url.split('?')[0]+' HTTP '+r.status+' '+(message||''));
+  }
   return r;
 }
 async function github(path,body,missing=false,method='POST') {
@@ -148,7 +152,7 @@ async function publishPointer(data) {
   const release=await github('/releases/tags/'+pointerTag,null,true);
   const digest={bytes:data.length,sha256:hash(data)};
   if(!release) {
-    await github('/releases',{tag_name:pointerTag,target_commitish:env.SOURCE_SHA,
+    await github('/releases',{tag_name:pointerTag,target_commitish:'master',
       name:pointerTag,prerelease:true,make_latest:'false'});
   } else if(release.assets.some(a=>a.name===indexName && a.digest==='sha256:'+digest.sha256)) {
     return;
@@ -169,7 +173,7 @@ for(const [group,paths] of groups) {
   const tag=tags[group];
   if(manga && previous?.files[[...paths][0]]?.tag===tag && env.REVERIFY!=='true') continue;
   let release=await github('/releases/tags/'+tag,null,true);
-  if(!release) release=await github('/releases',{tag_name:tag,target_commitish:env.SOURCE_SHA,
+  if(!release) release=await github('/releases',{tag_name:tag,target_commitish:'master',
     name:tag,prerelease:true,make_latest:'false'});
   const existing=new Set();
   for(let page=1;;page++){
@@ -177,19 +181,29 @@ for(const [group,paths] of groups) {
     list.forEach(a=>existing.add(a.name));
     if(list.length<100) break;
   }
+  // Overlap anonymous verification with the next upload. Serialize writes.
+  const checks=[];
   for(const path of paths) {
     const entry=files[path];
     if(!existing.has(entry.asset)) {
       await request(release.upload_url.split('{')[0]+'?name='+entry.asset,{
         method:'POST',headers:{...auth,'Content-Type':'application/octet-stream'},body:fs.readFileSync(path)});
-      await wait(manga?2200:900);
+      await wait(1000);
     }
-    await verify(download+tag+'/'+entry.asset,entry);
+    checks.push(verify(download+tag+'/'+entry.asset,entry).catch(error=>error));
+    if(checks.length>=5) {
+      const failed=await checks.shift();
+      if(failed) throw failed;
+    }
     for(const d of destinations) {
       const object=tag+'/'+entry.asset;
       d.upload(path,object,'public,max-age=31536000,immutable');
       await verify(d.base+'/'+object,entry);
     }
+  }
+  for(const check of checks) {
+    const failed=await check;
+    if(failed) throw failed;
   }
   console.log('Verified',tag);
 }
