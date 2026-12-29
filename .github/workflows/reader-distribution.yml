@@ -41,6 +41,7 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             /publish-reader.mjs
+            /publish-reader-check.mjs
             /app-status.json
             ${{ matrix.channel == 'weekly' && '/features/' || '/app-status.json' }}
             ${{ matrix.channel == 'weekly' && '/local-data/mobile-v3/' || '/app-status.json' }}
@@ -49,6 +50,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: node --test publish-reader-check.mjs
       - name: Verify and publish
         env:
           GH_TOKEN: ${{ github.token }}
