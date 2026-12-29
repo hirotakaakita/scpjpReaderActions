@@ -19,6 +19,7 @@ on:
   schedule:
     - cron: '27 * * * 3,4,5'
     - cron: '14 7 * * *'
+    - cron: '14 19 * * *'
 permissions:
   contents: write
 jobs:
@@ -27,7 +28,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        channel: ${{ fromJSON(inputs.channel && format('["{0}"]', inputs.channel) || github.event_name == 'push' && '["control","weekly","manga"]' || github.event.schedule == '14 7 * * *' && '["control","weekly","manga"]' || '["weekly"]') }}
+        channel: ${{ fromJSON(inputs.channel && format('["{0}"]', inputs.channel) || github.event.schedule == '14 19 * * *' && '["control"]' || github.event_name == 'push' && '["control","weekly","manga"]' || github.event.schedule == '14 7 * * *' && '["control","weekly","manga"]' || '["weekly"]') }}
     concurrency:
       group: reader-${{ matrix.channel }}
       cancel-in-progress: false

@@ -65,6 +65,10 @@ if (kind === 'control') {
     }
   }
   assert(files['features/jp/index.json']);
+  for (const path of Object.keys(files).filter(p=>p.endsWith('/manifest.json'))) {
+    const lang=path.split('/')[2];
+    if (lang!=='research-board') assert(files['features/'+lang+'/index.json'], 'Missing features: '+lang);
+  }
 }
 assert(groups.size>0);
 const tags = {};
@@ -138,7 +142,26 @@ const previous=current && JSON.parse(Buffer.from(current.content,'base64'));
 const mirrors=destinations.map(d=>d.base);
 if(pages) mirrors.push(env.PAGES_URL);
 const fingerprint=hash(JSON.stringify([files,mirrors]));
-if(previous?.fingerprint===fingerprint && env.REVERIFY!=='true') {
+// Keep an independent bootstrap asset on Releases for clients without Raw access.
+const pointerTag='reader-index-v1-'+kind;
+async function publishPointer(data) {
+  const release=await github('/releases/tags/'+pointerTag,null,true);
+  const digest={bytes:data.length,sha256:hash(data)};
+  if(!release) {
+    await github('/releases',{tag_name:pointerTag,target_commitish:env.SOURCE_SHA,
+      name:pointerTag,prerelease:true,make_latest:'false'});
+  } else if(release.assets.some(a=>a.name===indexName && a.digest==='sha256:'+digest.sha256)) {
+    return;
+  }
+  const pointerFile=env.RUNNER_TEMP+'/'+indexName;
+  fs.writeFileSync(pointerFile,data);
+  execFileSync('gh',['release','upload',pointerTag,pointerFile,'--clobber','--repo',repo],
+    {env:{PATH:env.PATH,HOME:env.HOME,GH_TOKEN:token},stdio:'inherit'});
+  await verify(download+pointerTag+'/'+indexName+'?v='+digest.sha256,digest);
+}
+const renew=kind==='control' && Date.now()-Date.parse(previous?.generatedAt)>=8*3600000;
+if(previous?.fingerprint===fingerprint && env.REVERIFY!=='true' && !renew) {
+  await publishPointer(Buffer.from(current.content,'base64'));
   console.log('No change'); process.exit(0);
 }
 const index={version:1,repo,kind,fingerprint,mirrors,generatedAt:new Date().toISOString(),files};
@@ -204,4 +227,5 @@ if(!branch) {
   await github('/contents/'+indexName,{message:'Publish verified '+kind+' index',branch:ref,
     content:data.toString('base64'),sha:current?.sha},false,'PUT');
 }
+await publishPointer(data);
 console.log('Published',kind,fingerprint);
