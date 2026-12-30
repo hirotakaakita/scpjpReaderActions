@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Consciente × Hostil",
+      "introduction": "Explora el tema «Consciente × Hostil» y compara las semejanzas y diferencias de estas anomalías.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-es-137",
+          "title": "Tristeza",
+          "blurb": "SCP-ES-137 fue identificado como anomalía el 16/07/2008 (ya en el domicilio que ocupa actualmente), cuando se manifestó por primera vez.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-137",
+          "imageUrl": "http://lafundacionscp.wdfiles.com/local--files/scp-es-137/triste.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-es-343",
+          "title": "Ojos Blancos",
+          "blurb": "SCP-ES-343 es agresivo contra cualquier individuo que esté cerca de él, y principalmente ataca a niños de 11 que van de excursión al zoológico.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-343",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-es-343/Alligator_Snapping_Turtle.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-es-303",
+          "title": "Saciado de pan, embriagado por sangre",
+          "blurb": "SCP-ES-303 es una sustancia químicamente semejante al plasma sanguíneo humano del tipo 0-.Además, SCP-ES-303 ha demostrado ser incapaz de coagularse.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-303",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--resized-images/scp-es-303/V%C3%ADctima%20del%20castigado/medium.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-es-109",
+          "title": "Die Drei Stählernen Schwestern",
+          "blurb": "Cada plataforma de SCP-ES-109 es una base militar diseñada para albergar a ███ profesionales dedicados a trabajos de ingeniería militar, de comunicaciones, de investigación y de apoyo.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-109",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--resized-images/scp-es-109/planomodelohermanas/medium.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-es-156",
+          "title": "Ave de Paz",
+          "blurb": "Pasado ese plazo los especímenes de Lumbricus terrestris saldrán del cuerpo del sujeto, causándole graves daños y en casos más severos la defunción.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-156",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--files/scp-es-156/oslo.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-es-055",
+          "title": "Sollozo a los 5 Reinos",
+          "blurb": "En caso contrario, los signos de infección se presentan en los primeros 7 días comenzando con ligeras urticarias en la zona impactada por SCP-ES-055.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-055",
+          "imageUrl": "http://lafundacionscp.wdfiles.com/local--files/scp-es-055/Ohsumi.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-es-172",
+          "title": "Una Celda de la Fundación",
+          "blurb": "SCP-ES-172 es una Celda Estándar de Contención para Anomalías Humanoides (Grande)1 situada en el Subnivel 13 del Sitio-34.",
+          "url": "http://lafundacionscp.wikidot.com/scp-es-172",
+          "imageUrl": "https://lafundacionscp.wdfiles.com/local--resized-images/scp-es-172/SCPES172/medium.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2419",
+          "title": "Los Hombres Que Ríen",
+          "blurb": "En 1975 se llevó a cabo una evacuación controlada después de que empezara a exhibir varias anomalías.",
+          "url": "http://lafundacionscp.wikidot.com/scp-2419",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-2419/site.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

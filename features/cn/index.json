@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "智能 × 敌对性",
+      "introduction": "围绕“智能 × 敌对性”，对比这些异常的共同点与差异。",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-1836",
+          "title": "冰中的母亲",
+          "blurb": "SCP-1836是一不平坦的绿色冰山，露出海面部分为90m，长度约123m。项目的异常性质会在任何海生哺乳动物在项目周围50km内被非阿留申/Yukpik/因皮特人种的人类捕捕猎时出现。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-1836",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1836/sedna-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2911",
+          "title": "追击者",
+          "blurb": "SCP-2911是一种具有敌意的智能实体，其形态与规模未知，主要异常性质为创造与操纵人体组织的能力。若允许，SCP-2911将伺机发动袭击，并利用其异常能力使该个体脱离跨性别。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-2911",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2911/chaser",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2744",
+          "title": "[文档已从数据库中移除]",
+          "blurb": "点此进入无障碍阅读模式 欢迎，威廉·米勒 该异常目前对你并无威胁。你已向所有关系亲近的家庭成员及朋友传达你对他们的爱意，并已弥补一切缺憾之事。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-2744",
+          "imageUrl": "https://scp-wiki.wikidot.com/local--files/scp-2744/tattletalehauntedcropped.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6314",
+          "title": "从帷幕时代中走出的宠物Post-Veil Pets",
+          "blurb": "SCP-6314是一组异常动物的统称，共计25只，似乎被设计为适合儿童的宠物。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-6314",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6314/carlos.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6110",
+          "title": "玩物",
+          "blurb": "SCP-6110曾指一种大型、有敌意的蛛形纲动物。该生物能够操纵其宿主的身体，无论宿主是否具有生命。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-6110",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6110/5439.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-1573",
+          "title": "如今的孩子们",
+          "blurb": "SCP-1573是Telerana镇，大约位于墨西哥德利西亚斯约100公里外。SCP-1573具有轻度的逆模因性质，使该城镇的确切地点和其中生活人员的身份受有隐藏。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-1573",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1573/face.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-1637",
+          "title": "未来军团",
+          "blurb": "SCP-1637是一工厂/实验室复合建筑，位于突尼斯杰贝尔国家公园内一偏僻区域、撒哈拉沙漠内地下50-100米处。SCP-1637坐标为██º █’ ██”N，██º ██’ ██” E。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-1637",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1637/320px-Guido_mine_026.JPG",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2851",
+          "title": "红",
+          "blurb": "SCP-2851是一种影响Site-47的第9侧翼及所有与SCP-2851相关的非红色文件的异常现象。当暴露其中时，对象将产生一个声音（SCP-2851-1）不断对其讲话的幻听。",
+          "url": "https://scp-wiki-cn.wikidot.com/scp-2851",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2851/300px-Color_icon_red.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

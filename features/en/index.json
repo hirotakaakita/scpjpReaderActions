@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Sentient × Hostile",
+      "introduction": "Explore Sentient × Hostile: compare what these SCPs have in common and how their anomalies differ.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-6820",
+          "title": "TERMINATION ATTEMPT",
+          "blurb": "███-███ is a large, vaguely reptile-like creature of unknown origin.",
+          "url": "https://scp-wiki.wikidot.com/scp-6820",
+          "imageUrl": "https://scp-wiki.wikidot.com/local--files/admonition/admo-6820-ballnew.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-3939",
+          "title": "[NUMBER RESERVED; AWAITING RESEARCHER]",
+          "blurb": "You read the object's document — all measly 24 words of it — and shudder at the work that lies ahead of you.Your name is Senior Researcher ████ ████████, and you are a researcher assigned to SCP-3939.",
+          "url": "https://scp-wiki.wikidot.com/scp-3939",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3939/scp.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6666",
+          "title": "The Demon Hector and the Dread Titania",
+          "blurb": "SCP-6666 is a colossal, botanical entity located near 4°51'29.4\"S 67°44'12.6\"W in the Amazon rainforest.SCP-6666's trunk is roughly 380m in diameter, and the entire structure reaches a height of nearly 9.2km.",
+          "url": "https://scp-wiki.wikidot.com/scp-6666",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6666/titania4.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6599",
+          "title": "HOGSLICE",
+          "blurb": "SCP-6599 is a collective of internet accounts registered under the username HOGSLICE.",
+          "url": "https://scp-wiki.wikidot.com/scp-6599",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6599/4386553053_c654e4e85d_b.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-3213",
+          "title": "F*ck off Carl.",
+          "blurb": "SCP-3213 is a 44-year-old human male named Carl Prosser.SCP-3213-affected animals will then utilize this capability to direct verbal abuse towards SCP-3213.",
+          "url": "https://scp-wiki.wikidot.com/scp-3213",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3213/SCP-3213_Affected_Animal.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2419",
+          "title": "The Laughing Men",
+          "blurb": "SCP-2419 is a refinery and waste disposal facility located 75 kilometers north of Summer Springs, Colorado (USA).A controlled evacuation was carried out in 1975 after it began to exhibit several anomalies.",
+          "url": "https://scp-wiki.wikidot.com/scp-2419",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2419/site.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-5004",
+          "title": "MEGALOMANIA",
+          "blurb": "SCP-5004 is the group designation for anomalous phenomenon affecting the Executive branch of the United States Government.",
+          "url": "https://scp-wiki.wikidot.com/scp-5004",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-5004/hughes.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-1360",
+          "title": "PSHUD #31",
+          "blurb": "SCP-1360 is an animate, fully articulated android.SCP-1360 stands at 1.83 m tall and weighs 100 kg.",
+          "url": "https://scp-wiki.wikidot.com/scp-1360",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1360/SCP-1360.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

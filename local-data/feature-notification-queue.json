@@ -3,108 +3,183 @@
   "pending": {
     "jp": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "敵にも考えがある"
+        }
+      ]
     },
     "en": {
       "lastSentWindow": "2026-12-09",
       "items": [
         {
-          "itemId": "weekly-007",
-          "titleJP": "Humanoid × Mind-affecting"
+          "itemId": "weekly-008",
+          "titleJP": "Sentient × Hostile"
         }
       ]
     },
     "cn": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "智能 × 敌对性"
+        }
+      ]
     },
     "cs": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "Vědomé × Nepřátelské"
+        }
+      ]
     },
     "de": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "Intelligent × Feindselig"
+        }
+      ]
     },
     "es": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "Consciente × Hostil"
+        }
+      ]
     },
     "fr": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "Intelligent × Hostile"
+        }
+      ]
     },
     "it": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "Senziente × Ostile"
+        }
+      ]
     },
     "ko": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "지성 × 적대적"
+        }
+      ]
     },
     "ru": {
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-007",
-          "titleJP": "Гуманоид × Воздействие на разум"
+          "itemId": "weekly-008",
+          "titleJP": "Разумное × Враждебное"
         }
       ]
     },
     "pl": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "Świadomy × Wrogi"
+        }
+      ]
     },
     "pt": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "Senciente × Hostil"
+        }
+      ]
     },
     "th": {
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-007",
-          "titleJP": "รูปร่างมนุษย์ × ส่งผลต่อจิตใจ"
+          "itemId": "weekly-008",
+          "titleJP": "มีสติปัญญา × เป็นปรปักษ์"
         }
       ]
     },
     "ua": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "Розумне × Вороже"
+        }
+      ]
     },
     "vn": {
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-007",
-          "titleJP": "Hình người × Ảnh hưởng tâm trí"
+          "itemId": "weekly-008",
+          "titleJP": "Có tri giác × Thù địch"
         }
       ]
     },
     "zh-tr": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "智能 × 敵對性"
+        }
+      ]
     },
     "el": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "Νοημοσύνη × Εχθρότητα"
+        }
+      ]
     },
     "sv": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "Intelligens × Fientlighet"
+        }
+      ]
     },
     "tr": {
       "lastSentWindow": "2026-11-18",
       "items": [
         {
-          "itemId": "weekly-007",
-          "titleJP": "İnsansı × Zihinsel etki"
+          "itemId": "weekly-008",
+          "titleJP": "Zekâ × Düşmanlık"
         }
       ]
     },
     "hu": {
       "lastSentWindow": "2026-12-23",
-      "items": []
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "Értelem × Ellenségesség"
+        }
+      ]
     },
     "pig": {
       "lastSentWindow": "2026-12-16",

@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Intelligent × Hostile",
+      "introduction": "Explorez le thème « Intelligent × Hostile » et comparez les points communs et les différences de ces anomalies.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-1370",
+          "title": "Pesterbot",
+          "blurb": "Il mesure environ un mètre de hauteur et est capable de se déplacer grâce à ses articulations, malgré l'absence de toute source d'alimentation électrique ou de moteurs.",
+          "url": "http://fondationscp.wikidot.com/scp-1370",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-1370/pesterbot3000.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2439",
+          "title": "[EMPLACEMENT VIDE]",
+          "blurb": "C'est une idée qui infecte les personnes qui la connaissent et les rend lentement fou.C'est un genre d'ancien esprit d'une autre dimension (on croit) qui essaye de venir dans la nôtre et de prendre le contrôle.",
+          "url": "http://fondationscp.wikidot.com/scp-2439",
+          "imageUrl": "https://raw.githubusercontent.com/FondationSCP/module-de-credit/main/img/blank.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-058",
+          "title": "Cœur des ténèbres",
+          "blurb": "Il possède un ‘aiguillon’ pointu à l’arrière de son corps, dans l’orifice habituellement occupé par la veine cave supérieure dans un organe normal.",
+          "url": "http://fondationscp.wikidot.com/scp-058",
+          "imageUrl": "https://raw.githubusercontent.com/FondationSCP/module-de-credit/main/img/blank.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-1360",
+          "title": "DHUSP no31",
+          "blurb": "SCP-1360 est un androïde animé et entièrement articulé.SCP-1360 mesure 1,83 m et pèse 100 kg.",
+          "url": "http://fondationscp.wikidot.com/scp-1360",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-1360/SCP-1360.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6820",
+          "title": "TENTATIVE D'EXTERMINATION",
+          "blurb": "Cette arme est le résultat final du Projet ANTIMORT : une opération de haute priorité supervisée par O5-8 dans le but exprès de la \"neutralisation irréversible et universelle de [SCP-6820-A]\".",
+          "url": "http://fondationscp.wikidot.com/scp-6820",
+          "imageUrl": "http://fondationscp.wikidot.com/local--files/scp-6820/ball.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2301",
+          "title": "Chanson du tueur",
+          "blurb": "SCP-2301 est une entité métamorphique hostile se manifestant à ██████████, ████████ tous les mois, et qui est capable de prendre la forme d’antagonistes variés provenant de différentes fables, légendes ou pièces de théâ…",
+          "url": "http://fondationscp.wikidot.com/scp-2301",
+          "imageUrl": "https://raw.githubusercontent.com/FondationSCP/module-de-credit/main/img/blank.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-4428",
+          "title": "Dr Michaels n'est pas en danger.",
+          "blurb": "Le Dr Michaels est âgé de 33 ans et travaille pour la Fondation depuis 8 ans.",
+          "url": "http://fondationscp.wikidot.com/scp-4428",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-4428/dr-michaels.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-019",
+          "title": "Le Pot aux monstres",
+          "blurb": "Le style et la décoration indiquent qu'il a été créé dans la Grèce classique, bien qu'une datation concluante soit impossible, sa surface étant totalement inaltérable.",
+          "url": "http://fondationscp.wikidot.com/scp-019",
+          "imageUrl": "https://fondationscp.wdfiles.com/local--files/scp-019/scp-019-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

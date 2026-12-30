@@ -546,6 +546,79 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Értelem × Ellenségesség",
+      "introduction": "Fedezze fel a(z) „Értelem × Ellenségesség” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-106",
+          "title": "Az Öregember",
+          "blurb": "SCP-106 látszólag egy idős humanoid, mely teste jelentősen rothadt.Ez a kinézet változhat, de a \"rothadás\" tulajdonsága minden formában megmarad.",
+          "url": "https://scp-hu.wikidot.com/scp-106",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-106/106emergenceklay.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-682",
+          "title": "Nehezen Elpusztítható Hüllő",
+          "blurb": "SCP-682 egy nagy, hüllőszerű, ismeretlen eredetű lény.Rendkívül intelligens, és SCP-079-el töltött rövid ideje alatt megfigyelhetően komplex kommunikációt folytatott azzal.",
+          "url": "https://scp-hu.wikidot.com/scp-682",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-019",
+          "title": "A Szörnyfazék",
+          "blurb": "SCP-019 egy nagy agyagváza kinézetével rendelkezik, szájának átmérője 1.8 m, magassága pedig 2.4 m.Amennyiben sikerül egy erre alkalmas módszert felfedezni, SCP-019 maradéktalanul kerüljön megsemmisítésre.",
+          "url": "https://scp-hu.wikidot.com/scp-019",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-019/scp-019-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-058",
+          "title": "A Sötétség Szíve",
+          "blurb": "A hátsó felén található egy nagy \"fullánk\" nagyjából a vena cava superior helyén.",
+          "url": "https://scp-hu.wikidot.com/scp-058",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-031",
+          "title": "Mi a Szerelem?",
+          "blurb": "Az SCP-031 súlyközpontjából kiágazó indaszerű csápok az előbb említett úton-módon elterjedtek az épület mind a 105 emeletén.",
+          "url": "https://scp-hu.wikidot.com/scp-031",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-076",
+          "title": "\"Ábel\"",
+          "blurb": "SCP-076 két elemből áll: egy kőkockából (SCP-076-1) és egy abban elzárt humanoid teremtményből (SCP-076-2).SCP-076-1 egy 3 m-es, fekete foltos, metamorf kőből készült kocka.",
+          "url": "https://scp-hu.wikidot.com/scp-076",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

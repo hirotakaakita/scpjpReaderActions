@@ -632,6 +632,101 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Zekâ × Düşmanlık",
+      "introduction": "“Zekâ × Düşmanlık” temasını keşfedin ve bu anomalilerin benzerliklerini ve farklarını karşılaştırın.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-682",
+          "title": "Yok Edilmesi Zor Sürüngen",
+          "blurb": "SCP-682 kaynağı bilinmeyen, büyük ve belirsiz türden bir sürüngene benzeyen bir yaşam formudur.Son derece akıllıdır ve SCP-079 ile birbirlerine maruz kaldıklarında karmaşık konuşmalara girdikleri görülmüştür.",
+          "url": "https://scpvakfi.wikidot.com/scp-682",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-106",
+          "title": "Yaşlı Adam",
+          "blurb": "SCP-106, gelişmiş ayrışma genel bir görünüme sahip, yaşlı bir insan gibi görünmektedir.Bu görünüm değişebilir, ancak \"çürüyen\" kalite tüm biçimlerde görülür.",
+          "url": "https://scpvakfi.wikidot.com/scp-106",
+          "imageUrl": "https://scpvakfi.wdfiles.com/local--files/scp-106/106emergenceklay.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-031",
+          "title": "Aşk Nedir?",
+          "blurb": "SCP-031'in merkezi kütlesinden yayılan uzantılar otelin bütün 105 katlarına tesisat ve kanal hatlarından yayılmıştır.",
+          "url": "https://scpvakfi.wikidot.com/scp-031",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-031/scp-031rev.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-019",
+          "title": "Canavar Çömleği",
+          "blurb": "Stil ve dekorasyon, klasik yunanda yaratıldığını gösterir, ancak kesin tarihleme imkansızdır, çünkü yüzey bilinen herhangi bir yöntemle tamamen kırılmazdır.",
+          "url": "https://scpvakfi.wikidot.com/scp-019",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-019/scp-019-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-122",
+          "title": "Artık Canavarlar Yok",
+          "blurb": "SCP-122 Kayan yıldız tasarımında bir çocuk gece lambasıdır.Güç beslemeli bir durumda olduğunda, SCP-122 14-20 lx arasında çıkar.",
+          "url": "https://scpvakfi.wikidot.com/scp-122",
+          "imageUrl": "https://scpvakfi.wdfiles.com/local--files/scp-122/122.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-076",
+          "title": "\"Habil\"",
+          "blurb": "SCP-076 iki şeyden oluşur: taştan bir küp (SCP-076-1) ve içinde saklanan insanımsı varlık (SCP-076-2).SCP-076-1 3 m'lik siyah benekli metamorfik bir küptür.",
+          "url": "https://scpvakfi.wikidot.com/scp-076",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-705",
+          "title": "Militaristic Play-Doh",
+          "blurb": "SCP-705, “Play-Doh” adıyla bilinen firmaya ait 140 gramlık bir oyun hamuru kutusunda muhafaza edilmektedir.Gerektiği biçimde kapalı kaldığı müddetçe SCP-705, herhangi bir anormal davranış sergilemez.",
+          "url": "https://scpvakfi.wikidot.com/scp-705",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-058",
+          "title": "Karanlığın Kalbi",
+          "blurb": "SCP-058 hareket için kullandığı dört (4) adet örümceğimsi bacağa ve uzunlukları değişebilen ve üstünde keskin dikenler bulunan dört (4) adet dokunaça sahiptir.Büyük bir kalbi andırıyordur.",
+          "url": "https://scpvakfi.wikidot.com/scp-058",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

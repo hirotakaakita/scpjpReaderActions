@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "มีสติปัญญา × เป็นปรปักษ์",
+      "introduction": "สำรวจหัวข้อ มีสติปัญญา × เป็นปรปักษ์ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-th-456",
+          "title": "กำลังแก้โดย drsss หญิงสาวผู้ล้างแค้น",
+          "blurb": "SCP-456-TH มีรูปร่างทางกายภาพคล้ายกับ Homo sapiens เพศหญิงที่มีลักษณะของมองโกลอยด์โดยที่ไม่มีท่อนล่างตั้งแต่ช่วงเอวลงไป …",
+          "url": "http://scp-th.wikidot.com/scp-456-th",
+          "imageUrl": "http://scp-th.wdfiles.com/local--files/scp-456-th/scp-456-th.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-019",
+          "title": "แจกันปีศาจ",
+          "blurb": "SCP-019 ดูเหมือนจะเป็นแจกันขนาดใหญ่ที่ทำมาจากเซรามิก ปากแจกันมีขนาดเส้นผ่าศูนย์กลาง 1.8 เมตร และสูง 2.4 เมตร รูปแบบและลว…",
+          "url": "http://scp-th.wikidot.com/scp-019",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-019/scp-019-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6599",
+          "title": "HOGSLICE",
+          "blurb": "SCP-6599 คือ กลุ่มบัญชีผู้ใช้งานอินเทอร์เน็ตที่ลงทะเบียนเข้าใช้งานด้วยชื่อผู้ใช้ HOGSLICE โดย SCP-6599 ปรากฏอยู่ทั่ว 68%…",
+          "url": "http://scp-th.wikidot.com/scp-6599",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6599/4386553053_c654e4e85d_b.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2851",
+          "title": "แดง",
+          "blurb": "SCP-2851 คือปรากฎการณ์ที่ผิดปกติและเกิดขึ้นเฉพาะที่ส่วนกักกันที่-9 ในไซต์-47 รวมไปถึงเอกสารหรือข้อมูลใดๆที่เกี่ยวกับวัตถ…",
+          "url": "http://scp-th.wikidot.com/scp-2851",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2851/300px-Color_icon_red.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-682",
+          "title": "สัตว์เลื้อยคลานอมตะ",
+          "blurb": "SCP-682 มีลักษณะเป็นสัตว์เลื้อยคลานที่ระบุประเภทไม่ได้ มันฉลาดมาก และเคยพูดคุยอย่างลึกซึ้งกับ SCP-079 ในช่วงเวลาสั้นๆที่…",
+          "url": "http://scp-th.wikidot.com/scp-682",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-060",
+          "title": "โครงกระดูกเพลิงไสยศาสตร์",
+          "blurb": "SCP-060 เป็นดงต้นโอ๊กขาว(Quercus alba)สิบเจ็ดต้น ดงนี้กระจายอยู่ในพื้นที่ประมาณ 8 เอเคอร์ในชนบททางตะวันออกเฉียงเหนือ มลร…",
+          "url": "http://scp-th.wikidot.com/scp-060",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-060/not-firewood-small.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-031",
+          "title": "รักคืออะไร?",
+          "blurb": "SCP-031 เป็นสิ่งมีชีวิตที่ไม่มีรูปร่างซึ่งมีมวลมากกว่า 7,500 กิโลกรัมซึ่งได้แทรกซึมเข้าไปในโครงสร้างพื้นฐานของท่อและส่วน…",
+          "url": "http://scp-th.wikidot.com/scp-031",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-031/scp-031rev.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-7606",
+          "title": "ไร้พ่าย ไร้เทียมทาน",
+          "blurb": "SCP-7606 เป็นตัวตนแบบเทพเจ้าซึ่งทราบว่ามีความสามารถต่อไปนี้1: ความรู้อย่างกว้างขวางถึงมนตร์พิธีกรรมซึ่งสูงกว่าขีดจำกัดขอ…",
+          "url": "http://scp-th.wikidot.com/scp-7606",
+          "imageUrl": "https://scp-wiki.wikidot.com/local--files/scp-7606/SCPded.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

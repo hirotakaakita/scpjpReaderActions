@@ -560,6 +560,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "敵にも考えがある",
+      "introduction": "ただ暴れているだけなのか、それとも何かを狙っているのか。知性と敵意が同居する存在を、その行動から読む。",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-106",
+          "title": "オールドマン",
+          "blurb": "SCP-106は年配の人間の姿をしており、通常その外見に腐敗が進んでいるのが見られます。その外見は変化する場合がありますが、\"腐食\"の性質はどのような形態でも常に見られます。",
+          "url": "http://scp-jp.wikidot.com/scp-106",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-106/106emergenceklay.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-2210",
+          "title": "ネクロロリコン",
+          "blurb": "SCP-2210-JPにおいて、背景に描写された建造物の情報や主要な登場人物ではないキャラクターの情報など、『残暑見舞いのコスモス』では省略されていた内容が詳細に追記されている他、漫画欄外に補足情報が列挙されており、作品内容の補完を目的と…",
+          "url": "http://scp-jp.wikidot.com/scp-2210-jp",
+          "imageUrl": "https://scp-jp-storage.wdfiles.com/local--files/file%3A3461191-90-iykz/cosmoslogo1.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-4428",
+          "title": "マイケルズ博士は危険に晒されていません。",
+          "blurb": "ジェレミー・フェルドソン・マイケルズ博士は、イギリス-インド系人種の非異常な人間男性であり、現在サイト-96でレベル3研究員として雇用されています。",
+          "url": "http://scp-jp.wikidot.com/scp-4428",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/scp-4428/doctor-michaels.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6666",
+          "title": "魔性のヘクトールと恐怖のティターニア",
+          "blurb": "SCP-6666は樹木のように、太い幹と中心部から周囲に伸びる数千本のアーチ状の枝で構成されていますが、同じ生物学的構造を有する既知のどの植物種にも似通っていません。",
+          "url": "http://scp-jp.wikidot.com/scp-6666",
+          "imageUrl": "https://scp-jp-storage.wdfiles.com/local--files/file%3A2375337-144-zrxb/hector2.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-2944",
+          "title": "知外崩権 コトダマンの逆襲 三題噺総進撃",
+          "blurb": "SCP-2944-JPは能動的な激甚性語義-実存分類的侃諤災害の発生によって、言葉・真理・理性・概念・意味・論理・命題・事実・理由・定義・理論・思想・議論・論証・整合・言論・言表・発言・説教・教義・教説・構造・質問・伝達・文字・ダイモーン…",
+          "url": "http://scp-jp.wikidot.com/scp-2944-jp",
+          "imageUrl": "https://scp-jp-storage.wdfiles.com/local--files/file%3A5644609-82-883g/%E9%83%BD%E5%B8%82.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-4500",
+          "title": "旅が終わる",
+          "blurb": "SCP-4500-JPはBH O44系で存在あるいは生息を認識されている、黒色を呈する不定形実体です。SCP-4500-JPは日和見的に敵対的な挙動を示します。",
+          "url": "http://scp-jp.wikidot.com/scp-4500-jp",
+          "imageUrl": "https://scp-jp-storage.wdfiles.com/local--files/file%3A7450069-657-nklo/Vantablack_01.JPG",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-4338",
+          "title": "ヴァルカン、破滅なるもの",
+          "blurb": "SCP-4338はモアハ島直下のマグマ溜まりに生息する、知性と空中浮遊能力を帯びた2.3km3の火山岩の球体です。",
+          "url": "http://scp-jp.wikidot.com/scp-4338",
+          "imageUrl": "https://scp-jp.wdfiles.com/local--files/fragment:scp-4338-1/SCP-4338-FIX.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-jp-2682",
+          "title": "千秋落",
+          "blurb": "この異常反応の対象に共通点は存在していませんが、それらは反ミーム、認知阻害などの異常が存在していないにも関わらず、一部の知的生命体はSCP-2682-JPを察知、感知、知覚、識別、認知、理解、直感、認識、意識、自覚することが不可能です。",
+          "url": "http://scp-jp.wikidot.com/scp-2682-jp",
+          "imageUrl": "https://scp-jp-storage.wdfiles.com/local--files/file%3A6634493-58-4bdl/r029G1EOsGNKeuj1627389462_1627389516.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

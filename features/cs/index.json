@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Vědomé × Nepřátelské",
+      "introduction": "Prozkoumejte téma „Vědomé × Nepřátelské“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-3213",
+          "title": "N*ser si Carle.",
+          "blurb": "SCP-3213 je 44 let starý muž Carl Prosser.Když je SCP-3213 v zorném poli jakéhokoliv druhu z nadčeledi Ploutvonožců, tak se všechna ovlivněná zvířata stanou myslící a schopné vokalizace.",
+          "url": "http://scp-cs.wikidot.com/scp-3213",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3213/SCP-3213_Affected_Animal.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-1573",
+          "title": "Kids These Days",
+          "blurb": "SCP-1573 je město Telerana přibližně 100 km daleko od Delicias v Mexiku.SCP-1573 má menší antimemetické vlastnosti, které skrývají lokaci města a identitu jeho obyvatel.",
+          "url": "http://scp-cs.wikidot.com/scp-1573",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1573/face.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-5004",
+          "title": "MEGALOMÁNIE",
+          "blurb": "SCP-5004-A je kolosální thaumatologická entita, kterou odnož Federálního úřadu pro vyšetřování zvaná Jednotka neobvyklých případů označila jako \"SUSPIRA-PRIME“.",
+          "url": "http://scp-cs.wikidot.com/scp-5004",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-5004/hughes.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-019",
+          "title": "Váza s monstry",
+          "blurb": "Styl a dekorace naznačují, že byla vytvořena ve antickém Řecku, i když je přesné datum nemožné určit kvůli tomu, že povrch je zcela nezničitelný.",
+          "url": "http://scp-cs.wikidot.com/scp-019",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-019/scp-019-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2522",
+          "title": "hatbot.aic",
+          "blurb": "Tomuto konstruktu, původně pojmenovaném kódovým označením \"HABBERDASH\", bylo později přiřazeno pojmenování EL-028-1125, nebo-li Hatbot.",
+          "url": "http://scp-cs.wikidot.com/scp-2522",
+          "imageUrl": "http://atom-computer.wikidot.com/local--files/main-site/hatbot1.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-4428",
+          "title": "Dr. Michaels není v nebezpečí.",
+          "blurb": "Doktor Jeremy Feldson Michaels je neanomální muž britsko-indického původu, který je v současné době zaměstnán jako výzkumník s prověřením Úrovně 3 v Oblasti-96.Michaels je starý 33 let a v Nadaci pracuje 8 let.",
+          "url": "http://scp-cs.wikidot.com/scp-4428",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-4428/dr-michaels.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-847",
+          "title": "Manekýna",
+          "blurb": "Laparoskopie SCP-847 ukazuje přítomnost vnitřních struktur připomínajících neúplnou sadu kostí, orgánů a hlavních cév, složených ze stejného polymeru.",
+          "url": "http://scp-cs.wikidot.com/scp-847",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-847/basement.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-031",
+          "title": "Co je láska?",
+          "blurb": "Úponky vycházející z centrální hmoty SCP-031 se rozšířily skrze hotelové potrubí a kanalizaci do všech 105 pater budovy.",
+          "url": "http://scp-cs.wikidot.com/scp-031",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-031/scp-031rev.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

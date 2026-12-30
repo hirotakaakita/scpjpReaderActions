@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Świadomy × Wrogi",
+      "introduction": "Poznaj temat „Świadomy × Wrogi” i porównaj podobieństwa oraz różnice między tymi anomaliami.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-3213",
+          "title": "Odpie*dol się, Carl",
+          "blurb": "Kiedy SCP-3213 znajduje się na bezpośredniej linii wzroku dowolnego zwierzęcia z rodziny płetwonogów, takie zwierzęta staną się świadome i zdolne do wokalizacji.",
+          "url": "http://scp-pl.wikidot.com/scp-3213",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-3213/SCP-3213_Affected_Animal.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2851",
+          "title": "Czerwień",
+          "blurb": "SCP-2851 to zjawisko anomalne dotykające Skrzydła 9 Ośrodka 47 oraz wszelkich nieczerwonych dokumentacji związanych z SCP-2851.",
+          "url": "http://scp-pl.wikidot.com/scp-2851",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2851/300px-Color_icon_red.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-3812",
+          "title": "Głos za mną",
+          "blurb": "SCP-3812 jest bytem zmieniającym rzeczywistość.Wszystko, co jest wiadome o SCP-3812 to, że był kiedyś Samem Howellem, nieanomalnym Afroamerykaninem, który najprawdopodobniej zmarł w 1996 roku.",
+          "url": "http://scp-pl.wikidot.com/scp-3812",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3812/RAE.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2419",
+          "title": "Śmiejący się ludzie",
+          "blurb": "W 1975 roku została przeprowadzona kontrolowana ewakuacja, po tym jak obiekt zaczął wykazywać wiele anomalnych właściwości.",
+          "url": "http://scp-pl.wikidot.com/scp-2419",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-2419/site.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6599",
+          "title": "KAWAŁWIEPRZA",
+          "blurb": "SCP-6599 jest zbiorem internetowych kont zarejestrowanych pod nazwą użytkownika KAWAŁWIEPRZA.",
+          "url": "http://scp-pl.wikidot.com/scp-6599",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6599/4386553053_c654e4e85d_b.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6448",
+          "title": "Nie Jeleń",
+          "blurb": "Duża część osobników przejawia pewną formę fizycznej deformacji, przez co wyróżniają się spośród nieanomalnych jeleni.",
+          "url": "http://scp-pl.wikidot.com/scp-6448",
+          "imageUrl": "http://scp-sandbox-3.wikidot.com/local--files/ozzylizard-2/NotDeer2",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-4474",
+          "title": "Steve i 1nni Bogowie",
+          "blurb": "SCP-4474 jest połączoną parą anomalii, SCP-4474-1 i SCP-4474-2.",
+          "url": "http://scp-pl.wikidot.com/scp-4474",
+          "imageUrl": "https://scp-wiki.wikidot.com/local--files/scp-4474/steve.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-060",
+          "title": "Piekielny szkielet okultystyczny",
+          "blurb": "SCP-060 to zagajnik, na który składa się siedemnaście drzew gatunku dęba białego (Quercus alba).Zagajnik jest usytuowany na około 8 akrach wiejskich terenów północno-wschodniej Minnesoty.",
+          "url": "http://scp-pl.wikidot.com/scp-060",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-060/not-firewood-small.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

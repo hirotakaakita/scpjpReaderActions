@@ -563,6 +563,70 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Intelligens × Fientlighet",
+      "introduction": "Utforska temat Intelligens × Fientlighet och jämför likheter och skillnader mellan dessa anomalier.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-106",
+          "title": "Den Gamla Mannen",
+          "blurb": "SCP-106 verkar vara en åldrad humanoid med ett förruttnatt utseende.SCP-106 fångar sitt byte genom att attackera viktiga organ, muskelgrupper eller senor.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-106",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-106/106emergenceklay.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-682",
+          "title": "Svårförintad Reptil",
+          "blurb": "SCP-682 är en stor, vagt reptilliknande varelse av okänt ursprung.Den verkar vara extremt intelligent och observerades delta i komplex kommunikation med SCP-079 under deras begränsade tid av exponering.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-682",
+          "imageUrl": "https://scp-nd.wdfiles.com/local--files/sv:scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-060",
+          "title": "Infernaliskt Ockult Skelett",
+          "blurb": "SCP-060 är en lund med sjutton vita ekar (Quercus alba).Lunden sträcker sig över cirka 3,2 hektar på landsbygden i nordöstra Minnesota.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-060",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-060/not-firewood-small.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-019",
+          "title": "Monstergrytan",
+          "blurb": "Stil och dekoration indikerar att den skapades i det klassiska Grekland, även om en definitiv datering är omöjlig, eftersom ytan är helt okrossbar på något känt sätt.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-019",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-019/scp-019-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-076",
+          "title": "\"Abel\"",
+          "blurb": "SCP-076 består av två delar: en stenkub (SCP-076-1) och en humanoid varelse som bevaras inuti (SCP-076-2).SCP-076-1 är en 3 m kub gjord av svart, fläckig metamorfos sten.",
+          "url": "https://scp-nd.wikidot.com/sv:scp-076",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

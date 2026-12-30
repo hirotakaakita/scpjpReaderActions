@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Có tri giác × Thù địch",
+      "introduction": "Khám phá chủ đề «Có tri giác × Thù địch» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-4352",
+          "title": "Giờ Kể Chuyện",
+          "blurb": "Mục tiêu không được biết về sự tồn tại của SCP-4352.",
+          "url": "https://scp-vn.wikidot.com/scp-4352",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-4352/GrimmLong.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-5241",
+          "title": "Chiếc Tin Ngoài Hành Tinh Ấy",
+          "blurb": "SCP-5241 là một thiết bị hình hộp 8cm x 8cm x 8cm được tin rằng là thiết bị quản thúc đối với đối tượng SCP-5241-A.",
+          "url": "https://scp-vn.wikidot.com/scp-5241",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-5241/Necker_cube.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-4428",
+          "title": "Ts. Michaels đang không gặp nguy hiểm.",
+          "blurb": "Michaels hiện nay 33 tuổi và đã làm việc tại Tổ Chức được 8 năm.",
+          "url": "https://scp-vn.wikidot.com/scp-4428",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-4428/dr-michaels.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-3939",
+          "title": "[SỐ HIỆU ĐÃ ĐƯỢC ĐẶT TRƯỚC; ĐANG CHỜ NGHIÊN CỨU VIÊN]",
+          "blurb": "Bạn đọc xong cái tài liệu dị thể chỉ dài vỏn vẹn 35 từ, và thấy công việc tự nhiên từ trên trời rớt thẳng xuống đầu bạn.Bạn là Nghiên cứu viên Cấp cao ████ ████████, và bạn đã được chỉ định phụ trách nghiên cứu SCP-3939.",
+          "url": "https://scp-vn.wikidot.com/scp-3939",
+          "imageUrl": "https://scp-vn.wdfiles.com/local--files/scp-3939/scp.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-1360",
+          "title": "PSHUD #31",
+          "blurb": "SCP-1360 là một người máy có khớp nối đầy đủ.SCP-1360 cao 1,83 m và nặng 100 kg.",
+          "url": "https://scp-vn.wikidot.com/scp-1360",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1360/SCP-1360.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-9770",
+          "title": "Hod: Mẹ Tôi, Người Tình Của Tôi, và Con Bê Vàng Của Tôi",
+          "blurb": "Hồi bảy tuổi, bố tôi đã bảo rằng tôi sẽ lớn lên, trở thành một trong những người giàu có nhất thế giới.Hồi đó, tôi đã thấy nơi đó là công ty lớn, thống trị cả thế giới và làm đủ thứ lạ trên đời.",
+          "url": "https://scp-vn.wikidot.com/scp-9770",
+          "imageUrl": "http://smlt.wikidot.com/local--files/xexnoncores/desire.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2419",
+          "title": "Những Kẻ Cất Tiếng Cười",
+          "blurb": "Tổ Chức đã xây dựng cơ sở này năm 1954 nhằm phục vụ việc hỏa thiêu và lưu trữ lâu dài các chất thải độc hại (chủ yếu là rác thải y tế).",
+          "url": "https://scp-vn.wikidot.com/scp-2419",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-2419/site.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6599",
+          "title": "HOGSLICE",
+          "blurb": "SCP-6599 là một tập hợp những tài khoản mạng xã hội sử dụng biệt danh HOGSLICE.",
+          "url": "https://scp-vn.wikidot.com/scp-6599",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6599/4386553053_c654e4e85d_b.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

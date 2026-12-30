@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Розумне × Вороже",
+      "introduction": "Дослідіть тему «Розумне × Вороже» та порівняйте спільні риси й відмінності цих аномалій.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-1360",
+          "title": "ГУАП №31",
+          "blurb": "SCP-1360 являє собою свідомого, повністю завершеного андроїда.Він має зріст 183 см, вагу 100 кг, на місці очей знаходяться два кола з оргскла діаметром 3 см.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-1360",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1360/SCP-1360.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-3560",
+          "title": "Усі роботи відправляються в лімб",
+          "blurb": "Сам портал безпосередньо нагадує розміщений вертикально еліпс, утворений білим туманом, довжина його вісі приблизно дорівнює 1 метру.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-3560",
+          "imageUrl": "https://scp-ukrainian.wdfiles.com/local--resized-images/scp-3560/scp-3560/medium.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-031",
+          "title": "Що таке любов?",
+          "blurb": "SCP-031 - це аморфний організм масою 75 кілограмів.Об'єкт здатен пересуватись з швидкістю 3 км/год і при переміщенні залишає за собою маслянистий слід.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-031",
+          "imageUrl": "https://scp-ukrainian.wdfiles.com/local--files/scp-031/lovelove.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-019",
+          "title": "Ваза з чудовиськами",
+          "blurb": "SCP-019 виглядає як дуже велика керамічна ваза, з діаметром горлечка 1,8 м і висотою 2,4 м.Якщо буде виявлено успішний метод, SCP-019 повинен бути знищений без роздумів.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-019",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-019/scp-019-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-1637",
+          "title": "Армія майбутнього",
+          "blurb": "SCP-1637 розташований за координатами ██°█'██\" пн.ш., ██°██'██\" с.д..",
+          "url": "http://scp-ukrainian.wikidot.com/scp-1637",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1637/320px-Guido_mine_026.JPG",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-060",
+          "title": "Пекельний окультний скелет",
+          "blurb": "SCP-060 – це гай, що складається з 17 білих дубів (Quercus alba).Гай займає приблизно 3 гектари у сільській місцевості північно-східної Мінесоти.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-060",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-060/not-firewood-small.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-682",
+          "title": "Незнищенна рептилія",
+          "blurb": "SCP-682 – це велике створіння рептильної зовнішності та невідомого походження.Схоже, що воно є надзвичайно розумним, що було помічено, коли воно вступило у складне спілкування з SCP-079 протягом їх нетривалого контакту.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-682",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-106",
+          "title": "Старий",
+          "blurb": "SCP-106 виглядає як гуманоїд, схожий на людину похилого віку з загальними ознаками гниття.Його вигляд може відрізнятись, але ознаки \"гниття\" спостерігаються в усіх випадках.",
+          "url": "http://scp-ukrainian.wikidot.com/scp-106",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-106/106emergenceklay.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

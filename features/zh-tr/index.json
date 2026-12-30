@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "智能 × 敵對性",
+      "introduction": "圍繞「智能 × 敵對性」，對比這些異常的共同點與差異。",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-6666",
+          "title": "惡魔赫克托爾與恐怖緹坦妮雅",
+          "blurb": "SCP-6666由一寬大的樹幹與數以萬計的拱型樹枝構成，SCP-6666與任何已知的類生物物種相似程度不高，不過其樹枝部分如正常樹木一般自中心部分延伸至遠處。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-6666",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-6666/titania4.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-106",
+          "title": "詭厄老者",
+          "blurb": "SCP-106外觀上為一個年長的類人動物，一般在外表上表現為被高度分解的樣貌。項目的外觀可能會有所變動，但被觀察過各種程度的「腐爛」。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-106",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-106/106emergenceklay.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2439",
+          "title": "[編號未分配]",
+          "blurb": "它是一種意念，會慢慢感染、接管知曉他的人的思想。它是來自別的維度（我們猜的啦）的遠古思想體。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-2439",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2419",
+          "title": "狂笑者",
+          "blurb": "SCP-2419包含了一所精煉廠與一所廢棄物處理場，其地點位於美國科羅拉多州夏普林斯北方75公里處。項目是由基金會在1954年建造，最初目的是用於處理、焚燒並儲存危險的廢棄物（大多為醫療廢棄物）。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-2419",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2419/site.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-3939",
+          "title": "[編號保留；有待研究人員]",
+          "blurb": "你讀完了項目的文件，只有53個字的文件，然後對著擺在你面前的工作感到不寒而慄。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-3939",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-3939/scp.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-4428",
+          "title": "Michaels 博士沒有處於危險之中",
+          "blurb": "Jeremy Feldson Michaels 博士是印度-英國裔的非異常男性人類，目前在 Site-96 擔任三級研究員。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-4428",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-076",
+          "title": "「亞伯」",
+          "blurb": "SCP-076由兩部分組成：一個石質立方體（SCP-076-1）及一個存在於其中的人形實體（SCP-076-2）。SCP-076-1是一個三公尺長的立方體，由帶黑色斑點的變質岩所組成。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-076",
+          "imageUrl": "http://scp-int.wdfiles.com/local--files/main/scp-logo-en-400.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-3812",
+          "title": "我身後的聲音",
+          "blurb": "SCP-3812是一名具有改變現實能力的實體。以下列出了SCP-3812所有資訊：該員曾名為山姆．豪威爾，是一名無異常的非裔美國人，據稱其在1996年死亡。",
+          "url": "http://scp-zh-tr.wikidot.com/scp-3812",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3812/RAE.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

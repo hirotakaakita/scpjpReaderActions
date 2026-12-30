@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "지성 × 적대적",
+      "introduction": "「지성 × 적대적」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-106",
+          "title": "늙은이",
+          "blurb": "SCP-106은 늙은 인간과 비슷하게 생긴 존재로, 그 모습은 마치 거의 다 썩어가는 것처럼 보인다.생김새는 여러 가지로 변할 수 있지만, “부패”라는 특성은 어떤 형태에서도 발견된다.",
+          "url": "https://scpko.wikidot.com/scp-106",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-106/106emergenceklay.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-ko-414",
+          "title": "끌부림",
+          "blurb": "SCP-414-KO는 국제천문연맹(IAU) 공인 별자리들 중 하나인 조각칼자리Caelum와 관련된 본질물리학적 독립체1로, 주로 청회색의 트렌치코트와 챙이 넓은 중절모를 쓴 인간형의 모습으로 나타난다.SCP-414-KO는 조각칼자리를 광학 장비나 육안으로 관측 중인 인물 혹은 인물들이 조각칼자리의 낮은 인지도와 연구 가치에 대한 조롱적인 언행이나 행동을 취하게 될 경우 현현한다.",
+          "url": "https://scpko.wikidot.com/scp-414-ko",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-414-ko/caelum.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6820",
+          "title": "제거 시도",
+          "blurb": "███-███는 대략 파충류와 유사한 거대한 생물로, 기원은 불명이다.매우 높은 관찰력을 가진 것으로 보이며, SCP-079와 노출된 제한적인 시간 동안 복잡한 전략 수립을 취한 것이 관찰된 바 있다. ███-███는 이곳에서 일어나는 일이 진정 무엇인지 이해한 것으로 보이며, 이는 예속 도중 실시된 수 차례의 면담에서 나타난 바 있다. (부록 ███-B 참조).",
+          "url": "https://scpko.wikidot.com/scp-6820",
+          "imageUrl": "https://scp-wiki.wikidot.com/local--files/admonition/admo-6820-ballnew.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-3213",
+          "title": "꺼져, 칼.",
+          "blurb": "SCP-3213은 44세의 인간 남성으로, 이름은 칼 프로서Carl Prosser다.SCP-3213이 아무 기각류 동물종 개체의 시선상에 존재할 경우, 해당 동물은 지성과 발성능력을 가지게 된다.",
+          "url": "https://scpko.wikidot.com/scp-3213",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-3213/SCP-3213_Affected_Animal.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-ko-799",
+          "title": "끝맺음",
+          "blurb": "보통 같은 상황에선 인간의 시각으론 대상을 관찰할 수 없으며, 오로지 재단이 제작한 암괴 영점 센서 탐지기에 의해서만 그 모습의 일부를 볼 수 있다.",
+          "url": "https://scpko.wikidot.com/scp-799-ko",
+          "imageUrl": "http://scpkosb.wdfiles.com/local--files/draft%3Apayroy-4555-7d4b/scp-888-ko1.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6666",
+          "title": "마귀 헥토르와 공포의 티타니아",
+          "blurb": "SCP-6666은 아마존 열대우림 내 남위 4°51'29.4\", 서경 67°44'12.6\" 지점에 위치한 거대한 식물 독립체이다.SCP-6666은 나무와 같은 형태로 중앙의 몸통에서 멀리까지 뻗어져 나오는 수천 개의 굽은 가지들로 이루어져 있지만 대상과 유사한 생물학적 구조를 가진 어떠한 종과도 근연관계가 없다.",
+          "url": "https://scpko.wikidot.com/scp-6666",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6666/titania4.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-ko-1885",
+          "title": "연지 군은 시골 딸기우유가 좋아 도시 립스틱이 좋아?",
+          "blurb": "SCP-1885-KO는 제비꽃에서 기원한 연지벌레Coccoidea와 닮은 군체 의식형 독립체다.SCP-1885-KO의 개체 수는 수백만 마리 이상으로 추정된다.",
+          "url": "https://scpko.wikidot.com/scp-1885-ko",
+          "imageUrl": "http://scpkosb3.wikidot.com/local--files/collab:payromroy/chainsawman_1.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-ko-331",
+          "title": "바다의 유랑민",
+          "blurb": "SCP-331-KO는 단순한 종간 소통으로 끝나지 않고 구성물이 집합한 군체가 유사 생물종을 이루는 데까지 발전하는데, 이하의 서술에서 SCP-331-KO는 후술할 변칙성의 모체가 되는 특정한 해수 표본을 가리킨다.",
+          "url": "https://scpko.wikidot.com/scp-331-ko",
+          "imageUrl": "https://scpko.wdfiles.com/local--files/scp-331-ko/SCP-331-KO-A.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

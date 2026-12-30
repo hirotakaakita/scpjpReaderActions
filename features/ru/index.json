@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Разумное × Враждебное",
+      "introduction": "Изучите тему «Разумное × Враждебное» и сравните общие черты и различия этих аномалий.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-5241",
+          "title": "SCP-5241 - То внеземное послание",
+          "blurb": "SCP-5241 -- это предмет в форме куба размерами 8 см x 8 см x 8 см, считающийся механизмом содержания SCP-5241-A.",
+          "url": "https://scpfoundation.net/scp-5241",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-5241/SPMax.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6666",
+          "title": "SCP-6666 - Демон Гектор и Ужасающая Титания",
+          "blurb": "SCP-6666 — это гигантская сущность растительной природы, расположенная на координатах 4°51'29.4\"Ю 67°44'12.6\"З , в амазонских джунглях.Оценочный размер ствола равен 380 м, а размер всего объекта — 9,2 км.",
+          "url": "https://scpfoundation.net/scp-6666",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-6666/kaktus2.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-060",
+          "title": "SCP-060 - Инфернальный оккультный скелет",
+          "blurb": "SCP-060 является рощей из семнадцати белых дубов (Quercus alba).Она простирается примерно на 32 тыс.",
+          "url": "https://scpfoundation.net/scp-060",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-060/not-firewood-small.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-4352",
+          "title": "SCP-4352 - Время историй",
+          "blurb": "* Цель не должна иметь представление о существовании SCP-4352.",
+          "url": "https://scpfoundation.net/scp-4352",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-4352/GrimmLong.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2419",
+          "title": "SCP-2419 - Смеющиеся люди",
+          "blurb": "Он был построен Организацией в 1954 году для сжигания и долгосрочного хранения опасных отходов (в первую очередь медицинских).",
+          "url": "https://scpfoundation.net/scp-2419",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-2419/site.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-5841",
+          "title": "SCP-5841 - Цифровая гидра",
+          "blurb": "SCP-5841 — аномалия, обитающая на пятом этаже корпоративного центра Гон в Виндсоре, Онтарио, Канада.",
+          "url": "https://scpfoundation.net/scp-5841",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-5841/glachat_smile.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-1749",
+          "title": "SCP-1749 - Трансамериканский убийственный мессенджер",
+          "blurb": "SCP-1749-1 представляет собой богато расписанную панель управления, состоящую из аналогового экрана и стандартной клавиатурой с раскладкой \"QWERTY\".SCP-1749-2 представляют собой генетически идентичных гуманоидов.",
+          "url": "https://scpfoundation.net/scp-1749",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-1749/1749.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-3213",
+          "title": "SCP-3213 - Да пошёл ты, Карл.",
+          "blurb": "SCP-3213 является сорокачетырёхлетним мужчиной по имени Карл Проссер.Когда субъект попадает в поле зрения какого-либо представителя любого вида ластоногих, животное обретает разум и способность к речи.",
+          "url": "https://scpfoundation.net/scp-3213",
+          "imageUrl": "https://scpfoundation.net/local--files/scp-3213/SCP-3213_Affected_Animal.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Senziente × Ostile",
+      "introduction": "Esplora il tema «Senziente × Ostile» e confronta somiglianze e differenze di queste anomalie.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-it-044",
+          "title": "Silicio",
+          "blurb": "SCP-044-IT è un agglomerato siliceo antropomorfo, apparentemente composto da una lega metallica2.Tutto lo strato muscolare e connettivo è presente solo in porzioni molto limitate.",
+          "url": "http://fondazionescp.wikidot.com/scp-044-it",
+          "imageUrl": "https://fondazionescp.wdfiles.com/local--files/scp-044-it/silicio_front_2.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-it-069",
+          "title": "L'Esodo",
+          "blurb": "SCP-069-IT-A è una specie di creature umanoidi dall'aspetto simile ad Ambystoma mexicanum1, eccetto per alcune caratteri…",
+          "url": "http://fondazionescp.wikidot.com/scp-069-it",
+          "imageUrl": "http://siddobox.wikidot.com/local--files/it-sid/069-B.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-it-058",
+          "title": "I Riflessi",
+          "blurb": "SCP-058-IT-A e SCP-058-IT-B sono due specchi autoportanti (questo supporto è stato messo dalla Fondazione per agilitarne…",
+          "url": "http://fondazionescp.wikidot.com/scp-058-it",
+          "imageUrl": "https://fondazionescp.wdfiles.com/local--files/scp-058-it/Specchio.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-it-013",
+          "title": "Tornado Senziente",
+          "blurb": "SCP-013-IT è una tromba d'aria senziente e ostile, avente un volume di 2 m3.Al suo interno viene registrata una pressione atmosferica di circa 1001 hPa.",
+          "url": "http://fondazionescp.wikidot.com/scp-013-it",
+          "imageUrl": "https://fondazionescp.wdfiles.com/local--files/scp-013-it/3538058432_f998e3a12f_z.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2851",
+          "title": "Rosso",
+          "blurb": "SCP-2851 è un fenomeno anomalo che colpisce l'Ala 9 del Sito-47, così come tutta la documentazione di SCP-2851 non rossa.",
+          "url": "http://fondazionescp.wikidot.com/scp-2851",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2851/300px-Color_icon_red.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6666",
+          "title": "Il Demone Ettore e la Temuta Titania",
+          "blurb": "SCP-6666 è un’entità botanica colossale ubicata in Amazzonia, presso le coordinate 4°51’29,4\" S; 67°44’12,6\" O.Il tronco di SCP-6666 ha un diametro di circa 380 m e l’intera struttura è alta quasi 9,2 km.",
+          "url": "http://fondazionescp.wikidot.com/scp-6666",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6666/titania4.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-060",
+          "title": "Scheletro Infernale Occulto",
+          "blurb": "SCP-060 è un boschetto di diciassette alberi di quercia bianca (Quercus Alba).Il bosco si estende per circa 8 ettari di terreno nella campagna nord-orientale del Minnesota.",
+          "url": "http://fondazionescp.wikidot.com/scp-060",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-060/not-firewood-small.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-4428",
+          "title": "Il Dr. Michaels Non è in Pericolo.",
+          "blurb": "Il Dottor Jeremy Feldson Michaels è un maschio umano non anomalo di origini anglo-indiane, attualmente impiegato come Ricercatore di Livello-3 al Sito-96.",
+          "url": "http://fondazionescp.wikidot.com/scp-4428",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-4428/dr-michaels.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Intelligent × Feindselig",
+      "introduction": "Entdecke das Thema „Intelligent × Feindselig“ und vergleiche Gemeinsamkeiten und Unterschiede dieser Anomalien.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-2851",
+          "title": "Rot",
+          "blurb": "SCP-2851 ist ein anomales Phänomen, das Flügel 9 von Standort-47 sowie alle nicht-roten Dokumentationen von SCP-2851 betrifft.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-2851",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2851/300px-Color_icon_red.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-019",
+          "title": "Die Monster-Vase",
+          "blurb": "SCP-019 hat das Aussehen einer sehr großen Keramikvase mit einem Durchmesser von 1,8 m an der Öffnung und einer Höhe von 2,4 m.Wenn eine erfolgreiche Methode entdeckt wird, ist SCP-019 mit Vorsicht zu zerstören.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-019",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-019/scp-019-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-5004",
+          "title": "MEGALOMANIA",
+          "blurb": "SCP-5004 ist die Gruppenbezeichnung für anomale Phänomene, die die Exekutive der Regierung der Vereinigten Staaten beeinflussen.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-5004",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-5004/hughes.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-1637",
+          "title": "Die Armee der Zukunft",
+          "blurb": "SCP-1637 befindet sich an den Koordinaten ██º █' ██\"N bis ██º ██’ ██\" E.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-1637",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1637/320px-Guido_mine_026.JPG",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-031",
+          "title": "Was ist Liebe?",
+          "blurb": "Auf dem Höhepunkt waren über 75 % der 3.000 Zimmer des Hotels mit SCP-031 kontaminiert.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-031",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-031/scp-031rev.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6820",
+          "title": "[ZUGRIFF VERWEIGERT]",
+          "blurb": "Diese Waffe stellt das Endresultat von Projekt ANTIKILL dar: eine Operation höchster Priorität, die von O5-8 mit der ausschließlichen Bestimmung überwacht wurde, \"[SCP-6820-A] unumkehrbar und universell zu neutralisiere…",
+          "url": "http://scp-wiki-de.wikidot.com/scp-6820",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6820/office.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-847",
+          "title": "Die Schaufensterpuppe",
+          "blurb": "Die explorative Laparoskopie von SCP-847 zeigt das Vorhandensein interner Strukturen, die einem unvollständigen Satz von Knochen, Organen und großen Blutgefäßen ähneln und aus demselben Polymer bestehen.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-847",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-847/basement.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-3213",
+          "title": "Verpiss dich Carl.",
+          "blurb": "SCP-3213 ist ein 44 Jahre alter Mann namens Carl Prosser.Wenn sich SCP-3213 in der direkten Sichtlinie eines Angehörigen einer beliebigen Robben-Art befindet, wird das Tier intelligent und fähig, zu sprechen.",
+          "url": "http://scp-wiki-de.wikidot.com/scp-3213",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3213/SCP-3213_Affected_Animal.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

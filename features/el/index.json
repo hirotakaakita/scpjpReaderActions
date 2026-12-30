@@ -641,6 +641,81 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Νοημοσύνη × Εχθρότητα",
+      "introduction": "Εξερευνήστε το θέμα «Νοημοσύνη × Εχθρότητα» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-106",
+          "title": "Ο γέρος",
+          "blurb": "Το SCP-106 φαίνεται να είναι ένα ηλικιωμένο ανθρωποειδές ον, με γενική εμφάνιση προχωρημένης αποσύνθεσης.Αυτή η εμφάνιση μπορεί να ποικίλει, αλλά η ποιότητα «σήψης» παρατηρείται σε όλες τις μορφές.",
+          "url": "https://scp-el.wikidot.com/scp-106",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-106/106emergenceklay.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-682",
+          "title": "Το ερπετό που δεν μπορεί να καταστραφεί",
+          "blurb": "Το SCP-682 φαίνεται πως μισεί κάθε είδος ζωής, το οποίο έχει εκφράσει σε αρκετές συνομιλίες κατά τη διάρκεια του περιορισμού του. (Βλέπε Συμπληρωματικό Έγγραφο 682-B).",
+          "url": "https://scp-el.wikidot.com/scp-682",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-682/monster8editub9-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-019",
+          "title": "Το αγγείο των τεράτων",
+          "blurb": "Το SCP-019 φαίνεται να είναι ένα μεγάλο κεραμικό αγγείο, με διάμετρο 1,8 m στο στόμα και ύψος 2,4 m.Εάν ανακαλυφθεί μια επιτυχημένη μέθοδος, το SCP-019 πρέπει να καταστραφεί.",
+          "url": "https://scp-el.wikidot.com/scp-019",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-019/scp-019-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-864",
+          "title": "Αποτελεσματική λεκάνη",
+          "blurb": "Οι λέξεις \"Made in China\" και \"Cherry Imperial Goff Applications\" αποτυπώνονται στο κάτω μέρος με μαύρο μελάνι.",
+          "url": "https://scp-el.wikidot.com/scp-864",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-864/864-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-122",
+          "title": "Όχι Άλλα Τέρατα",
+          "blurb": "Το SCP-122 είναι ένα παιδικό φωτάκι νυχτός στο σχεδιασμό ενός στυλιζαρισμένου αστέριου.Όταν βρίσκεται σε κατάσταση τροφοδοσίας, το SCP-122 αφήνει μεταξύ 14-20 lx.",
+          "url": "https://scp-el.wikidot.com/scp-122",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-122/122-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-060",
+          "title": "Κρυμμένος σκελετός",
+          "blurb": "Το SCP-060 είναι ένας άλσος 17 λευκών βελανιδιών (Κουέρκους άλμπα).Το άλσος απλώνεται σε περίπου 8 στρέμματα στην αγροτική βορειοανατολική Μινεσότα.",
+          "url": "https://scp-el.wikidot.com/scp-060",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }

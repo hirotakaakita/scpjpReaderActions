@@ -651,6 +651,104 @@
           ]
         }
       ]
+    },
+    {
+      "id": "weekly-008",
+      "themeId": "sentient-hostile",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "title": "Senciente × Hostil",
+      "introduction": "Explore o tema «Senciente × Hostil» e compare as semelhanças e diferenças entre estas anomalias.",
+      "coverImage": "features/images/weekly-008-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-2851",
+          "title": "Vermelho",
+          "blurb": "SCP-2851 é uma anomalia que afeta a Ala 9 do Sítio-47, assim como todos os documentos não vermelhos de SCP-2851.",
+          "url": "http://scp-pt-br.wikidot.com/scp-2851",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2851/300px-Color_icon_red.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-6666",
+          "title": "O Demônio Hector e a Temível Titânia",
+          "blurb": "O tronco de SCP-6666 possui aproximadamente 380m de diâmetro, tendo a estrutura completa uma altura de quase 9,2km.",
+          "url": "http://scp-pt-br.wikidot.com/scp-6666",
+          "imageUrl": "https://scp-pt-br.wdfiles.com/local--files/scp-6666/mapa.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-031",
+          "title": "O que é o Amor?",
+          "blurb": "Tentáculos saem da massa central de SCP-031, estes alastraram-se pelo encanamento e por todos os 105 andares do edifício.",
+          "url": "http://scp-pt-br.wikidot.com/scp-031",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-031/scp-031rev.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-1360",
+          "title": "PSHUD #31",
+          "blurb": "SCP-1360 é um androide animado e totalmente articulado.SCP-1360 tem 1,83 m de altura e pesa 100 kg.",
+          "url": "http://scp-pt-br.wikidot.com/scp-1360",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-1360/SCP-1360.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-3213",
+          "title": "Vai se F*der, Carl.",
+          "blurb": "Quando SCP-3213 está na linha direta de visão de qualquer membro de qualquer espécie pinípede, o animal se tornará sapiente e capaz de vocalização.",
+          "url": "http://scp-pt-br.wikidot.com/scp-3213",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-3213/SCP-3213_Affected_Animal.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2419",
+          "title": "Os Homens Risonhos",
+          "blurb": "SCP-2419 é um complexo de refinarias e descarte de resíduos localizado a 75 quilômetros ao norte de Summer Springs, Colorado (EUA).Uma evacuação controlada foi feita em 1975 após começar a exibir várias anomalias.",
+          "url": "http://scp-pt-br.wikidot.com/scp-2419",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2419/site.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-2522",
+          "title": "hatbot.aic",
+          "blurb": "Este utilitário, originalmente com o codinome de \"HABBERDASH\", foi depois dada a designação de EL-028-1125, ou Hatbot.",
+          "url": "http://scp-pt-br.wikidot.com/scp-2522",
+          "imageUrl": "https://i.imgur.com/ypvZHc5.png",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        },
+        {
+          "itemId": "scp-series-5241",
+          "title": "Aquela Mensagem Alienígena",
+          "blurb": "SCP-5241 é um dispositivo em forma de cubo de 8 cm x 8 cm x 8 cm que se acredita ser um mecanismo de contenção para SCP-5241-A.",
+          "url": "http://scp-pt-br.wikidot.com/scp-5241",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-5241/Necker_cube.jpg",
+          "sourceTags": [
+            "sentient",
+            "hostile"
+          ]
+        }
+      ]
     }
   ]
 }
