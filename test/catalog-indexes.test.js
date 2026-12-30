@@ -147,11 +147,8 @@ test('merge prunes missing and untranslated placeholders in legacy/v1 and adds i
   const raw=JSON.parse(fs.readFileSync(path.join(jp,'scp-data.json')));assert.equal(raw.totalCount,1);assert.equal(raw.data[0].itemId,original.itemId);
   generateMobileCatalogs(baseDir);
   function delivery(channel){const dir=path.join(baseDir,channel,'jp'),m=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json')));return JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(dir,m.fileName))))}
-  assert.equal(delivery('mobile-v1').totalCount,1);
   assert.deepEqual(raw.data[0].tags,original.tags);
-  for(const channel of ['mobile-v1','mobile-v2','mobile-v3']) {
-    assert.deepEqual(delivery(channel).data.find(r=>r.itemId===original.itemId).tags,original.tags);
-  }
+  assert.deepEqual(delivery('mobile-v3').data.find(r=>r.itemId===original.itemId).tags,original.tags);
   const v2=delivery('mobile-v3');assert.equal(v2.totalCount,3);
   assert.equal(v2.data.find(r=>r.urlJP===scp).itemId,'scp-series-ru-006');
   assert.equal(v2.data.find(r=>r.urlJP===story).itemId,'document-jp--work-a');

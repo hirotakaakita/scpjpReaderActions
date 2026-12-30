@@ -45,7 +45,7 @@ test('v3 repairs retained Russian archives without changing old delivery contrac
  assert.deepEqual(read('mobile-v3').data.map(r=>r.contentType),['scp','archive','archive','archive','archive']);
  assert.deepEqual(read('mobile-v3').data.map(r=>r.itemId),data.map(r=>r.itemId));
  assert.equal(read('mobile-v3').data.at(-1).tags[0].label,'тип:архив');
- for(const c of ['mobile-v1','mobile-v2'])assert(read(c).data.every(r=>r.contentType==='scp'));
+  for (const retired of ['mobile-v1','mobile-v2']) assert(!fs.existsSync(path.join(input, retired)));
  assert.equal(fs.readFileSync(path.join(dir,'scp-data.json'),'utf8'),saved);
  const manifest=fs.readFileSync(path.join(input,'mobile-v3/ru/manifest.json'),'utf8');generateMobileCatalogs(input);
  assert.equal(fs.readFileSync(path.join(input,'mobile-v3/ru/manifest.json'),'utf8'),manifest);

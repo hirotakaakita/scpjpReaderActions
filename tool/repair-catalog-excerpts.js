@@ -52,8 +52,8 @@ function collect(root,language,{force=false}={}){
   const key=url+':'+hash(before);if(!targets.has(key))targets.set(key,{url,before,...repaired});
  }
  primaryRows.forEach(add);published.forEach(add);for(const state of states)Object.values(state.records).forEach(add);
- for(const dir of ['related-documents','related-documents-v2']){
-  const file=path.join(root,'local-data',dir,'catalog.json.gz'),plain=file.slice(0,-3);
+ {
+  const file=path.join(root,'local-data','related-documents','catalog.json.gz'),plain=file.slice(0,-3);
   if(fs.existsSync(file)||fs.existsSync(plain))for(const row of read(fs.existsSync(file)?file:plain).data)if(row.language===language)add(row);
  }
  return {inspected,published:published.length,uniqueTargets:new Set([...targets.values()].map(t=>t.url)).size,targets:[...targets.values()]};

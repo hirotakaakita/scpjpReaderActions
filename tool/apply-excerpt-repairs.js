@@ -46,8 +46,8 @@ function apply({root=path.resolve(__dirname,'..'),requireComplete=false,now=new 
    if(changed)writeState(file,state);
   }
  }
- for(const dir of ['related-documents','related-documents-v2'])for(const suffix of ['.json','.json.gz']){
-  const file=path.join(root,'local-data',dir,'catalog'+suffix);if(!fs.existsSync(file))continue;
+ for(const suffix of ['.json','.json.gz']){
+  const file=path.join(root,'local-data','related-documents','catalog'+suffix);if(!fs.existsSync(file))continue;
   const catalog=read(file),oldCount=catalog.data.length;catalog.data=catalog.data.filter(row=>!retiredRow(row));counts.removedAdditional+=oldCount-catalog.data.length;
   let changed=oldCount!==catalog.data.length;for(const row of catalog.data)changed=patch(row,'additional')||changed;
   if(changed){catalog.timestamp=now;catalog.totalCount=catalog.data.length;save(file,catalog);}

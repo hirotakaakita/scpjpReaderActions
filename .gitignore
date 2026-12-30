@@ -32,3 +32,11 @@ __pycache__/
 # The additional catalog is persisted as gzip; JSON is a local intermediate.
 /local-data/related-documents/catalog.json
 /.task-logs/
+
+# Retired catalogs and temporary recovery copies
+/local-data/mobile-v1/
+/local-data/mobile-v2/
+/local-data/related-documents-v2/
+/local-data/catalog-indexes/*.bak
+/local-data/catalog-indexes/*.tmp
+/local-data/catalog-indexes/*.corrupt-*

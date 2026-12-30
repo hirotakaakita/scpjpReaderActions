@@ -52,7 +52,6 @@ test('delivery normalizes SCP document IDs and translation links without combini
  function read(channel,language){const dir=path.join(input,channel,language),m=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json')));return JSON.parse(z.gunzipSync(fs.readFileSync(path.join(dir,m.fileName))));}
  const ru=read('mobile-v3','ru').data[0];assert.equal(ru.itemId,'scp-series-la-002');assert.equal(ru.titleJP,original.titleJP);
  assert.deepEqual(ru.translatedLanguages,['la','ru']);assert.deepEqual(read('mobile-v3','la').data[0].translatedLanguages,['la','ru']);
- assert.equal(read('mobile-v2','ru').data[0].itemId,original.itemId);
  assert.deepEqual(read('mobile-v3','it').data.map(r=>r.itemId),[it.itemId,other.itemId]);
  const manifest=fs.readFileSync(path.join(input,'mobile-v3/ru/manifest.json'),'utf8');generateMobileCatalogs(input);
  assert.equal(fs.readFileSync(path.join(input,'mobile-v3/ru/manifest.json'),'utf8'),manifest);

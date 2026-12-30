@@ -54,7 +54,7 @@ test('FR mobile-v3 moves old translations out of series without changing legacy 
  assert.deepEqual(v3.data.map(r=>r.contentType),['scp','archive','archive']);
  assert.deepEqual(v3.data.map(r=>r.pageType),['scp-series','related-document-en','related-document-it']);
  assert.deepEqual(v3.data.map(r=>r.itemId),rows.map(r=>r.itemId));
- for(const channel of ['mobile-v1','mobile-v2'])assert(read(channel).data.every(r=>r.pageType==='scp-series'&&r.contentType==='scp'));
+  for (const retired of ['mobile-v1','mobile-v2']) assert(!fs.existsSync(path.join(input, retired)));
  const stable=fs.readFileSync(path.join(input,'mobile-v3/fr/manifest.json'),'utf8');generateMobileCatalogs(input);assert.equal(fs.readFileSync(path.join(input,'mobile-v3/fr/manifest.json'),'utf8'),stable);
 });
 test('Tales and archives are not classified as numbered SCPs',()=>{
@@ -106,7 +106,7 @@ test('ES mobile-v3 publishes VO as archives while keeping live versions and lega
  assert.deepEqual(v3.data.map(r=>r.contentType),['scp','archive','archive']);
  assert.deepEqual(v3.data.map(r=>r.pageType),['scp-series-es','related-document-es','related-document-en']);
  assert.deepEqual(v3.data.map(r=>r.itemId),rows.map(r=>r.itemId));
- for(const channel of ['mobile-v1','mobile-v2'])assert(read(channel).data.every(r=>r.pageType==='scp-series'&&r.contentType==='scp'));
+  for (const retired of ['mobile-v1','mobile-v2']) assert(!fs.existsSync(path.join(input, retired)));
  const stable=fs.readFileSync(path.join(input,'mobile-v3/es/manifest.json'),'utf8');generateMobileCatalogs(input);assert.equal(fs.readFileSync(path.join(input,'mobile-v3/es/manifest.json'),'utf8'),stable);
 });
 test('reclassification preserves user IDs, timestamps and article URLs',()=>{
@@ -123,6 +123,6 @@ test('published v3 separates archives and Tales while v1/v2 and bookmark IDs sta
  function read(channel){const dir=path.join(input,channel,'jp'),m=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json')));return JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(dir,m.fileName))));}
  const v3=read('mobile-v3');assert.deepEqual(v3.data.map(r=>r.contentType),['scp','tale','archive','scp']);assert.deepEqual(v3.data.map(r=>r.itemId),rows.map(r=>r.itemId));
  assert.deepEqual(v3.data.filter(r=>r.pageType==='scp-series').map(r=>r.itemId),['scp-series-002']);
- for(const channel of ['mobile-v1','mobile-v2'])assert(read(channel).data.every(r=>r.pageType==='scp-series'));
+  for (const retired of ['mobile-v1','mobile-v2']) assert(!fs.existsSync(path.join(input, retired)));
  const stable=fs.readFileSync(path.join(input,'mobile-v3/jp/manifest.json'),'utf8');generateMobileCatalogs(input);assert.equal(fs.readFileSync(path.join(input,'mobile-v3/jp/manifest.json'),'utf8'),stable);
 });

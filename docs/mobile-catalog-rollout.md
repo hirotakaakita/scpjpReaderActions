@@ -1,3 +1,14 @@
+# 現行の配信構成（1.9.0以降）
+
+両環境とも node mobile-catalog.js で local-data/mobile-v3/ のみを生成する。
+研究ボードと追加文書は現行の related-documents/ を使用する。
+従来形式の scp-data.json と meta.json は取得失敗時のため維持する。
+GitHub Releases の reader-v1 と reader-index-v1 は現役の配信経路であり、廃止した mobile-v1、mobile-v2 とは別管理。
+
+以下は移行時の記録。旧チャネルの生成・保持手順は廃止済み。
+
+---
+
 # モバイルカタログ v1 の段階移行
 
 Stgでの配信・Android検証を完了し、本番への軽量版データ追加を承認済み。

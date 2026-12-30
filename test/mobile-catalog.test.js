@@ -47,7 +47,7 @@ test('schema v2 tags cannot be published after losing their display labels', () 
   }
 });
 
-test('mobile-v3 repairs retained ID-only tag labels and keeps legacy channels and reader keys stable', t => {
+test('mobile-v3 repairs retained ID-only tag labels and keeps reader keys stable', t => {
   const root=fs.mkdtempSync(path.join(os.tmpdir(),'mobile-tag-labels-'));
   t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
   const input=path.join(root,'local-data'), directory=path.join(input,'cn');
@@ -63,7 +63,7 @@ test('mobile-v3 repairs retained ID-only tag labels and keeps legacy channels an
   const current=read('mobile-v3');
   assert.deepEqual(current.tags,[{id,label:'人造物品'}]);
   for(const key of ['itemId','createdAt','lastUpdated'])assert.equal(current[key],source.data[0][key]);
-  for(const channel of ['mobile-v1','mobile-v2'])assert.deepEqual(read(channel).tags,[id]);
+  for (const retired of ['mobile-v1','mobile-v2']) assert(!fs.existsSync(path.join(input, retired)));
   assert.equal(fs.readFileSync(path.join(directory,'scp-data.json'),'utf8'),saved);
   const manifest=fs.readFileSync(path.join(input,'mobile-v3/cn/manifest.json'),'utf8');
   generateMobileCatalogs(input);
@@ -80,7 +80,7 @@ test('gzip manifest is deterministic, verifiable and leaves legacy files byte-id
   fs.writeFileSync(path.join(jp, 'scp-data.json'), legacy);
   fs.writeFileSync(path.join(jp, 'meta.json'), meta);
   generateMobileCatalogs(input);
-  const output = path.join(input, 'mobile-v1', 'jp');
+  const output = path.join(input, 'mobile-v3', 'jp');
   const manifest = fs.readFileSync(path.join(output, 'manifest.json'), 'utf8');
   const descriptor = JSON.parse(manifest);
   const compressed = fs.readFileSync(path.join(output, descriptor.fileName));
@@ -88,7 +88,9 @@ test('gzip manifest is deterministic, verifiable and leaves legacy files byte-id
   assert.equal(compressed.length, descriptor.bytes);
   assert.equal(json.length, descriptor.decodedBytes);
   assert.equal(crypto.createHash('sha256').update(compressed).digest('hex'), descriptor.sha256);
-  assert.deepEqual(JSON.parse(json), mobileCatalog(source, 'jp'));
+  const expected = mobileCatalog(source, 'jp');
+  for (const row of expected.data) row.translatedLanguages.sort();
+  assert.deepEqual(JSON.parse(json), expected);
   assert.ok(json.toString('utf8').includes(source.data[0].titleJP));
   generateMobileCatalogs(input);
   assert.equal(fs.readFileSync(path.join(output, 'manifest.json'), 'utf8'), manifest);
@@ -155,15 +157,7 @@ test('additional documents join the ordinary data array by language with a new d
   const extra = { schemaVersion: 1, timestamp: '2026-11-05T00:00:00Z', totalCount: 2,
     data: [document, { ...document, language: 'en', itemId: 'document-en--incident-log', url: 'https://scp-wiki.wikidot.com/incident-log' }] };
   fs.writeFileSync(path.join(input, 'related-documents/catalog.json'), JSON.stringify(extra));
-  fs.mkdirSync(path.join(input,'related-documents-v2'));
-  const oldDocument={...document,itemId:'document-jp--legacy-saved',url:'https://scp-jp.wikidot.com/legacy-saved'};
-  fs.writeFileSync(path.join(input,'related-documents-v2/catalog.json.gz'),zlib.gzipSync(JSON.stringify({...extra,totalCount:1,data:[oldDocument]})));
   generateMobileCatalogs(input);
-  const v2dir=path.join(input,'mobile-v2/jp');
-  const v2pointer=fs.readFileSync(path.join(v2dir,'manifest.json'));
-  const v2manifest=JSON.parse(v2pointer);
-  const v2data=JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(v2dir,v2manifest.fileName))));
-  assert.deepEqual(v2data.data.map(r=>r.itemId),[source.data[0].itemId,oldDocument.itemId]);
   const output = path.join(input, 'mobile-v3/jp');
   const manifest = JSON.parse(fs.readFileSync(path.join(output, 'manifest.json')));
   const result = JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(output, manifest.fileName))));
@@ -177,22 +171,11 @@ test('additional documents join the ordinary data array by language with a new d
   assert.deepEqual(result.data[1].translatedLanguages,['jp']);
   assert.deepEqual(result.data[1].tags, [{ id: 'experiment', label: 'experiment' }]);
   assert.equal(JSON.parse(fs.readFileSync(path.join(input, 'jp/scp-data.json'))).totalCount, 1);
-  const oldOutput = path.join(input, 'mobile-v1/jp');
-  const oldManifest = JSON.parse(fs.readFileSync(path.join(oldOutput, 'manifest.json')));
-  const oldPayload = fs.readFileSync(path.join(oldOutput, oldManifest.fileName));
-  assert.equal(oldManifest.timestamp, source.timestamp);
-  assert.equal(oldManifest.totalCount, source.totalCount);
-  assert.deepEqual(JSON.parse(zlib.gunzipSync(oldPayload)), mobileCatalog(source, 'jp'));
-  // Additional-only updates must leave the released channel byte-identical.
-  const oldPointer = fs.readFileSync(path.join(oldOutput, 'manifest.json'));
   extra.timestamp = '2026-11-06T00:00:00Z';
   extra.data[0].title = 'Updated log';
   fs.writeFileSync(path.join(input, 'related-documents/catalog.json'), JSON.stringify(extra));
   generateMobileCatalogs(input);
-  assert.deepEqual(fs.readFileSync(path.join(oldOutput, 'manifest.json')), oldPointer);
-  assert.deepEqual(fs.readFileSync(path.join(oldOutput, oldManifest.fileName)), oldPayload);
   const updated = JSON.parse(fs.readFileSync(path.join(output, 'manifest.json')));
-  assert.deepEqual(fs.readFileSync(path.join(v2dir,'manifest.json')),v2pointer);
   assert.notEqual(updated.fileName, manifest.fileName);
   assert.equal(updated.timestamp, extra.timestamp);
 });
