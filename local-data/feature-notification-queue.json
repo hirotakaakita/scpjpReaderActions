@@ -110,13 +110,8 @@
       ]
     },
     "th": {
-      "lastSentWindow": "2026-11-18",
-      "items": [
-        {
-          "itemId": "weekly-008",
-          "titleJP": "มีสติปัญญา × เป็นปรปักษ์"
-        }
-      ]
+      "lastSentWindow": "2026-12-30",
+      "items": []
     },
     "ua": {
       "lastSentWindow": "2026-12-23",
@@ -199,5 +194,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-24T22:08:49.014Z"
+  "updatedAt": "2026-12-30T12:44:54.518Z"
 }
