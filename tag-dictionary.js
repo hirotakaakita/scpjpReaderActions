@@ -75,7 +75,13 @@ function restoreTagLabels(values, branch, dictionary, index = indexDictionary(di
   return values.map(value => {
     const id = typeof value === 'string' ? value : value?.id;
     if (typeof id !== 'string') return value;
+    const translated = dictionary.tags[index.get(id)]?.labels[locale];
     const embedded = typeof value === 'object' ? value.label : null;
+    // A previous raw alias is a fallback, not an editorial override.
+    if (translated && (!embedded || embedded === id || dictionary.tags[index.get(id)].aliases.includes(embedded))
+        && (!storedLabels?.[id] || storedLabels[id] === id || dictionary.tags[index.get(id)].aliases.includes(storedLabels[id]))) {
+      return { ...(typeof value === 'object' ? value : {}), id, label: translated };
+    }
     if (typeof embedded === 'string' && embedded.trim() &&
         !(embedded === id && /^tag-[a-f0-9]{24}$/.test(id))) return value;
     const entry = dictionary.tags[index.get(id)];

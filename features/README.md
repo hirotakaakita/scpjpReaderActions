@@ -24,3 +24,11 @@ node --test test/weekly-features.test.js test/notifications.test.js test/notific
 ```
 
 The generation report gives actual language edition and distinct article counts. Languages with fewer eligible themes intentionally have fewer than 104 editions.
+
+## Translation maintenance
+
+Run `node prepare-tag-dictionary.js` after index merges and before generating catalogs. Add confirmed translations to `tag-localizations.json` using an existing ID or alias. Existing dictionary translations take priority. Never infer a shared article or a shared tag ID from matching display text.
+
+For non-Japanese weekly titles use `features/theme-titles.json` indexed by locale and theme ID. Reviewed editions take priority. The refresh step retries themes that did not previously have five matching articles. Editing planned features does not send notifications.
+
+Run `node tool/audit-translations.js` from the repository root. The crawler uploads `partial-data/translation-review.json` with missing tag languages ranked by usage, branch counts and unresolved identity evidence. A pending translation is not evidence of a missing article. Preserve official proper names and flag uncertain translations.

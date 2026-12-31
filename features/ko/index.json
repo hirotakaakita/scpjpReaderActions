@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "인간형",
+      "title": "인간과 닮은 것들",
       "introduction": "「인간형」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
       "articles": [
         {
@@ -92,7 +92,7 @@
       "id": "weekly-002",
       "themeId": "spatial",
       "publishedAt": "2026-11-18T10:00:00.000Z",
-      "title": "공간",
+      "title": "지도에 담을 수 없는 공간",
       "introduction": "「공간」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
       "coverImage": "features/images/spatial-v1.png",
       "articles": [
@@ -182,7 +182,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "물품",
+      "title": "평범한 물건의 낯선 규칙",
       "introduction": "「물품」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -272,7 +272,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "지성 × 생물",
+      "title": "생명이 생각할 때",
       "introduction": "「지성 × 생물」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -370,7 +370,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "지성",
+      "title": "스스로 생각하는 것들",
       "introduction": "「지성」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [
@@ -460,7 +460,7 @@
       "id": "weekly-006",
       "themeId": "mind_affecting-biological",
       "publishedAt": "2026-12-16T10:00:00.000Z",
-      "title": "정신 영향 × 생물",
+      "title": "정신을 바꾸는 생명체",
       "introduction": "「정신 영향 × 생물」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
       "coverImage": "features/images/weekly-006-v1.png",
       "articles": [
@@ -558,7 +558,7 @@
       "id": "weekly-007",
       "themeId": "humanoid-mind_affecting",
       "publishedAt": "2026-12-23T10:00:00.000Z",
-      "title": "인간형 × 정신 영향",
+      "title": "머릿속에 스며든 익숙한 얼굴",
       "introduction": "「인간형 × 정신 영향」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
       "coverImage": "features/images/weekly-007-v1.png",
       "articles": [
@@ -656,7 +656,7 @@
       "id": "weekly-008",
       "themeId": "sentient-hostile",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "title": "지성 × 적대적",
+      "title": "적에게도 계획이 있다",
       "introduction": "「지성 × 적대적」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
       "coverImage": "features/images/weekly-008-v1.png",
       "articles": [

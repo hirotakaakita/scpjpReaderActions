@@ -1,0 +1,272 @@
+{
+  "en": {
+    "humanoid": "Almost human",
+    "spatial": "Rooms that defy the map",
+    "artifact": "Ordinary objects, strange rules",
+    "sentient-biological": "When living things think",
+    "sentient": "A mind of its own",
+    "mind_affecting-biological": "When biology changes your mind",
+    "humanoid-mind_affecting": "A familiar face inside your head",
+    "sentient-hostile": "The enemy has a plan"
+  },
+  "fr": {
+    "humanoid": "Presque humains",
+    "spatial": "Des lieux qui déjouent les cartes",
+    "artifact": "Objets ordinaires, règles étranges",
+    "sentient-biological": "Quand le vivant pense",
+    "sentient": "Une volonté propre",
+    "mind_affecting-biological": "Quand le vivant trouble nos pensées",
+    "humanoid-mind_affecting": "Un visage familier dans nos pensées",
+    "sentient-hostile": "L’ennemi a un plan"
+  },
+  "de": {
+    "humanoid": "Fast menschlich",
+    "spatial": "Orte, die auf keine Karte passen",
+    "artifact": "Alltagsdinge mit eigenen Regeln",
+    "sentient-biological": "Wenn das Leben denkt",
+    "sentient": "Ein eigener Wille",
+    "mind_affecting-biological": "Wenn das Leben Gedanken verändert",
+    "humanoid-mind_affecting": "Ein vertrautes Gesicht im Kopf",
+    "sentient-hostile": "Der Feind hat einen Plan"
+  },
+  "es": {
+    "humanoid": "Casi humanos",
+    "spatial": "Lugares que desafían los mapas",
+    "artifact": "Objetos comunes, reglas extrañas",
+    "sentient-biological": "Cuando la vida piensa",
+    "sentient": "Una mente propia",
+    "mind_affecting-biological": "Cuando la vida altera la mente",
+    "humanoid-mind_affecting": "Un rostro familiar en tu mente",
+    "sentient-hostile": "El enemigo tiene un plan"
+  },
+  "it": {
+    "humanoid": "Quasi umani",
+    "spatial": "Luoghi che sfidano le mappe",
+    "artifact": "Oggetti comuni, regole insolite",
+    "sentient-biological": "Quando la vita pensa",
+    "sentient": "Una volontà propria",
+    "mind_affecting-biological": "Quando la vita altera la mente",
+    "humanoid-mind_affecting": "Un volto familiare nella mente",
+    "sentient-hostile": "Il nemico ha un piano"
+  },
+  "ko": {
+    "humanoid": "인간과 닮은 것들",
+    "spatial": "지도에 담을 수 없는 공간",
+    "artifact": "평범한 물건의 낯선 규칙",
+    "sentient-biological": "생명이 생각할 때",
+    "sentient": "스스로 생각하는 것들",
+    "mind_affecting-biological": "정신을 바꾸는 생명체",
+    "humanoid-mind_affecting": "머릿속에 스며든 익숙한 얼굴",
+    "sentient-hostile": "적에게도 계획이 있다"
+  },
+  "zh": {
+    "humanoid": "似人非人",
+    "spatial": "地图画不出的空间",
+    "artifact": "日常物件的奇怪规则",
+    "sentient-biological": "当生命开始思考",
+    "sentient": "它有自己的想法",
+    "mind_affecting-biological": "改变心智的生物",
+    "humanoid-mind_affecting": "脑海中熟悉的面孔",
+    "sentient-hostile": "敌人也有计划"
+  },
+  "zh-Hant": {
+    "humanoid": "似人非人",
+    "spatial": "地圖畫不出的空間",
+    "artifact": "日常物品的奇怪規則",
+    "sentient-biological": "當生命開始思考",
+    "sentient": "它有自己的想法",
+    "mind_affecting-biological": "改變心智的生物",
+    "humanoid-mind_affecting": "腦海中熟悉的面孔",
+    "sentient-hostile": "敵人也有計畫"
+  },
+  "ru": {
+    "humanoid": "Почти люди",
+    "spatial": "Места, которых нет на картах",
+    "artifact": "Обычные вещи с необычными правилами",
+    "sentient-biological": "Когда живое мыслит",
+    "sentient": "Собственная воля",
+    "mind_affecting-biological": "Как живое меняет сознание",
+    "humanoid-mind_affecting": "Знакомое лицо в твоих мыслях",
+    "sentient-hostile": "У врага есть план"
+  },
+  "uk": {
+    "humanoid": "Майже люди",
+    "spatial": "Місця, яких немає на картах",
+    "artifact": "Звичайні речі з дивними правилами",
+    "sentient-biological": "Коли живе мислить",
+    "sentient": "Власна воля",
+    "mind_affecting-biological": "Як живе змінює свідомість",
+    "humanoid-mind_affecting": "Знайоме обличчя у твоїх думках",
+    "sentient-hostile": "У ворога є план"
+  },
+  "pt": {
+    "humanoid": "Quase humanos",
+    "spatial": "Lugares que desafiam os mapas",
+    "artifact": "Objetos comuns, regras estranhas",
+    "sentient-biological": "Quando a vida pensa",
+    "sentient": "Vontade própria",
+    "mind_affecting-biological": "Quando a vida altera a mente",
+    "humanoid-mind_affecting": "Um rosto familiar na sua mente",
+    "sentient-hostile": "O inimigo tem um plano"
+  },
+  "pl": {
+    "humanoid": "Niemal ludzie",
+    "spatial": "Miejsca, których nie ma na mapach",
+    "artifact": "Zwykłe przedmioty, dziwne zasady",
+    "sentient-biological": "Gdy życie myśli",
+    "sentient": "Własna wola",
+    "mind_affecting-biological": "Jak życie zmienia umysł",
+    "humanoid-mind_affecting": "Znajoma twarz w twoich myślach",
+    "sentient-hostile": "Wróg ma plan"
+  },
+  "cs": {
+    "humanoid": "Téměř lidé",
+    "spatial": "Místa, která se nevejdou na mapu",
+    "artifact": "Běžné předměty, zvláštní pravidla",
+    "sentient-biological": "Když život myslí",
+    "sentient": "Vlastní vůle",
+    "mind_affecting-biological": "Když život mění mysl",
+    "humanoid-mind_affecting": "Známá tvář v tvé mysli",
+    "sentient-hostile": "Nepřítel má plán"
+  },
+  "vi": {
+    "humanoid": "Gần giống con người",
+    "spatial": "Những nơi thách thức bản đồ",
+    "artifact": "Vật dụng quen thuộc, quy tắc kỳ lạ",
+    "sentient-biological": "Khi sự sống biết suy nghĩ",
+    "sentient": "Ý chí riêng",
+    "mind_affecting-biological": "Khi sinh vật thay đổi tâm trí",
+    "humanoid-mind_affecting": "Gương mặt quen thuộc trong tâm trí",
+    "sentient-hostile": "Kẻ thù cũng có kế hoạch"
+  },
+  "th": {
+    "humanoid": "เกือบเป็นมนุษย์",
+    "spatial": "สถานที่ที่แผนที่บอกไม่ได้",
+    "artifact": "ของธรรมดากับกฎประหลาด",
+    "sentient-biological": "เมื่อสิ่งมีชีวิตเริ่มคิด",
+    "sentient": "เจตจำนงของตนเอง",
+    "mind_affecting-biological": "สิ่งมีชีวิตที่เปลี่ยนจิตใจ",
+    "humanoid-mind_affecting": "ใบหน้าคุ้นเคยในห้วงความคิด",
+    "sentient-hostile": "ศัตรูก็มีแผน"
+  },
+  "ar": {
+    "humanoid": "يشبهون البشر",
+    "spatial": "أماكن تتحدى الخرائط",
+    "artifact": "أشياء عادية بقواعد غريبة",
+    "sentient-biological": "حين تفكر الكائنات الحية",
+    "sentient": "إرادة مستقلة",
+    "mind_affecting-biological": "كائنات تغيّر عقولنا",
+    "humanoid-mind_affecting": "وجه مألوف في ذهنك",
+    "sentient-hostile": "للعدو خطة"
+  },
+  "cy": {
+    "humanoid": "Bron yn ddynol",
+    "spatial": "Mannau sy’n herio mapiau",
+    "artifact": "Pethau cyffredin, rheolau rhyfedd",
+    "sentient-biological": "Pan fydd bywyd yn meddwl",
+    "sentient": "Ewyllys ei hun",
+    "mind_affecting-biological": "Pan fydd bywyd yn newid y meddwl",
+    "humanoid-mind_affecting": "Wyneb cyfarwydd yn dy feddwl",
+    "sentient-hostile": "Mae gan y gelyn gynllun"
+  },
+  "da": {
+    "humanoid": "Næsten mennesker",
+    "spatial": "Steder, der trodser kortet",
+    "artifact": "Almindelige ting med sære regler",
+    "sentient-biological": "Når livet tænker",
+    "sentient": "En egen vilje",
+    "mind_affecting-biological": "Når livet påvirker sindet",
+    "humanoid-mind_affecting": "Et kendt ansigt i dine tanker",
+    "sentient-hostile": "Fjenden har en plan"
+  },
+  "el": {
+    "humanoid": "Σχεδόν άνθρωποι",
+    "spatial": "Τόποι που αψηφούν τους χάρτες",
+    "artifact": "Καθημερινά αντικείμενα με παράξενους κανόνες",
+    "sentient-biological": "Όταν η ζωή σκέφτεται",
+    "sentient": "Δική τους βούληση",
+    "mind_affecting-biological": "Όταν η ζωή αλλάζει τον νου",
+    "humanoid-mind_affecting": "Ένα γνώριμο πρόσωπο στο μυαλό σου",
+    "sentient-hostile": "Ο εχθρός έχει σχέδιο"
+  },
+  "hr": {
+    "humanoid": "Gotovo ljudi",
+    "spatial": "Mjesta koja prkose kartama",
+    "artifact": "Obični predmeti, neobična pravila",
+    "sentient-biological": "Kad život misli",
+    "sentient": "Vlastita volja",
+    "mind_affecting-biological": "Kad život mijenja um",
+    "humanoid-mind_affecting": "Poznato lice u tvojim mislima",
+    "sentient-hostile": "Neprijatelj ima plan"
+  },
+  "hu": {
+    "humanoid": "Majdnem emberek",
+    "spatial": "Helyek, amelyek dacolnak a térképpel",
+    "artifact": "Hétköznapi tárgyak, furcsa szabályok",
+    "sentient-biological": "Amikor az élet gondolkodik",
+    "sentient": "Önálló akarat",
+    "mind_affecting-biological": "Amikor az élet megváltoztatja az elmét",
+    "humanoid-mind_affecting": "Ismerős arc a gondolataidban",
+    "sentient-hostile": "Az ellenségnek is van terve"
+  },
+  "nl": {
+    "humanoid": "Bijna menselijk",
+    "spatial": "Plekken die niet op de kaart passen",
+    "artifact": "Gewone voorwerpen, vreemde regels",
+    "sentient-biological": "Als het leven denkt",
+    "sentient": "Een eigen wil",
+    "mind_affecting-biological": "Als het leven je geest verandert",
+    "humanoid-mind_affecting": "Een bekend gezicht in je gedachten",
+    "sentient-hostile": "De vijand heeft een plan"
+  },
+  "nb": {
+    "humanoid": "Nesten mennesker",
+    "spatial": "Steder som trosser kartet",
+    "artifact": "Vanlige ting med uvanlige regler",
+    "sentient-biological": "Når livet tenker",
+    "sentient": "En egen vilje",
+    "mind_affecting-biological": "Når livet påvirker sinnet",
+    "humanoid-mind_affecting": "Et kjent ansikt i tankene dine",
+    "sentient-hostile": "Fienden har en plan"
+  },
+  "ro": {
+    "humanoid": "Aproape oameni",
+    "spatial": "Locuri care sfidează hărțile",
+    "artifact": "Obiecte obișnuite, reguli ciudate",
+    "sentient-biological": "Când viața gândește",
+    "sentient": "O voință proprie",
+    "mind_affecting-biological": "Când viața schimbă mintea",
+    "humanoid-mind_affecting": "Un chip cunoscut în gândurile tale",
+    "sentient-hostile": "Inamicul are un plan"
+  },
+  "sl": {
+    "humanoid": "Skoraj ljudje",
+    "spatial": "Kraji, ki kljubujejo zemljevidom",
+    "artifact": "Običajni predmeti, nenavadna pravila",
+    "sentient-biological": "Ko življenje razmišlja",
+    "sentient": "Lastna volja",
+    "mind_affecting-biological": "Ko življenje spreminja um",
+    "humanoid-mind_affecting": "Znan obraz v tvojih mislih",
+    "sentient-hostile": "Sovražnik ima načrt"
+  },
+  "sv": {
+    "humanoid": "Nästan människor",
+    "spatial": "Platser som trotsar kartan",
+    "artifact": "Vanliga saker med märkliga regler",
+    "sentient-biological": "När livet tänker",
+    "sentient": "En egen vilja",
+    "mind_affecting-biological": "När livet påverkar sinnet",
+    "humanoid-mind_affecting": "Ett bekant ansikte i dina tankar",
+    "sentient-hostile": "Fienden har en plan"
+  },
+  "tr": {
+    "humanoid": "Neredeyse insan",
+    "spatial": "Haritalara sığmayan yerler",
+    "artifact": "Sıradan nesneler, tuhaf kurallar",
+    "sentient-biological": "Yaşam düşündüğünde",
+    "sentient": "Kendi iradesiyle",
+    "mind_affecting-biological": "Zihni değiştiren canlılar",
+    "humanoid-mind_affecting": "Zihnindeki tanıdık yüz",
+    "sentient-hostile": "Düşmanın bir planı var"
+  }
+}

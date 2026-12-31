@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "รูปร่างมนุษย์",
+      "title": "เกือบเป็นมนุษย์",
       "introduction": "สำรวจหัวข้อ รูปร่างมนุษย์ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "articles": [
         {
@@ -92,7 +92,7 @@
       "id": "weekly-002",
       "themeId": "spatial",
       "publishedAt": "2026-11-18T10:00:00.000Z",
-      "title": "มิติและพื้นที่",
+      "title": "สถานที่ที่แผนที่บอกไม่ได้",
       "introduction": "สำรวจหัวข้อ มิติและพื้นที่ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/spatial-v1.png",
       "articles": [
@@ -182,7 +182,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "วัตถุ",
+      "title": "ของธรรมดากับกฎประหลาด",
       "introduction": "สำรวจหัวข้อ วัตถุ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -272,7 +272,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "มีสติปัญญา × ชีวภาพ",
+      "title": "เมื่อสิ่งมีชีวิตเริ่มคิด",
       "introduction": "สำรวจหัวข้อ มีสติปัญญา × ชีวภาพ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -370,7 +370,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "มีสติปัญญา",
+      "title": "เจตจำนงของตนเอง",
       "introduction": "สำรวจหัวข้อ มีสติปัญญา และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [
@@ -460,7 +460,7 @@
       "id": "weekly-006",
       "themeId": "mind_affecting-biological",
       "publishedAt": "2026-12-16T10:00:00.000Z",
-      "title": "ส่งผลต่อจิตใจ × ชีวภาพ",
+      "title": "สิ่งมีชีวิตที่เปลี่ยนจิตใจ",
       "introduction": "สำรวจหัวข้อ ส่งผลต่อจิตใจ × ชีวภาพ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/weekly-006-v1.png",
       "articles": [
@@ -558,7 +558,7 @@
       "id": "weekly-007",
       "themeId": "humanoid-mind_affecting",
       "publishedAt": "2026-12-23T10:00:00.000Z",
-      "title": "รูปร่างมนุษย์ × ส่งผลต่อจิตใจ",
+      "title": "ใบหน้าคุ้นเคยในห้วงความคิด",
       "introduction": "สำรวจหัวข้อ รูปร่างมนุษย์ × ส่งผลต่อจิตใจ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/weekly-007-v1.png",
       "articles": [
@@ -656,7 +656,7 @@
       "id": "weekly-008",
       "themeId": "sentient-hostile",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "title": "มีสติปัญญา × เป็นปรปักษ์",
+      "title": "ศัตรูก็มีแผน",
       "introduction": "สำรวจหัวข้อ มีสติปัญญา × เป็นปรปักษ์ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/weekly-008-v1.png",
       "articles": [

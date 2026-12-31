@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "Človeku podobni",
+      "title": "Skoraj ljudje",
       "introduction": "Raziščite temo »Človeku podobni« in primerjajte podobnosti ter razlike med temi anomalijami.",
       "articles": [
         {
@@ -92,7 +92,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "Predmeti",
+      "title": "Običajni predmeti, nenavadna pravila",
       "introduction": "Raziščite temo »Predmeti« in primerjajte podobnosti ter razlike med temi anomalijami.",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -170,7 +170,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "Inteligenca × Biologija",
+      "title": "Ko življenje razmišlja",
       "introduction": "Raziščite temo »Inteligenca × Biologija« in primerjajte podobnosti ter razlike med temi anomalijami.",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -255,7 +255,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "Inteligenca",
+      "title": "Lastna volja",
       "introduction": "Raziščite temo »Inteligenca« in primerjajte podobnosti ter razlike med temi anomalijami.",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [

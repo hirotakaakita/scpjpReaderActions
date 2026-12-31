@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "بشري الشكل",
+      "title": "يشبهون البشر",
       "introduction": "استكشف موضوع «بشري الشكل» وقارن أوجه التشابه والاختلاف بين هذه الظواهر الشاذة.",
       "coverImage": "features/images/humanoid-v1.png",
       "articles": [
@@ -95,7 +95,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "ذكي",
+      "title": "إرادة مستقلة",
       "introduction": "استكشف موضوع «ذكي» وقارن أوجه التشابه والاختلاف بين هذه الظواهر الشاذة.",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [

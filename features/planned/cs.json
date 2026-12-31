@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "Humanoidní",
+      "title": "Téměř lidé",
       "introduction": "Prozkoumejte téma „Humanoidní“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
       "coverImage": "features/images/humanoid-v1.png",
       "articles": [
@@ -100,7 +100,7 @@
       "id": "weekly-002",
       "themeId": "spatial",
       "publishedAt": "2026-11-18T10:00:00.000Z",
-      "title": "Prostorové",
+      "title": "Místa, která se nevejdou na mapu",
       "introduction": "Prozkoumejte téma „Prostorové“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
       "coverImage": "features/images/spatial-v1.png",
       "articles": [
@@ -190,7 +190,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "Artefakt",
+      "title": "Běžné předměty, zvláštní pravidla",
       "introduction": "Prozkoumejte téma „Artefakt“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -280,7 +280,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "Vědomé × Biologické",
+      "title": "Když život myslí",
       "introduction": "Prozkoumejte téma „Vědomé × Biologické“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -378,7 +378,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "Vědomé",
+      "title": "Vlastní vůle",
       "introduction": "Prozkoumejte téma „Vědomé“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [
@@ -468,7 +468,7 @@
       "id": "weekly-006",
       "themeId": "mind_affecting-biological",
       "publishedAt": "2026-12-16T10:00:00.000Z",
-      "title": "Ovlivnění mysli × Biologické",
+      "title": "Když život mění mysl",
       "introduction": "Prozkoumejte téma „Ovlivnění mysli × Biologické“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
       "coverImage": "features/images/weekly-006-v1.png",
       "articles": [
@@ -566,7 +566,7 @@
       "id": "weekly-007",
       "themeId": "humanoid-mind_affecting",
       "publishedAt": "2026-12-23T10:00:00.000Z",
-      "title": "Humanoidní × Ovlivnění mysli",
+      "title": "Známá tvář v tvé mysli",
       "introduction": "Prozkoumejte téma „Humanoidní × Ovlivnění mysli“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
       "coverImage": "features/images/weekly-007-v1.png",
       "articles": [
@@ -664,7 +664,7 @@
       "id": "weekly-008",
       "themeId": "sentient-hostile",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "title": "Vědomé × Nepřátelské",
+      "title": "Nepřítel má plán",
       "introduction": "Prozkoumejte téma „Vědomé × Nepřátelské“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
       "coverImage": "features/images/weekly-008-v1.png",
       "articles": [

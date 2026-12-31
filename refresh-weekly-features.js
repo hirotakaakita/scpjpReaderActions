@@ -1,7 +1,7 @@
 'use strict';
 // Reconcile planned editions after catalog refresh; never publish or notify.
 const fs=require('node:fs'),path=require('node:path');
-const {loadCatalogs,matches,rankCandidates,featureArticle}=require('./generate-weekly-features');
+const {buildEdition,localizedFeatureTitle,loadCatalogs,matches,rankCandidates,featureArticle}=require('./generate-weekly-features');
 
 function reconcile(catalog,rows,weeks,editorials=new Map()) {
  const source=new Map(rows.map(row=>[row.itemId,row])),themes=new Map(weeks.map(t=>[t.id,t]));
@@ -72,6 +72,29 @@ function refresh({root=__dirname,catalogs}={}) {
    if(fs.existsSync(editorial))editorials.set(feature.id,JSON.parse(fs.readFileSync(editorial)));
   }
   const result=reconcile(catalog,rows,weeks,editorials);
+  // Initial plans omit themes below the five-article minimum. Recheck
+  // those omissions when later translations make a complete edition possible.
+  const existing=new Set([...catalog.features,...(catalog.deferredFeatures||[])].map(f=>f.id));
+  const used=new Map();
+  for(const f of result.catalog.features) for(const article of f.articles)
+    used.set(article.itemId,(used.get(article.itemId)||0)+1);
+  for(const theme of weeks) {
+    if(existing.has(theme.id) || fs.existsSync(path.join(folder,'editorial',language,theme.id+'.json'))) continue;
+    const edition=buildEdition(language,theme,rows,used,require('./features/theme-editorial-ja.json'));
+    if(!edition) continue;
+    if(!fs.existsSync(path.join(root,edition.coverImage))) throw Error('Missing cover '+edition.coverImage);
+    result.catalog.features.push(edition);
+    result.changes.push({featureId:theme.id,newlyEligible:true});
+  }
+  result.catalog.features.sort((a,b)=>Date.parse(a.publishedAt)-Date.parse(b.publishedAt));
+  for (const feature of result.catalog.features) {
+    if(editorials.has(feature.id)) continue;
+    const title=localizedFeatureTitle(language,feature.themeId,feature.title);
+    if(title!==feature.title) {
+      feature.title=title;
+      result.changes.push({featureId:feature.id,localizedTitle:true});
+    }
+  }
   if(result.changes.length){updates.push({file,catalog:result.catalog});report[language]=result.changes;}
  }
  // Validate every editorial selection before writing any changed language.

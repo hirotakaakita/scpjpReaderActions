@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "Humanoid",
+      "title": "Almost human",
       "introduction": "Explore Humanoid: compare what these SCPs have in common and how their anomalies differ.",
       "coverImage": "features/images/humanoid-v1.png",
       "articles": [
@@ -100,7 +100,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "Artifact",
+      "title": "Ordinary objects, strange rules",
       "introduction": "Explore Artifact: compare what these SCPs have in common and how their anomalies differ.",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -167,7 +167,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "Sentient × Biological",
+      "title": "When living things think",
       "introduction": "Explore Sentient × Biological: compare what these SCPs have in common and how their anomalies differ.",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -251,7 +251,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "Sentient",
+      "title": "A mind of its own",
       "introduction": "Explore Sentient: compare what these SCPs have in common and how their anomalies differ.",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [
@@ -341,7 +341,7 @@
       "id": "weekly-006",
       "themeId": "mind_affecting-biological",
       "publishedAt": "2026-12-16T10:00:00.000Z",
-      "title": "Mind-affecting × Biological",
+      "title": "When biology changes your mind",
       "introduction": "Explore Mind-affecting × Biological: compare what these SCPs have in common and how their anomalies differ.",
       "coverImage": "features/images/weekly-006-v1.png",
       "articles": [

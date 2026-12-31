@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "Humanoïde",
+      "title": "Presque humains",
       "introduction": "Explorez le thème « Humanoïde » et comparez les points communs et les différences de ces anomalies.",
       "coverImage": "features/images/humanoid-v1.png",
       "articles": [
@@ -100,7 +100,7 @@
       "id": "weekly-002",
       "themeId": "spatial",
       "publishedAt": "2026-11-18T10:00:00.000Z",
-      "title": "Spatial",
+      "title": "Des lieux qui déjouent les cartes",
       "introduction": "Explorez le thème « Spatial » et comparez les points communs et les différences de ces anomalies.",
       "coverImage": "features/images/spatial-v1.png",
       "articles": [
@@ -190,7 +190,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "Artefact",
+      "title": "Objets ordinaires, règles étranges",
       "introduction": "Explorez le thème « Artefact » et comparez les points communs et les différences de ces anomalies.",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -280,7 +280,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "Intelligent × Biologique",
+      "title": "Quand le vivant pense",
       "introduction": "Explorez le thème « Intelligent × Biologique » et comparez les points communs et les différences de ces anomalies.",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -378,7 +378,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "Intelligent",
+      "title": "Une volonté propre",
       "introduction": "Explorez le thème « Intelligent » et comparez les points communs et les différences de ces anomalies.",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [
@@ -468,7 +468,7 @@
       "id": "weekly-006",
       "themeId": "mind_affecting-biological",
       "publishedAt": "2026-12-16T10:00:00.000Z",
-      "title": "Influence mentale × Biologique",
+      "title": "Quand le vivant trouble nos pensées",
       "introduction": "Explorez le thème « Influence mentale × Biologique » et comparez les points communs et les différences de ces anomalies.",
       "coverImage": "features/images/weekly-006-v1.png",
       "articles": [
@@ -566,7 +566,7 @@
       "id": "weekly-007",
       "themeId": "humanoid-mind_affecting",
       "publishedAt": "2026-12-23T10:00:00.000Z",
-      "title": "Humanoïde × Influence mentale",
+      "title": "Un visage familier dans nos pensées",
       "introduction": "Explorez le thème « Humanoïde × Influence mentale » et comparez les points communs et les différences de ces anomalies.",
       "coverImage": "features/images/weekly-007-v1.png",
       "articles": [
@@ -664,7 +664,7 @@
       "id": "weekly-008",
       "themeId": "sentient-hostile",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "title": "Intelligent × Hostile",
+      "title": "L’ennemi a un plan",
       "introduction": "Explorez le thème « Intelligent × Hostile » et comparez les points communs et les différences de ces anomalies.",
       "coverImage": "features/images/weekly-008-v1.png",
       "articles": [

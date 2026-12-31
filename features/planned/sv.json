@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "Människoliknande",
+      "title": "Nästan människor",
       "introduction": "Utforska temat Människoliknande och jämför likheter och skillnader mellan dessa anomalier.",
       "coverImage": "features/images/humanoid-v1.png",
       "articles": [
@@ -100,7 +100,7 @@
       "id": "weekly-002",
       "themeId": "spatial",
       "publishedAt": "2026-11-18T10:00:00.000Z",
-      "title": "Rum",
+      "title": "Platser som trotsar kartan",
       "introduction": "Utforska temat Rum och jämför likheter och skillnader mellan dessa anomalier.",
       "coverImage": "features/images/spatial-v1.png",
       "articles": [
@@ -159,7 +159,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "Föremål",
+      "title": "Vanliga saker med märkliga regler",
       "introduction": "Utforska temat Föremål och jämför likheter och skillnader mellan dessa anomalier.",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -249,7 +249,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "Intelligens × Biologi",
+      "title": "När livet tänker",
       "introduction": "Utforska temat Intelligens × Biologi och jämför likheter och skillnader mellan dessa anomalier.",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -347,7 +347,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "Intelligens",
+      "title": "En egen vilja",
       "introduction": "Utforska temat Intelligens och jämför likheter och skillnader mellan dessa anomalier.",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [
@@ -437,7 +437,7 @@
       "id": "weekly-006",
       "themeId": "mind_affecting-biological",
       "publishedAt": "2026-12-16T10:00:00.000Z",
-      "title": "Sinnespåverkan × Biologi",
+      "title": "När livet påverkar sinnet",
       "introduction": "Utforska temat Sinnespåverkan × Biologi och jämför likheter och skillnader mellan dessa anomalier.",
       "coverImage": "features/images/weekly-006-v1.png",
       "articles": [
@@ -512,7 +512,7 @@
       "id": "weekly-007",
       "themeId": "humanoid-mind_affecting",
       "publishedAt": "2026-12-23T10:00:00.000Z",
-      "title": "Människoliknande × Sinnespåverkan",
+      "title": "Ett bekant ansikte i dina tankar",
       "introduction": "Utforska temat Människoliknande × Sinnespåverkan och jämför likheter och skillnader mellan dessa anomalier.",
       "coverImage": "features/images/weekly-007-v1.png",
       "articles": [
@@ -576,7 +576,7 @@
       "id": "weekly-008",
       "themeId": "sentient-hostile",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "title": "Intelligens × Fientlighet",
+      "title": "Fienden har en plan",
       "introduction": "Utforska temat Intelligens × Fientlighet och jämför likheter och skillnader mellan dessa anomalier.",
       "coverImage": "features/images/weekly-008-v1.png",
       "articles": [

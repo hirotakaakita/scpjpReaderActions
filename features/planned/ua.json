@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "Гуманоїд",
+      "title": "Майже люди",
       "introduction": "Дослідіть тему «Гуманоїд» та порівняйте спільні риси й відмінності цих аномалій.",
       "coverImage": "features/images/humanoid-v1.png",
       "articles": [
@@ -100,7 +100,7 @@
       "id": "weekly-002",
       "themeId": "spatial",
       "publishedAt": "2026-11-18T10:00:00.000Z",
-      "title": "Просторове",
+      "title": "Місця, яких немає на картах",
       "introduction": "Дослідіть тему «Просторове» та порівняйте спільні риси й відмінності цих аномалій.",
       "coverImage": "features/images/spatial-v1.png",
       "articles": [
@@ -190,7 +190,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "Артефакт",
+      "title": "Звичайні речі з дивними правилами",
       "introduction": "Дослідіть тему «Артефакт» та порівняйте спільні риси й відмінності цих аномалій.",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -280,7 +280,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "Розумне × Біологічне",
+      "title": "Коли живе мислить",
       "introduction": "Дослідіть тему «Розумне × Біологічне» та порівняйте спільні риси й відмінності цих аномалій.",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -378,7 +378,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "Розумне",
+      "title": "Власна воля",
       "introduction": "Дослідіть тему «Розумне» та порівняйте спільні риси й відмінності цих аномалій.",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [
@@ -468,7 +468,7 @@
       "id": "weekly-006",
       "themeId": "mind_affecting-biological",
       "publishedAt": "2026-12-16T10:00:00.000Z",
-      "title": "Вплив на психіку × Біологічне",
+      "title": "Як живе змінює свідомість",
       "introduction": "Дослідіть тему «Вплив на психіку × Біологічне» та порівняйте спільні риси й відмінності цих аномалій.",
       "coverImage": "features/images/weekly-006-v1.png",
       "articles": [
@@ -566,7 +566,7 @@
       "id": "weekly-007",
       "themeId": "humanoid-mind_affecting",
       "publishedAt": "2026-12-23T10:00:00.000Z",
-      "title": "Гуманоїд × Вплив на психіку",
+      "title": "Знайоме обличчя у твоїх думках",
       "introduction": "Дослідіть тему «Гуманоїд × Вплив на психіку» та порівняйте спільні риси й відмінності цих аномалій.",
       "coverImage": "features/images/weekly-007-v1.png",
       "articles": [
@@ -664,7 +664,7 @@
       "id": "weekly-008",
       "themeId": "sentient-hostile",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "title": "Розумне × Вороже",
+      "title": "У ворога є план",
       "introduction": "Дослідіть тему «Розумне × Вороже» та порівняйте спільні риси й відмінності цих аномалій.",
       "coverImage": "features/images/weekly-008-v1.png",
       "articles": [

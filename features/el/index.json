@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "Ανθρωπόμορφα",
+      "title": "Σχεδόν άνθρωποι",
       "introduction": "Εξερευνήστε το θέμα «Ανθρωπόμορφα» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
       "articles": [
         {
@@ -92,7 +92,7 @@
       "id": "weekly-002",
       "themeId": "spatial",
       "publishedAt": "2026-11-18T10:00:00.000Z",
-      "title": "Χώρος",
+      "title": "Τόποι που αψηφούν τους χάρτες",
       "introduction": "Εξερευνήστε το θέμα «Χώρος» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
       "coverImage": "features/images/spatial-v1.png",
       "articles": [
@@ -182,7 +182,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "Αντικείμενα",
+      "title": "Καθημερινά αντικείμενα με παράξενους κανόνες",
       "introduction": "Εξερευνήστε το θέμα «Αντικείμενα» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -272,7 +272,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "Νοημοσύνη × Βιολογία",
+      "title": "Όταν η ζωή σκέφτεται",
       "introduction": "Εξερευνήστε το θέμα «Νοημοσύνη × Βιολογία» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -370,7 +370,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "Νοημοσύνη",
+      "title": "Δική τους βούληση",
       "introduction": "Εξερευνήστε το θέμα «Νοημοσύνη» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [
@@ -460,7 +460,7 @@
       "id": "weekly-006",
       "themeId": "mind_affecting-biological",
       "publishedAt": "2026-12-16T10:00:00.000Z",
-      "title": "Επίδραση στον νου × Βιολογία",
+      "title": "Όταν η ζωή αλλάζει τον νου",
       "introduction": "Εξερευνήστε το θέμα «Επίδραση στον νου × Βιολογία» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
       "coverImage": "features/images/weekly-006-v1.png",
       "articles": [
@@ -554,7 +554,7 @@
       "id": "weekly-007",
       "themeId": "humanoid-mind_affecting",
       "publishedAt": "2026-12-23T10:00:00.000Z",
-      "title": "Ανθρωπόμορφα × Επίδραση στον νου",
+      "title": "Ένα γνώριμο πρόσωπο στο μυαλό σου",
       "introduction": "Εξερευνήστε το θέμα «Ανθρωπόμορφα × Επίδραση στον νου» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
       "coverImage": "features/images/weekly-007-v1.png",
       "articles": [
@@ -646,7 +646,7 @@
       "id": "weekly-008",
       "themeId": "sentient-hostile",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "title": "Νοημοσύνη × Εχθρότητα",
+      "title": "Ο εχθρός έχει σχέδιο",
       "introduction": "Εξερευνήστε το θέμα «Νοημοσύνη × Εχθρότητα» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
       "coverImage": "features/images/weekly-008-v1.png",
       "articles": [

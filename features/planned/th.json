@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "รูปร่างมนุษย์",
+      "title": "เกือบเป็นมนุษย์",
       "introduction": "สำรวจหัวข้อ รูปร่างมนุษย์ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/humanoid-v1.png",
       "articles": [
@@ -100,7 +100,7 @@
       "id": "weekly-002",
       "themeId": "spatial",
       "publishedAt": "2026-11-18T10:00:00.000Z",
-      "title": "มิติและพื้นที่",
+      "title": "สถานที่ที่แผนที่บอกไม่ได้",
       "introduction": "สำรวจหัวข้อ มิติและพื้นที่ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/spatial-v1.png",
       "articles": [
@@ -190,7 +190,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "วัตถุ",
+      "title": "ของธรรมดากับกฎประหลาด",
       "introduction": "สำรวจหัวข้อ วัตถุ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -280,7 +280,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "มีสติปัญญา × ชีวภาพ",
+      "title": "เมื่อสิ่งมีชีวิตเริ่มคิด",
       "introduction": "สำรวจหัวข้อ มีสติปัญญา × ชีวภาพ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -378,7 +378,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "มีสติปัญญา",
+      "title": "เจตจำนงของตนเอง",
       "introduction": "สำรวจหัวข้อ มีสติปัญญา และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [
@@ -468,7 +468,7 @@
       "id": "weekly-006",
       "themeId": "mind_affecting-biological",
       "publishedAt": "2026-12-16T10:00:00.000Z",
-      "title": "ส่งผลต่อจิตใจ × ชีวภาพ",
+      "title": "สิ่งมีชีวิตที่เปลี่ยนจิตใจ",
       "introduction": "สำรวจหัวข้อ ส่งผลต่อจิตใจ × ชีวภาพ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/weekly-006-v1.png",
       "articles": [
@@ -566,7 +566,7 @@
       "id": "weekly-007",
       "themeId": "humanoid-mind_affecting",
       "publishedAt": "2026-12-23T10:00:00.000Z",
-      "title": "รูปร่างมนุษย์ × ส่งผลต่อจิตใจ",
+      "title": "ใบหน้าคุ้นเคยในห้วงความคิด",
       "introduction": "สำรวจหัวข้อ รูปร่างมนุษย์ × ส่งผลต่อจิตใจ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/weekly-007-v1.png",
       "articles": [
@@ -664,7 +664,7 @@
       "id": "weekly-008",
       "themeId": "sentient-hostile",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "title": "มีสติปัญญา × เป็นปรปักษ์",
+      "title": "ศัตรูก็มีแผน",
       "introduction": "สำรวจหัวข้อ มีสติปัญญา × เป็นปรปักษ์ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
       "coverImage": "features/images/weekly-008-v1.png",
       "articles": [
@@ -7028,6 +7028,69 @@
           "url": "http://scp-th.wikidot.com/scp-843",
           "sourceTags": [
             "plant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weekly-082",
+      "themeId": "sentient-spatial",
+      "publishedAt": "2028-05-31T10:00:00.000Z",
+      "title": "มีสติปัญญา × มิติและพื้นที่",
+      "introduction": "สำรวจหัวข้อ มีสติปัญญา × มิติและพื้นที่ และเปรียบเทียบความเหมือนและความแตกต่างของสิ่งผิดปกติเหล่านี้",
+      "coverImage": "features/images/weekly-082-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-864",
+          "title": "SCP-864",
+          "blurb": "SCP-864 เป็นอ่างล้างหน้า สูง 20 ซม.เมื่อใดที่ SCP-864 มีน้ำอยู่ในนั้นอย่างน้อย 20 มล.",
+          "url": "http://scp-th.wikidot.com/scp-864",
+          "imageUrl": "http://scp-wiki.wdfiles.com/local--files/scp-864/864-new.jpg",
+          "sourceTags": [
+            "sentient",
+            "spatial"
+          ]
+        },
+        {
+          "itemId": "scp-series-103",
+          "title": "ชายผู้ไม่เคยหิว",
+          "blurb": "ตัวอย่างเข้ารักษาตัวในโรงพยาบาลท้องถิ่นขนาดเล็กกลางเดือนเมษายน เวลาประมาณ 21.30 น.",
+          "url": "http://scp-th.wikidot.com/scp-103",
+          "imageUrl": "http://scp-wiki.wikidot.com/local--files/scp-103/tumblr_l3witc4WIQ1qzvz5ro1_500.jpg",
+          "sourceTags": [
+            "sentient",
+            "spatial"
+          ]
+        },
+        {
+          "itemId": "scp-series-3812",
+          "title": "เสียงที่เบื้องหลังผม",
+          "blurb": "SCP-3812 คือ ตัวตนที่มีความสามารถในการแปรผันความเป็นจริง เนื่องจากผลกระทบแฝงของ SCP-3812 ต่อความเป็นจริง การบรรยายถึง SC…",
+          "url": "http://scp-th.wikidot.com/scp-3812",
+          "imageUrl": "https://scp-wiki.wdfiles.com/local--files/scp-3812/RAE.jpg",
+          "sourceTags": [
+            "sentient",
+            "spatial"
+          ]
+        },
+        {
+          "itemId": "scp-series-413",
+          "title": "โรงจอดรถที่ไม่มีที่สิ้นสุด",
+          "blurb": "SCP-413 เป็นอาคารจอดรถสี่ชั้นตั้งอยู่ใน [ปกปิด] ภายในนั้น SCP-413 เป็นตัวแปรสภาพของสิ่งแวดล้อมในแบบไดนามิคที่มีการเปลี่ย…",
+          "url": "http://scp-th.wikidot.com/scp-413",
+          "sourceTags": [
+            "sentient",
+            "spatial"
+          ]
+        },
+        {
+          "itemId": "scp-series-1765",
+          "title": "เหล่าพี่น้องสาว",
+          "blurb": "SCP-1765 เป็นรหัสที่ใช้เรียกรวมกลุ่มของตัวตนแบบกึ่งคงอยู่จำนวนสามตัว ซึ่งปกติแล้วจะปรากฏตัวเป็นเงาสีขาวหม่นที่คล้ายกับมน…",
+          "url": "http://scp-th.wikidot.com/scp-1765",
+          "sourceTags": [
+            "sentient",
+            "spatial"
           ]
         }
       ]

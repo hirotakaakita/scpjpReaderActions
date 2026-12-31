@@ -135,13 +135,29 @@ function rankCandidates(rows,theme,used=new Map()) {
 function featureArticle(row,theme) {
  return {itemId:row.itemId,title:row.titleJP,blurb:featureExcerpt(row,theme),url:row.urlJP,...(usableImage(row)?{imageUrl:row.imageUrl}:{}),sourceTags:theme.keys};
 }
+function localizedFeatureTitle(language, themeId, fallback) {
+ const locale=LOCALES[language]||language;
+ return require('./features/theme-titles.json')[locale]?.[themeId] || fallback;
+}
+function buildEdition(language,theme,rows,used,japaneseEditorial) {
+   const locale=LOCALES[language]||language;
+   const candidates=rankCandidates(rows,theme,used);if(candidates.length<5)return null;
+   const picked=candidates.slice(0,8);if(picked.some(r=>r.itemId===undefined))throw Error('Missing identity');
+   const focus=[...theme.keys.map(key=>label(key,locale)),...(theme.objectClass?[theme.objectClass]:[])].join(' × ');
+   const title=locale==='ja'?japaneseEditorial[theme.id]?.[0]||japaneseTitles[KEYS.indexOf(theme.keys[0])]:localizedFeatureTitle(language,theme.themeId,focus);
+   const introduction=locale==='ja'?japaneseEditorial[theme.id]?.[1]:(intros[locale]||intros.en).replace('{theme}',focus);
+   if(!title||!introduction)throw Error('Missing feature editorial '+theme.id);
+   const articles=picked.map(row=>{used.set(row.itemId,(used.get(row.itemId)||0)+1);return featureArticle(row,theme);});
+   const coverImage=theme.id==='weekly-001'?'features/images/humanoid-v1.png':theme.id==='weekly-002'?'features/images/spatial-v1.png':theme.id==='weekly-003'?'features/images/everyday-v1.png':`features/images/${theme.id}-v1.png`;
+   return {id:theme.id,themeId:theme.themeId,publishedAt:theme.publishedAt,title,introduction,coverImage,articles};
+}
 function generate(root,output,{start,plan:fixedPlan}={}) {
  const scheduleFile=path.join(output,'schedule.json');
  const catalogs=loadCatalogs(root),plan=(fixedPlan||(!start&&fs.existsSync(scheduleFile)?JSON.parse(fs.readFileSync(scheduleFile)).weeks:createPlan(catalogs,start))).slice(0,FEATURE_WEEKS),report={};fs.mkdirSync(output,{recursive:true});
  const japaneseEditorial=JSON.parse(fs.readFileSync(path.join(output,'theme-editorial-ja.json')));
  fs.writeFileSync(path.join(output,'schedule.json'),JSON.stringify({schemaVersion:1,timeZone:'Asia/Tokyo',updateDay:'Wednesday',updateHour:19,weeks:plan},null,2)+'\n');
  for(const [language,rows]of Object.entries(catalogs)){
-  const locale=LOCALES[language]||language,used=new Map(),features=[];
+  const used=new Map(),features=[];
   for(const theme of plan){
    const editorialFile=path.join(output,'editorial',language,theme.id+'.json');
    if(fs.existsSync(editorialFile)){
@@ -152,15 +168,8 @@ function generate(root,output,{start,plan:fixedPlan}={}) {
     features.push(feature);for(const article of feature.articles)used.set(article.itemId,(used.get(article.itemId)||0)+1);
     continue;
    }
-   const candidates=rankCandidates(rows,theme,used);if(candidates.length<5)continue;
-   const picked=candidates.slice(0,8);if(picked.some(r=>r.itemId===undefined))throw Error('Missing identity');
-   const focus=[...theme.keys.map(key=>label(key,locale)),...(theme.objectClass?[theme.objectClass]:[])].join(' × ');
-   const title=locale==='ja'?japaneseEditorial[theme.id]?.[0]||japaneseTitles[KEYS.indexOf(theme.keys[0])]:focus;
-   const introduction=locale==='ja'?japaneseEditorial[theme.id]?.[1]:(intros[locale]||intros.en).replace('{theme}',focus);
-   if(!title||!introduction)throw Error('Missing feature editorial '+theme.id);
-   const articles=picked.map(row=>{used.set(row.itemId,(used.get(row.itemId)||0)+1);return featureArticle(row,theme);});
-   const coverImage=theme.id==='weekly-001'?'features/images/humanoid-v1.png':theme.id==='weekly-002'?'features/images/spatial-v1.png':theme.id==='weekly-003'?'features/images/everyday-v1.png':`features/images/${theme.id}-v1.png`;
-   features.push({id:theme.id,themeId:theme.themeId,publishedAt:theme.publishedAt,title,introduction,coverImage,articles});
+   const edition=buildEdition(language,theme,rows,used,japaneseEditorial);
+   if(edition)features.push(edition);
   }
   const dir=path.join(output,language);fs.mkdirSync(dir,{recursive:true});
   const catalog={schemaVersion:1,language,timeZone:'Asia/Tokyo',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/',attribution:'Article titles and introductory excerpts are derived from the linked SCP Wiki pages. See each source page for its authors and credits.',features};
@@ -172,4 +181,4 @@ function generate(root,output,{start,plan:fixedPlan}={}) {
  fs.writeFileSync(path.join(output,'generation-report.json'),JSON.stringify(report,null,2)+'\n');return report;
 }
 if(require.main===module)console.log(JSON.stringify(generate(process.argv[2]||'local-data',process.argv[3]||'features'),null,2));
-module.exports={generate,matches,groups,excerpt,featureExcerpt,usableImage,createPlan,loadCatalogs,FEATURE_WEEKS,rankCandidates,featureArticle};
+module.exports={buildEdition,localizedFeatureTitle,generate,matches,groups,excerpt,featureExcerpt,usableImage,createPlan,loadCatalogs,FEATURE_WEEKS,rankCandidates,featureArticle};

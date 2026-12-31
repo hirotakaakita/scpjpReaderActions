@@ -355,10 +355,20 @@ jobs:
           node --test test/research-board-reviewed-150-work-repairs.test.js test/reviewed-identity-evidence.test.js
           node tool/refresh-reviewed-identity-evidence.js
           node --test test/mobile-catalog.test.js test/catalog-arrivals.test.js test/research-board.test.js test/research-board-links.test.js test/research-board-navigation.test.js test/research-board-auxiliary-content.test.js test/research-board-identity-metadata.test.js test/research-board-identity-audit.test.js test/translation-identities.test.js test/identity-credit-metadata.test.js
+          node prepare-tag-dictionary.js
           node mobile-catalog.js
           node refresh-weekly-features.js
           node research-board/validate.js
           node tool/audit-research-board-identities.js --output partial-data/research-board-identity-audit.json
+          node tool/audit-translations.js
+
+      - name: Save ranked translation and identity review queue
+        uses: actions/upload-artifact@v7
+        with:
+          name: translation-review
+          path: partial-data/translation-review.json
+          if-no-files-found: error
+          retention-days: 14
 
       # Compare against the latest master acquired after entering the publish lock.
       - name: Test notification queue preparation

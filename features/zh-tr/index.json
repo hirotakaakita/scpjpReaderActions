@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "人形",
+      "title": "似人非人",
       "introduction": "圍繞「人形」，對比這些異常的共同點與差異。",
       "articles": [
         {
@@ -92,7 +92,7 @@
       "id": "weekly-002",
       "themeId": "spatial",
       "publishedAt": "2026-11-18T10:00:00.000Z",
-      "title": "空間",
+      "title": "地圖畫不出的空間",
       "introduction": "圍繞「空間」，對比這些異常的共同點與差異。",
       "coverImage": "features/images/spatial-v1.png",
       "articles": [
@@ -182,7 +182,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "物品",
+      "title": "日常物品的奇怪規則",
       "introduction": "圍繞「物品」，對比這些異常的共同點與差異。",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -272,7 +272,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "智能 × 生物",
+      "title": "當生命開始思考",
       "introduction": "圍繞「智能 × 生物」，對比這些異常的共同點與差異。",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -370,7 +370,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "智能",
+      "title": "它有自己的想法",
       "introduction": "圍繞「智能」，對比這些異常的共同點與差異。",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [
@@ -460,7 +460,7 @@
       "id": "weekly-006",
       "themeId": "mind_affecting-biological",
       "publishedAt": "2026-12-16T10:00:00.000Z",
-      "title": "精神影響 × 生物",
+      "title": "改變心智的生物",
       "introduction": "圍繞「精神影響 × 生物」，對比這些異常的共同點與差異。",
       "coverImage": "features/images/weekly-006-v1.png",
       "articles": [
@@ -558,7 +558,7 @@
       "id": "weekly-007",
       "themeId": "humanoid-mind_affecting",
       "publishedAt": "2026-12-23T10:00:00.000Z",
-      "title": "人形 × 精神影響",
+      "title": "腦海中熟悉的面孔",
       "introduction": "圍繞「人形 × 精神影響」，對比這些異常的共同點與差異。",
       "coverImage": "features/images/weekly-007-v1.png",
       "articles": [
@@ -656,7 +656,7 @@
       "id": "weekly-008",
       "themeId": "sentient-hostile",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "title": "智能 × 敵對性",
+      "title": "敵人也有計畫",
       "introduction": "圍繞「智能 × 敵對性」，對比這些異常的共同點與差異。",
       "coverImage": "features/images/weekly-008-v1.png",
       "articles": [

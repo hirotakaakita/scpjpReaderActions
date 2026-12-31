@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "Hình người",
+      "title": "Gần giống con người",
       "introduction": "Khám phá chủ đề «Hình người» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
       "coverImage": "features/images/humanoid-v1.png",
       "articles": [
@@ -100,7 +100,7 @@
       "id": "weekly-002",
       "themeId": "spatial",
       "publishedAt": "2026-11-18T10:00:00.000Z",
-      "title": "Không gian",
+      "title": "Những nơi thách thức bản đồ",
       "introduction": "Khám phá chủ đề «Không gian» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
       "coverImage": "features/images/spatial-v1.png",
       "articles": [
@@ -190,7 +190,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "Vật thể",
+      "title": "Vật dụng quen thuộc, quy tắc kỳ lạ",
       "introduction": "Khám phá chủ đề «Vật thể» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -280,7 +280,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "Có tri giác × Sinh học",
+      "title": "Khi sự sống biết suy nghĩ",
       "introduction": "Khám phá chủ đề «Có tri giác × Sinh học» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -378,7 +378,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "Có tri giác",
+      "title": "Ý chí riêng",
       "introduction": "Khám phá chủ đề «Có tri giác» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [
@@ -468,7 +468,7 @@
       "id": "weekly-006",
       "themeId": "mind_affecting-biological",
       "publishedAt": "2026-12-16T10:00:00.000Z",
-      "title": "Ảnh hưởng tâm trí × Sinh học",
+      "title": "Khi sinh vật thay đổi tâm trí",
       "introduction": "Khám phá chủ đề «Ảnh hưởng tâm trí × Sinh học» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
       "coverImage": "features/images/weekly-006-v1.png",
       "articles": [
@@ -566,7 +566,7 @@
       "id": "weekly-007",
       "themeId": "humanoid-mind_affecting",
       "publishedAt": "2026-12-23T10:00:00.000Z",
-      "title": "Hình người × Ảnh hưởng tâm trí",
+      "title": "Gương mặt quen thuộc trong tâm trí",
       "introduction": "Khám phá chủ đề «Hình người × Ảnh hưởng tâm trí» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
       "coverImage": "features/images/weekly-007-v1.png",
       "articles": [
@@ -664,7 +664,7 @@
       "id": "weekly-008",
       "themeId": "sentient-hostile",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "title": "Có tri giác × Thù địch",
+      "title": "Kẻ thù cũng có kế hoạch",
       "introduction": "Khám phá chủ đề «Có tri giác × Thù địch» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
       "coverImage": "features/images/weekly-008-v1.png",
       "articles": [

@@ -83,9 +83,9 @@ function extractAuthorCredits(document){
     const container=a.closest('p,li,td')||a.parentElement;let prefix='',stopped=false;
     function walk(n){if(stopped)return;if(n===a){stopped=true;return;}if(n.nodeType===3)prefix+=n.textContent;else{if(n.tagName==='BR')prefix+='\n';for(const child of n.childNodes)walk(child);}}
     walk(container);const line=prefix.split(/[\r\n]/).map(s=>s.trim()).filter(Boolean).at(-1)||'';
-    const author=/^(?:original author|author(?:s)?|written by|著者|著作権者|作者|原作者|原著者|auteur|autor|autore|автор|tác giả)\s*[:：]/iu;
+    const author=/^(?:original author|author(?:s)?|written by|著者|著作権者|作者|原作者|原著者|auteurs?|autores?|autori|autore|autoren|verfasser|auteur original|autor original|autorzy|autorka|автор(?:ы|и)?|tác giả|저자|원작자|글쓴이|ผู้เขียน|原著|原作作者|著者名|yazar|författare|forfatter|schrijver|szerző|συγγραφέας|المؤلف)\s*[:：]/iu;
     const derivative=/^(?:衍生作品作者|derivative(?: work)? author)\s*[:：]/iu;
-    const translator=/^(?:translator(?:s)?|translated by|翻訳(?:者|責任者)?|訳者|译者|譯者|traducteur|traductor|traduttore|переводчик|dịch giả)\s*[:：]/iu;
+    const translator=/^(?:translator(?:s)?|translated by|翻訳(?:者|責任者)?|訳者|译者|譯者|traducteurs?|traductrice|traductores|traductora?|traduttore|traduzione|tradutor(?:es)?|tradução|traducción|übersetzung|übersetzer|tłumacz|tłumaczenie|переводчик|перевод|перекладач|переклад|dịch giả|người dịch|번역자?|역자|翻译者?|翻譯者?|แปลโดย|çevirmen|översättare|oversetter|vertaler|fordító|μεταφραστής|المترجم)\s*[:：]/iu;
     const value={id,name:a.textContent.trim()||a.querySelector('img')?.getAttribute('alt')||id,url:'https://www.wikidot.com/user:info/'+id};
     const assetLabel=/(?:^|[\r\n])\s*(?:filename|file name|image name|ファイル名|画像名|nom du fichier|nombre del archivo|nome do arquivo)\s*[:：]/iu;
     const asset=assetLabel.test(prefix)||assetLabel.test((a.closest('blockquote')||container).textContent.trim());

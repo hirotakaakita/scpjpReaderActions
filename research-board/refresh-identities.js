@@ -4,7 +4,21 @@ const {readSources,importDirectory,merge,captureFailure}=require('./source-store
 const {normalizePage,digest}=require('./extract');
 const {native}=require('./translation-identities');
 const {fetchRecord}=require('../related-documents');
-function selectTargets(board){
+// Restrict requests to pages already present in the published board.
+function selectTargets(board, sources = new Map()){
+ const retired = new Set(board.hiddenRetiredPageUrls || []);
+ const members = new Map();
+ for (const n of board.nodes) for (const [,url] of n[13]) {
+   const page = normalizePage(url);
+   if (page && !retired.has(page.url)) members.set(page.url, page);
+ }
+ const reviews = new Set();
+ for (const row of board.identityReview || []) {
+   for (const url of [row.url, row.original]) {
+     const page = members.get(normalizePage(url)?.url);
+     if (page) reviews.add(page.url);
+   }
+ }
  const byPath=new Map(),targets=new Map();
  for(const n of board.nodes)for(const p of n[13]){const key=n[8]+'\0'+p[2];if(!byPath.has(key))byPath.set(key,[]);byPath.get(key).push({n,p});}
  let candidateNodes=0;
@@ -14,21 +28,30 @@ function selectTargets(board){
   if(!other.length)continue;candidateNodes++;
   for(const p of [...n[13],...other.map(x=>x.p)])targets.set(p[1],normalizePage(p[1]));
  }
- return {candidateNodes,pages:[...targets.values()].filter(Boolean).sort((a,b)=>a.url.localeCompare(b.url,'en'))};
+ for (const page of members.values()) {
+   const record = sources.get(page.id)?.record;
+   if (reviews.has(page.url) || (record?.authors?.length && !record.originalAuthors?.length &&
+       !record.assetAuthors?.length && !record.translators?.length)) targets.set(page.url,page);
+ }
+ return {candidateNodes,reviews,pages:[...targets.values()].filter(p=>p && !retired.has(p.url)).sort((a,b)=>a.url.localeCompare(b.url,'en'))};
 }
 async function refresh({root=path.join(__dirname,'..'),language=null,maxRequests=5000,maxDurationMs=1800000,intervalMs=500,concurrency=6,request,retryFailures=false,force=false}={}){
  if(!Number.isInteger(maxRequests)||maxRequests<0||maxRequests>10000||maxDurationMs<=0||intervalMs<0||!Number.isInteger(concurrency)||concurrency<1||concurrency>8)throw Error('Invalid identity refresh limits');
  const input=path.join(root,'local-data'),dir=path.join(input,'mobile-v3/research-board'),manifest=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json')));
  if(!/^board-[a-f0-9]{64}\.json\.gz$/.test(manifest.fileName))throw Error('Invalid board pointer');
  const bytes=fs.readFileSync(path.join(dir,manifest.fileName));if(digest(bytes)!==manifest.sha256)throw Error('Board checksum mismatch');
- const board=require('./runtime-delivery').loadAudit(input),selected=selectTargets(board);
+ const board=require('./runtime-delivery').loadAudit(input);
  const incoming=path.join(root,'partial-data/related-documents/research-board'),sources=readSources(path.join(input,'research-board-sources'));importDirectory(sources,incoming);
+ const selected=selectTargets(board,sources);
  const retry=Date.now()-86400000,stale=Date.now()-28*86400000;
  const pages=selected.pages.filter(p=>{
   if(language&&p.branch!==language)return false;
-  const state=sources.get(p.id);return (force||!(state?.record?.identityMetadataVersion>=1)||Date.parse(state.record.checkedAt)<stale)&&
+  const state=sources.get(p.id);return (force||!(state?.record?.identityMetadataVersion>=1)||Date.parse(state.record.checkedAt)<(selected.reviews.has(p.url)?Date.now()-6*86400000:stale))&&
    (!state?.lastAttempt||['success','not_modified'].includes(state.lastAttempt.status)||Date.parse(state.lastAttempt.at)<retry||(retryFailures&&state.lastAttempt.status==='fetch_error'));
  });
+ // Oldest attempts first so a large backlog cannot starve later URLs.
+ const attemptedAt = p => Date.parse(sources.get(p.id)?.lastAttempt?.at) || 0;
+ pages.sort((a,b)=>attemptedAt(a)-attemptedAt(b) || Number(selected.reviews.has(b.url))-Number(selected.reviews.has(a.url)));
  const queues=new Map();for(const p of pages){if(!queues.has(p.host))queues.set(p.host,[]);queues.get(p.host).push(p);}
  const active=new Set(),nextAt=new Map(),started=Date.now();let reserved=0;
  const report={revision:board.revision,candidateNodes:selected.candidateNodes,selectedPages:selected.pages.length,eligible:pages.length,attempted:0,updated:0,failures:[],complete:false};

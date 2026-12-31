@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "人形",
+      "title": "似人非人",
       "introduction": "围绕“人形”，对比这些异常的共同点与差异。",
       "articles": [
         {
@@ -92,7 +92,7 @@
       "id": "weekly-002",
       "themeId": "spatial",
       "publishedAt": "2026-11-18T10:00:00.000Z",
-      "title": "空间",
+      "title": "地图画不出的空间",
       "introduction": "围绕“空间”，对比这些异常的共同点与差异。",
       "coverImage": "features/images/spatial-v1.png",
       "articles": [
@@ -182,7 +182,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "物品",
+      "title": "日常物件的奇怪规则",
       "introduction": "围绕“物品”，对比这些异常的共同点与差异。",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -272,7 +272,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "智能 × 生物",
+      "title": "当生命开始思考",
       "introduction": "围绕“智能 × 生物”，对比这些异常的共同点与差异。",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -370,7 +370,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "智能",
+      "title": "它有自己的想法",
       "introduction": "围绕“智能”，对比这些异常的共同点与差异。",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [
@@ -460,7 +460,7 @@
       "id": "weekly-006",
       "themeId": "mind_affecting-biological",
       "publishedAt": "2026-12-16T10:00:00.000Z",
-      "title": "精神影响 × 生物",
+      "title": "改变心智的生物",
       "introduction": "围绕“精神影响 × 生物”，对比这些异常的共同点与差异。",
       "coverImage": "features/images/weekly-006-v1.png",
       "articles": [
@@ -558,7 +558,7 @@
       "id": "weekly-007",
       "themeId": "humanoid-mind_affecting",
       "publishedAt": "2026-12-23T10:00:00.000Z",
-      "title": "人形 × 精神影响",
+      "title": "脑海中熟悉的面孔",
       "introduction": "围绕“人形 × 精神影响”，对比这些异常的共同点与差异。",
       "coverImage": "features/images/weekly-007-v1.png",
       "articles": [
@@ -656,7 +656,7 @@
       "id": "weekly-008",
       "themeId": "sentient-hostile",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "title": "智能 × 敌对性",
+      "title": "敌人也有计划",
       "introduction": "围绕“智能 × 敌对性”，对比这些异常的共同点与差异。",
       "coverImage": "features/images/weekly-008-v1.png",
       "articles": [

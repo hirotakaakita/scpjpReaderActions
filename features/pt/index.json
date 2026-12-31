@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "Humanoide",
+      "title": "Quase humanos",
       "introduction": "Explore o tema «Humanoide» e compare as semelhanças e diferenças entre estas anomalias.",
       "articles": [
         {
@@ -92,7 +92,7 @@
       "id": "weekly-002",
       "themeId": "spatial",
       "publishedAt": "2026-11-18T10:00:00.000Z",
-      "title": "Espacial",
+      "title": "Lugares que desafiam os mapas",
       "introduction": "Explore o tema «Espacial» e compare as semelhanças e diferenças entre estas anomalias.",
       "coverImage": "features/images/spatial-v1.png",
       "articles": [
@@ -182,7 +182,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "Artefato",
+      "title": "Objetos comuns, regras estranhas",
       "introduction": "Explore o tema «Artefato» e compare as semelhanças e diferenças entre estas anomalias.",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -272,7 +272,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "Senciente × Biológico",
+      "title": "Quando a vida pensa",
       "introduction": "Explore o tema «Senciente × Biológico» e compare as semelhanças e diferenças entre estas anomalias.",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -370,7 +370,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "Senciente",
+      "title": "Vontade própria",
       "introduction": "Explore o tema «Senciente» e compare as semelhanças e diferenças entre estas anomalias.",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [
@@ -460,7 +460,7 @@
       "id": "weekly-006",
       "themeId": "mind_affecting-biological",
       "publishedAt": "2026-12-16T10:00:00.000Z",
-      "title": "Influência mental × Biológico",
+      "title": "Quando a vida altera a mente",
       "introduction": "Explore o tema «Influência mental × Biológico» e compare as semelhanças e diferenças entre estas anomalias.",
       "coverImage": "features/images/weekly-006-v1.png",
       "articles": [
@@ -558,7 +558,7 @@
       "id": "weekly-007",
       "themeId": "humanoid-mind_affecting",
       "publishedAt": "2026-12-23T10:00:00.000Z",
-      "title": "Humanoide × Influência mental",
+      "title": "Um rosto familiar na sua mente",
       "introduction": "Explore o tema «Humanoide × Influência mental» e compare as semelhanças e diferenças entre estas anomalias.",
       "coverImage": "features/images/weekly-007-v1.png",
       "articles": [
@@ -656,7 +656,7 @@
       "id": "weekly-008",
       "themeId": "sentient-hostile",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "title": "Senciente × Hostil",
+      "title": "O inimigo tem um plano",
       "introduction": "Explore o tema «Senciente × Hostil» e compare as semelhanças e diferenças entre estas anomalias.",
       "coverImage": "features/images/weekly-008-v1.png",
       "articles": [

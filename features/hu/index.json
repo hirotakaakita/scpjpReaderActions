@@ -10,7 +10,7 @@
       "id": "weekly-001",
       "themeId": "humanoid",
       "publishedAt": "2026-11-11T10:00:00.000Z",
-      "title": "Emberalak",
+      "title": "Majdnem emberek",
       "introduction": "Fedezze fel a(z) „Emberalak” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
       "articles": [
         {
@@ -92,7 +92,7 @@
       "id": "weekly-003",
       "themeId": "artifact",
       "publishedAt": "2026-11-25T10:00:00.000Z",
-      "title": "Tárgyak",
+      "title": "Hétköznapi tárgyak, furcsa szabályok",
       "introduction": "Fedezze fel a(z) „Tárgyak” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
       "coverImage": "features/images/everyday-v1.png",
       "articles": [
@@ -182,7 +182,7 @@
       "id": "weekly-004",
       "themeId": "sentient-biological",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "title": "Értelem × Biológia",
+      "title": "Amikor az élet gondolkodik",
       "introduction": "Fedezze fel a(z) „Értelem × Biológia” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
       "coverImage": "features/images/weekly-004-v1.png",
       "articles": [
@@ -277,7 +277,7 @@
       "id": "weekly-005",
       "themeId": "sentient",
       "publishedAt": "2026-12-09T10:00:00.000Z",
-      "title": "Értelem",
+      "title": "Önálló akarat",
       "introduction": "Fedezze fel a(z) „Értelem” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
       "coverImage": "features/images/weekly-005-v1.png",
       "articles": [
@@ -367,7 +367,7 @@
       "id": "weekly-006",
       "themeId": "mind_affecting-biological",
       "publishedAt": "2026-12-16T10:00:00.000Z",
-      "title": "Elmebefolyásolás × Biológia",
+      "title": "Amikor az élet megváltoztatja az elmét",
       "introduction": "Fedezze fel a(z) „Elmebefolyásolás × Biológia” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
       "coverImage": "features/images/weekly-006-v1.png",
       "articles": [
@@ -459,7 +459,7 @@
       "id": "weekly-007",
       "themeId": "humanoid-mind_affecting",
       "publishedAt": "2026-12-23T10:00:00.000Z",
-      "title": "Emberalak × Elmebefolyásolás",
+      "title": "Ismerős arc a gondolataidban",
       "introduction": "Fedezze fel a(z) „Emberalak × Elmebefolyásolás” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
       "coverImage": "features/images/weekly-007-v1.png",
       "articles": [
@@ -551,7 +551,7 @@
       "id": "weekly-008",
       "themeId": "sentient-hostile",
       "publishedAt": "2026-12-30T10:00:00.000Z",
-      "title": "Értelem × Ellenségesség",
+      "title": "Az ellenségnek is van terve",
       "introduction": "Fedezze fel a(z) „Értelem × Ellenségesség” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
       "coverImage": "features/images/weekly-008-v1.png",
       "articles": [
