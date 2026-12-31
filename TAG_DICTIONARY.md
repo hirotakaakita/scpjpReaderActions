@@ -32,3 +32,5 @@ Local generation: run `node prepare-tag-dictionary.js` before `node merge-data.j
 ## Reusing translations
 
 Add a complete locale row to `tag-localizations.json`. In `tag-label-groups.json`, list only reviewed equivalent spellings from other wikis. These spellings keep their own IDs. The preparation step only fills missing labels, including when a matching tag is discovered in a later crawl. Never infer equivalence from a similar spelling alone.
+
+After editing translations, run `node prepare-tag-dictionary.js`, `node mobile-catalog.js`, `node refresh-weekly-features.js`, `node research-board/validate.js` and `node tool/audit-translations.js` from the repository root. The board uses the newest catalog timestamp even when its graph does not change. Publish the updated audit and manifest alongside the language catalogs. Running only the exported article generator leaves those timestamps out of sync.
