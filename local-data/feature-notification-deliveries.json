@@ -816,6 +816,20 @@
       "startedAt": "2026-12-30T12:44:54.518Z",
       "messageName": "projects/scpjp-reader/messages/8776386158728917471",
       "sentAt": "2026-12-30T12:44:59.436Z"
+    },
+    {
+      "id": "en/2026-12-30",
+      "lang": "en",
+      "window": "2026-12-30",
+      "items": [
+        {
+          "itemId": "weekly-008",
+          "titleJP": "Sentient × Hostile"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2026-12-31T00:49:43.957Z"
     }
   ]
 }
