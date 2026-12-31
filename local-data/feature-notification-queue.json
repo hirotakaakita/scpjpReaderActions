@@ -11,13 +11,8 @@
       ]
     },
     "en": {
-      "lastSentWindow": "2026-12-09",
-      "items": [
-        {
-          "itemId": "weekly-008",
-          "titleJP": "Sentient × Hostile"
-        }
-      ]
+      "lastSentWindow": "2026-12-30",
+      "items": []
     },
     "cn": {
       "lastSentWindow": "2026-12-23",
@@ -189,5 +184,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-30T12:44:54.518Z"
+  "updatedAt": "2026-12-31T00:49:43.957Z"
 }
