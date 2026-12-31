@@ -1,0 +1,153 @@
+{
+  "euclid": [
+    "euclide",
+    "euclídeo",
+    "euclideo",
+    "euclídio",
+    "класс:евклид",
+    "유클리드"
+  ],
+  "safe": [
+    "seguro",
+    "sûr",
+    "sicher",
+    "bezpieczne",
+    "класс:безопасный",
+    "안전"
+  ],
+  "keter": [
+    "класс:кетер",
+    "кетер",
+    "케테르"
+  ],
+  "thaumiel": [
+    "taumiel",
+    "타우미엘"
+  ],
+  "neutralized": [
+    "neutralizado",
+    "neutralizzato",
+    "zneutralizowane",
+    "нейтралізований",
+    "класс:нейтрализованный",
+    "无效化",
+    "無效化",
+    "무효"
+  ],
+  "uncontained": [
+    "未収容",
+    "未收容",
+    "niezabezpieczone"
+  ],
+  "original-work": [
+    "原创",
+    "原創",
+    "oryginał"
+  ],
+  "translation": [
+    "traduzido",
+    "übersetzt",
+    "翻譯",
+    "翻译",
+    "tłumaczenie"
+  ],
+  "extradimensional": [
+    "超维度",
+    "異次元"
+  ],
+  "visual": [
+    "視覚",
+    "视觉性"
+  ],
+  "auditory": [
+    "聴覚",
+    "听觉性"
+  ],
+  "location": [
+    "場所",
+    "地点",
+    "свойство:локация"
+  ],
+  "historical": [
+    "历史性"
+  ],
+  "memory-affecting": [
+    "記憶影響",
+    "记忆影响"
+  ],
+  "autonomous": [
+    "自律",
+    "自主"
+  ],
+  "cognitohazard": [
+    "認識災害",
+    "认知危害"
+  ],
+  "religious": [
+    "宗教"
+  ],
+  "computer": [
+    "コンピュータ",
+    "计算机"
+  ],
+  "weapon": [
+    "武器"
+  ],
+  "cadaver": [
+    "死体",
+    "尸体"
+  ],
+  "humanoid": [
+    "humanoide",
+    "humanoïde",
+    "인간형",
+    "свойство:гуманоид",
+    "dạng-người"
+  ],
+  "tale": [
+    "структура:рассказ",
+    "truyện"
+  ],
+  "alive": [
+    "vivo",
+    "vivant"
+  ],
+  "co-authored": [
+    "共著"
+  ],
+  "building": [
+    "建造物"
+  ],
+  "hostile": [
+    "敵対的"
+  ],
+  "biological": [
+    "生物性",
+    "生物学"
+  ],
+  "horror": [
+    "恐怖",
+    "ホラー"
+  ],
+  "comedy": [
+    "搞笑"
+  ],
+  "sleep": [
+    "睡眠"
+  ],
+  "reality_altering": [
+    "现实扭曲"
+  ],
+  "mechanical": [
+    "機械"
+  ],
+  "temporal": [
+    "时间影响"
+  ],
+  "teleportation": [
+    "传送"
+  ],
+  "sentient": [
+    "지성"
+  ]
+}

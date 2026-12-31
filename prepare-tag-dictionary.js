@@ -54,14 +54,22 @@ function prepare(root = __dirname) {
     // guess for English fallback tags or cross-language semantic equivalence.
     if (branch === 'ru' && /[а-яё]/i.test(label) && !entry.labels.ru) entry.labels.ru = label;
   }
-  const labels = require('./tag-localizations.json');
+  // A shared label never makes two tags a single search ID.
+  const labels = { ...require('./tag-localizations.json') };
+  for (const [key, aliases] of Object.entries(require('./tag-label-groups.json'))) {
+    if (!Object.hasOwn(labels,key)) throw Error('Missing label group: '+key);
+    for (const alias of aliases) {
+      if (Object.hasOwn(labels,alias)) throw Error('Duplicate label assignment: '+alias);
+      labels[alias] = labels[key];
+    }
+  }
   for (const [key,byLocale] of Object.entries(labels)) {
     const entry = dictionary.tags[index.get(key)];
     if (!entry) continue;
     for (const [locale,label] of Object.entries(byLocale)) entry.labels[locale] ??= label;
   }
   saveDictionary(file, dictionary);
-  const pending = pendingTranslations(dictionary);
+  const pending = pendingTranslations(dictionary).sort((a,b)=>a.id.localeCompare(b.id,'en'));
   fs.writeFileSync(path.join(root, 'tag-translations-pending.json'), JSON.stringify(pending, null, 2) + '\n');
   console.log(`Tag dictionary: ${Object.keys(dictionary.tags).length} tags; ${pending.length} need translation`);
   return dictionary;

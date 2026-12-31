@@ -762,8 +762,8 @@
       "id": "weekly-009",
       "themeId": "humanoid-biological",
       "publishedAt": "2027-01-06T10:00:00.000Z",
-      "title": "人形 × 生物",
-      "introduction": "圍繞「人形 × 生物」，對比這些異常的共同點與差異。",
+      "title": "人形之下的另一種生命",
+      "introduction": "兩隻手、兩隻腳，還有一張熟悉的臉。可是越了解牠們如何生活，就越難用「人」來稱呼牠們。",
       "coverImage": "features/images/weekly-009-v1.png",
       "articles": [
         {
@@ -860,7 +860,7 @@
       "id": "weekly-010",
       "themeId": "humanoid-hostile",
       "publishedAt": "2027-01-13T10:00:00.000Z",
-      "title": "人形 × 敵對性",
+      "title": "人影正在靠近",
       "introduction": "圍繞「人形 × 敵對性」，對比這些異常的共同點與差異。",
       "coverImage": "features/images/weekly-010-v1.png",
       "articles": [
@@ -958,7 +958,7 @@
       "id": "weekly-011",
       "themeId": "biological-infectious",
       "publishedAt": "2027-01-20T10:00:00.000Z",
-      "title": "生物 × 傳染性",
+      "title": "跨越第一個宿主",
       "introduction": "圍繞「生物 × 傳染性」，對比這些異常的共同點與差異。",
       "coverImage": "features/images/weekly-011-v1.png",
       "articles": [
@@ -1056,7 +1056,7 @@
       "id": "weekly-012",
       "themeId": "sentient-mind_affecting",
       "publishedAt": "2027-01-27T10:00:00.000Z",
-      "title": "智能 × 精神影響",
+      "title": "觸及我們心智的意識",
       "introduction": "圍繞「智能 × 精神影響」，對比這些異常的共同點與差異。",
       "coverImage": "features/images/weekly-012-v1.png",
       "articles": [

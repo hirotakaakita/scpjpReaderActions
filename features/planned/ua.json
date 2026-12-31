@@ -762,8 +762,8 @@
       "id": "weekly-009",
       "themeId": "humanoid-biological",
       "publishedAt": "2027-01-06T10:00:00.000Z",
-      "title": "Гуманоїд × Біологічне",
-      "introduction": "Дослідіть тему «Гуманоїд × Біологічне» та порівняйте спільні риси й відмінності цих аномалій.",
+      "title": "Інше життя в людській подобі",
+      "introduction": "Дві руки, дві ноги, знайоме обличчя. Та що більше ми дізнаємося про життя цих істот, то важче назвати їх людьми.",
       "coverImage": "features/images/weekly-009-v1.png",
       "articles": [
         {
@@ -860,7 +860,7 @@
       "id": "weekly-010",
       "themeId": "humanoid-hostile",
       "publishedAt": "2027-01-13T10:00:00.000Z",
-      "title": "Гуманоїд × Вороже",
+      "title": "До нас наближається людська постать",
       "introduction": "Дослідіть тему «Гуманоїд × Вороже» та порівняйте спільні риси й відмінності цих аномалій.",
       "coverImage": "features/images/weekly-010-v1.png",
       "articles": [
@@ -958,7 +958,7 @@
       "id": "weekly-011",
       "themeId": "biological-infectious",
       "publishedAt": "2027-01-20T10:00:00.000Z",
-      "title": "Біологічне × Заразне",
+      "title": "За межами першого носія",
       "introduction": "Дослідіть тему «Біологічне × Заразне» та порівняйте спільні риси й відмінності цих аномалій.",
       "coverImage": "features/images/weekly-011-v1.png",
       "articles": [
@@ -1055,7 +1055,7 @@
       "id": "weekly-012",
       "themeId": "sentient-mind_affecting",
       "publishedAt": "2027-01-27T10:00:00.000Z",
-      "title": "Розумне × Вплив на психіку",
+      "title": "Розум, що проникає в наші думки",
       "introduction": "Дослідіть тему «Розумне × Вплив на психіку» та порівняйте спільні риси й відмінності цих аномалій.",
       "coverImage": "features/images/weekly-012-v1.png",
       "articles": [

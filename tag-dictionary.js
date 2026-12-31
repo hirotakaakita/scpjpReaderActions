@@ -103,5 +103,5 @@ function saveDictionary(file, dictionary) {
     Object.entries(dictionary.tags).sort(([a], [b]) => a.localeCompare(b, 'en'))) };
   fs.writeFileSync(file, JSON.stringify(sorted, null, 2) + '\n');
 }
-module.exports = { locales, readDictionary, indexDictionary, updateDictionary,
+module.exports = { branchLocales, locales, readDictionary, indexDictionary, updateDictionary,
   localizeTags, restoreTagLabels, pendingTranslations, saveDictionary };

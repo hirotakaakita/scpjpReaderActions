@@ -762,8 +762,8 @@
       "id": "weekly-009",
       "themeId": "humanoid-biological",
       "publishedAt": "2027-01-06T10:00:00.000Z",
-      "title": "Гуманоид × Биологическое",
-      "introduction": "Изучите тему «Гуманоид × Биологическое» и сравните общие черты и различия этих аномалий.",
+      "title": "Иная жизнь в человеческом обличье",
+      "introduction": "Две руки, две ноги, знакомое лицо. Но чем больше мы узнаём о жизни этих существ, тем труднее назвать их людьми.",
       "coverImage": "features/images/weekly-009-v1.png",
       "articles": [
         {
@@ -860,7 +860,7 @@
       "id": "weekly-010",
       "themeId": "humanoid-hostile",
       "publishedAt": "2027-01-13T10:00:00.000Z",
-      "title": "Гуманоид × Враждебное",
+      "title": "К нам приближается человеческая фигура",
       "introduction": "Изучите тему «Гуманоид × Враждебное» и сравните общие черты и различия этих аномалий.",
       "coverImage": "features/images/weekly-010-v1.png",
       "articles": [
@@ -958,7 +958,7 @@
       "id": "weekly-011",
       "themeId": "biological-infectious",
       "publishedAt": "2027-01-20T10:00:00.000Z",
-      "title": "Биологическое × Заразное",
+      "title": "За пределами первого носителя",
       "introduction": "Изучите тему «Биологическое × Заразное» и сравните общие черты и различия этих аномалий.",
       "coverImage": "features/images/weekly-011-v1.png",
       "articles": [
@@ -1056,7 +1056,7 @@
       "id": "weekly-012",
       "themeId": "sentient-mind_affecting",
       "publishedAt": "2027-01-27T10:00:00.000Z",
-      "title": "Разумное × Воздействие на разум",
+      "title": "Разум, проникающий в наши мысли",
       "introduction": "Изучите тему «Разумное × Воздействие на разум» и сравните общие черты и различия этих аномалий.",
       "coverImage": "features/images/weekly-012-v1.png",
       "articles": [

@@ -762,8 +762,8 @@
       "id": "weekly-009",
       "themeId": "humanoid-biological",
       "publishedAt": "2027-01-06T10:00:00.000Z",
-      "title": "인간형 × 생물",
-      "introduction": "「인간형 × 생물」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
+      "title": "사람의 모습을 한 또 다른 생명",
+      "introduction": "두 손과 두 발, 익숙한 얼굴까지 갖췄다. 하지만 이들이 어떻게 살아가는지 알아갈수록 사람이라고 부르기가 망설여진다.",
       "coverImage": "features/images/weekly-009-v1.png",
       "articles": [
         {
@@ -860,7 +860,7 @@
       "id": "weekly-010",
       "themeId": "humanoid-hostile",
       "publishedAt": "2027-01-13T10:00:00.000Z",
-      "title": "인간형 × 적대적",
+      "title": "사람의 모습으로 다가온다",
       "introduction": "「인간형 × 적대적」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
       "coverImage": "features/images/weekly-010-v1.png",
       "articles": [
@@ -958,7 +958,7 @@
       "id": "weekly-011",
       "themeId": "biological-infectious",
       "publishedAt": "2027-01-20T10:00:00.000Z",
-      "title": "생물 × 전염성",
+      "title": "첫 숙주를 넘어",
       "introduction": "「생물 × 전염성」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
       "coverImage": "features/images/weekly-011-v1.png",
       "articles": [
@@ -1056,7 +1056,7 @@
       "id": "weekly-012",
       "themeId": "sentient-mind_affecting",
       "publishedAt": "2027-01-27T10:00:00.000Z",
-      "title": "지성 × 정신 영향",
+      "title": "우리 마음에 파고드는 지성",
       "introduction": "「지성 × 정신 영향」를 주제로 이 변칙들의 공통점과 차이점을 비교해 보세요.",
       "coverImage": "features/images/weekly-012-v1.png",
       "articles": [

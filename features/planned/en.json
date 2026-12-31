@@ -762,8 +762,8 @@
       "id": "weekly-009",
       "themeId": "humanoid-biological",
       "publishedAt": "2027-01-06T10:00:00.000Z",
-      "title": "Humanoid × Biological",
-      "introduction": "Explore Humanoid × Biological: compare what these SCPs have in common and how their anomalies differ.",
+      "title": "Life in a human shape",
+      "introduction": "Two hands, two feet, a familiar face. Look closer at how these beings live, and the word “human” starts to feel less certain.",
       "coverImage": "features/images/weekly-009-v1.png",
       "articles": [
         {
@@ -860,7 +860,7 @@
       "id": "weekly-010",
       "themeId": "humanoid-hostile",
       "publishedAt": "2027-01-13T10:00:00.000Z",
-      "title": "Humanoid × Hostile",
+      "title": "A human face approaches",
       "introduction": "Explore Humanoid × Hostile: compare what these SCPs have in common and how their anomalies differ.",
       "coverImage": "features/images/weekly-010-v1.png",
       "articles": [
@@ -958,7 +958,7 @@
       "id": "weekly-011",
       "themeId": "biological-infectious",
       "publishedAt": "2027-01-20T10:00:00.000Z",
-      "title": "Biological × Infectious",
+      "title": "Beyond the first host",
       "introduction": "Explore Biological × Infectious: compare what these SCPs have in common and how their anomalies differ.",
       "coverImage": "features/images/weekly-011-v1.png",
       "articles": [
@@ -1056,7 +1056,7 @@
       "id": "weekly-012",
       "themeId": "sentient-mind_affecting",
       "publishedAt": "2027-01-27T10:00:00.000Z",
-      "title": "Sentient × Mind-affecting",
+      "title": "Minds that reach into ours",
       "introduction": "Explore Sentient × Mind-affecting: compare what these SCPs have in common and how their anomalies differ.",
       "coverImage": "features/images/weekly-012-v1.png",
       "articles": [

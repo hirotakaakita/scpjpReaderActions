@@ -55,9 +55,15 @@ const intros={
 };
 function label(key, locale) { return additionalLabels[locale]?.[KEYS.indexOf(key)] || dictionary[key]?.labels?.[locale] || dictionary[key]?.labels?.en || key; }
 const aliases = new Map(KEYS.map(key=>[key,new Set([key,...(dictionary[key]?.aliases||[]),...Object.values(dictionary[key]?.labels||{}),...(EXTRA[key]||[]),...Object.values(additionalLabels).map(values=>values[KEYS.indexOf(key)])].map(normalize))]));
+// A translated label can be identical across distinct concepts. Classify
+// grouped spellings by their reviewed source key, not incidental translations.
+const sharedLabels = new Map(Object.entries(require('./tag-label-groups.json'))
+ .flatMap(([key, spellings])=>spellings.map(spelling=>[spelling,key])));
 function groups(row) {
  const tags = (row.tags||[]).flatMap(tag=>{
   const id=typeof tag==='string'?tag:tag.id, entry=dictionary[id]||{};
+  const shared=[id,...(entry.aliases||[])].find(value=>sharedLabels.has(value));
+  if(shared) return [id,...(entry.aliases||[]),sharedLabels.get(shared)];
   return [id,...(entry.aliases||[]),...Object.values(entry.labels||{})];
  }).map(normalize);
  return new Set(KEYS.filter(key=>tags.some(tag=>aliases.get(key).has(tag))));
@@ -139,13 +145,17 @@ function localizedFeatureTitle(language, themeId, fallback) {
  const locale=LOCALES[language]||language;
  return require('./features/theme-titles.json')[locale]?.[themeId] || fallback;
 }
+function localizedFeatureIntro(language, themeId, fallback) {
+ const locale=LOCALES[language]||language;
+ return require('./features/theme-introductions.json')[locale]?.[themeId] || fallback;
+}
 function buildEdition(language,theme,rows,used,japaneseEditorial) {
    const locale=LOCALES[language]||language;
    const candidates=rankCandidates(rows,theme,used);if(candidates.length<5)return null;
    const picked=candidates.slice(0,8);if(picked.some(r=>r.itemId===undefined))throw Error('Missing identity');
    const focus=[...theme.keys.map(key=>label(key,locale)),...(theme.objectClass?[theme.objectClass]:[])].join(' × ');
    const title=locale==='ja'?japaneseEditorial[theme.id]?.[0]||japaneseTitles[KEYS.indexOf(theme.keys[0])]:localizedFeatureTitle(language,theme.themeId,focus);
-   const introduction=locale==='ja'?japaneseEditorial[theme.id]?.[1]:(intros[locale]||intros.en).replace('{theme}',focus);
+   const introduction=locale==='ja'?japaneseEditorial[theme.id]?.[1]:localizedFeatureIntro(language,theme.themeId,(intros[locale]||intros.en).replace('{theme}',focus));
    if(!title||!introduction)throw Error('Missing feature editorial '+theme.id);
    const articles=picked.map(row=>{used.set(row.itemId,(used.get(row.itemId)||0)+1);return featureArticle(row,theme);});
    const coverImage=theme.id==='weekly-001'?'features/images/humanoid-v1.png':theme.id==='weekly-002'?'features/images/spatial-v1.png':theme.id==='weekly-003'?'features/images/everyday-v1.png':`features/images/${theme.id}-v1.png`;
@@ -181,4 +191,4 @@ function generate(root,output,{start,plan:fixedPlan}={}) {
  fs.writeFileSync(path.join(output,'generation-report.json'),JSON.stringify(report,null,2)+'\n');return report;
 }
 if(require.main===module)console.log(JSON.stringify(generate(process.argv[2]||'local-data',process.argv[3]||'features'),null,2));
-module.exports={buildEdition,localizedFeatureTitle,generate,matches,groups,excerpt,featureExcerpt,usableImage,createPlan,loadCatalogs,FEATURE_WEEKS,rankCandidates,featureArticle};
+module.exports={buildEdition,localizedFeatureIntro,localizedFeatureTitle,generate,matches,groups,excerpt,featureExcerpt,usableImage,createPlan,loadCatalogs,FEATURE_WEEKS,rankCandidates,featureArticle};

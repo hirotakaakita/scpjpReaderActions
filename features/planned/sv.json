@@ -640,8 +640,8 @@
       "id": "weekly-009",
       "themeId": "humanoid-biological",
       "publishedAt": "2027-01-06T10:00:00.000Z",
-      "title": "Människoliknande × Biologi",
-      "introduction": "Utforska temat Människoliknande × Biologi och jämför likheter och skillnader mellan dessa anomalier.",
+      "title": "Annat liv i mänsklig gestalt",
+      "introduction": "Två händer, två fötter och ett bekant ansikte. Ju mer vi lär oss om hur de här varelserna lever, desto svårare blir det att kalla dem människor.",
       "coverImage": "features/images/weekly-009-v1.png",
       "articles": [
         {
@@ -738,7 +738,7 @@
       "id": "weekly-010",
       "themeId": "humanoid-hostile",
       "publishedAt": "2027-01-13T10:00:00.000Z",
-      "title": "Människoliknande × Fientlighet",
+      "title": "En mänsklig gestalt närmar sig",
       "introduction": "Utforska temat Människoliknande × Fientlighet och jämför likheter och skillnader mellan dessa anomalier.",
       "coverImage": "features/images/weekly-010-v1.png",
       "articles": [
@@ -802,7 +802,7 @@
       "id": "weekly-011",
       "themeId": "biological-infectious",
       "publishedAt": "2027-01-20T10:00:00.000Z",
-      "title": "Biologi × Smitta",
+      "title": "Bortom den första värden",
       "introduction": "Utforska temat Biologi × Smitta och jämför likheter och skillnader mellan dessa anomalier.",
       "coverImage": "features/images/weekly-011-v1.png",
       "articles": [

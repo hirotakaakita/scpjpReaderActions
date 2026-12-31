@@ -28,3 +28,7 @@ by default, and no API credentials are embedded in the app.
 
 Local checks: `node --test test/public-tags.test.js test/tag-dictionary.test.js`.
 Local generation: run `node prepare-tag-dictionary.js` before `node merge-data.js`.
+
+## Reusing translations
+
+Add a complete locale row to `tag-localizations.json`. In `tag-label-groups.json`, list only reviewed equivalent spellings from other wikis. These spellings keep their own IDs. The preparation step only fills missing labels, including when a matching tag is discovered in a later crawl. Never infer equivalence from a similar spelling alone.

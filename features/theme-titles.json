@@ -7,7 +7,11 @@
     "sentient": "A mind of its own",
     "mind_affecting-biological": "When biology changes your mind",
     "humanoid-mind_affecting": "A familiar face inside your head",
-    "sentient-hostile": "The enemy has a plan"
+    "sentient-hostile": "The enemy has a plan",
+    "humanoid-biological": "Life in a human shape",
+    "humanoid-hostile": "A human face approaches",
+    "biological-infectious": "Beyond the first host",
+    "sentient-mind_affecting": "Minds that reach into ours"
   },
   "fr": {
     "humanoid": "Presque humains",
@@ -17,7 +21,11 @@
     "sentient": "Une volonté propre",
     "mind_affecting-biological": "Quand le vivant trouble nos pensées",
     "humanoid-mind_affecting": "Un visage familier dans nos pensées",
-    "sentient-hostile": "L’ennemi a un plan"
+    "sentient-hostile": "L’ennemi a un plan",
+    "humanoid-biological": "La vie sous forme humaine",
+    "humanoid-hostile": "Une silhouette humaine se rapproche",
+    "biological-infectious": "Au-delà du premier hôte",
+    "sentient-mind_affecting": "Ces esprits qui touchent le nôtre"
   },
   "de": {
     "humanoid": "Fast menschlich",
@@ -27,7 +35,11 @@
     "sentient": "Ein eigener Wille",
     "mind_affecting-biological": "Wenn das Leben Gedanken verändert",
     "humanoid-mind_affecting": "Ein vertrautes Gesicht im Kopf",
-    "sentient-hostile": "Der Feind hat einen Plan"
+    "sentient-hostile": "Der Feind hat einen Plan",
+    "humanoid-biological": "Leben in Menschengestalt",
+    "humanoid-hostile": "Eine menschliche Gestalt kommt näher",
+    "biological-infectious": "Über den ersten Wirt hinaus",
+    "sentient-mind_affecting": "Wenn fremde Gedanken uns erreichen"
   },
   "es": {
     "humanoid": "Casi humanos",
@@ -37,7 +49,11 @@
     "sentient": "Una mente propia",
     "mind_affecting-biological": "Cuando la vida altera la mente",
     "humanoid-mind_affecting": "Un rostro familiar en tu mente",
-    "sentient-hostile": "El enemigo tiene un plan"
+    "sentient-hostile": "El enemigo tiene un plan",
+    "humanoid-biological": "Otra vida con forma humana",
+    "humanoid-hostile": "Se acerca una figura humana",
+    "biological-infectious": "Más allá del primer huésped",
+    "sentient-mind_affecting": "Mentes que se adentran en la nuestra"
   },
   "it": {
     "humanoid": "Quasi umani",
@@ -47,7 +63,11 @@
     "sentient": "Una volontà propria",
     "mind_affecting-biological": "Quando la vita altera la mente",
     "humanoid-mind_affecting": "Un volto familiare nella mente",
-    "sentient-hostile": "Il nemico ha un piano"
+    "sentient-hostile": "Il nemico ha un piano",
+    "humanoid-biological": "Altre vite in forma umana",
+    "humanoid-hostile": "Una figura umana si avvicina",
+    "biological-infectious": "Oltre il primo ospite",
+    "sentient-mind_affecting": "Menti che entrano nella nostra"
   },
   "ko": {
     "humanoid": "인간과 닮은 것들",
@@ -57,7 +77,11 @@
     "sentient": "스스로 생각하는 것들",
     "mind_affecting-biological": "정신을 바꾸는 생명체",
     "humanoid-mind_affecting": "머릿속에 스며든 익숙한 얼굴",
-    "sentient-hostile": "적에게도 계획이 있다"
+    "sentient-hostile": "적에게도 계획이 있다",
+    "humanoid-biological": "사람의 모습을 한 또 다른 생명",
+    "humanoid-hostile": "사람의 모습으로 다가온다",
+    "biological-infectious": "첫 숙주를 넘어",
+    "sentient-mind_affecting": "우리 마음에 파고드는 지성"
   },
   "zh": {
     "humanoid": "似人非人",
@@ -67,7 +91,11 @@
     "sentient": "它有自己的想法",
     "mind_affecting-biological": "改变心智的生物",
     "humanoid-mind_affecting": "脑海中熟悉的面孔",
-    "sentient-hostile": "敌人也有计划"
+    "sentient-hostile": "敌人也有计划",
+    "humanoid-biological": "人形之下的另一种生命",
+    "humanoid-hostile": "人影正在靠近",
+    "biological-infectious": "越过第一个宿主",
+    "sentient-mind_affecting": "触及我们心智的意识"
   },
   "zh-Hant": {
     "humanoid": "似人非人",
@@ -77,7 +105,11 @@
     "sentient": "它有自己的想法",
     "mind_affecting-biological": "改變心智的生物",
     "humanoid-mind_affecting": "腦海中熟悉的面孔",
-    "sentient-hostile": "敵人也有計畫"
+    "sentient-hostile": "敵人也有計畫",
+    "humanoid-biological": "人形之下的另一種生命",
+    "humanoid-hostile": "人影正在靠近",
+    "biological-infectious": "跨越第一個宿主",
+    "sentient-mind_affecting": "觸及我們心智的意識"
   },
   "ru": {
     "humanoid": "Почти люди",
@@ -87,7 +119,11 @@
     "sentient": "Собственная воля",
     "mind_affecting-biological": "Как живое меняет сознание",
     "humanoid-mind_affecting": "Знакомое лицо в твоих мыслях",
-    "sentient-hostile": "У врага есть план"
+    "sentient-hostile": "У врага есть план",
+    "humanoid-biological": "Иная жизнь в человеческом обличье",
+    "humanoid-hostile": "К нам приближается человеческая фигура",
+    "biological-infectious": "За пределами первого носителя",
+    "sentient-mind_affecting": "Разум, проникающий в наши мысли"
   },
   "uk": {
     "humanoid": "Майже люди",
@@ -97,7 +133,11 @@
     "sentient": "Власна воля",
     "mind_affecting-biological": "Як живе змінює свідомість",
     "humanoid-mind_affecting": "Знайоме обличчя у твоїх думках",
-    "sentient-hostile": "У ворога є план"
+    "sentient-hostile": "У ворога є план",
+    "humanoid-biological": "Інше життя в людській подобі",
+    "humanoid-hostile": "До нас наближається людська постать",
+    "biological-infectious": "За межами першого носія",
+    "sentient-mind_affecting": "Розум, що проникає в наші думки"
   },
   "pt": {
     "humanoid": "Quase humanos",
@@ -107,7 +147,11 @@
     "sentient": "Vontade própria",
     "mind_affecting-biological": "Quando a vida altera a mente",
     "humanoid-mind_affecting": "Um rosto familiar na sua mente",
-    "sentient-hostile": "O inimigo tem um plano"
+    "sentient-hostile": "O inimigo tem um plano",
+    "humanoid-biological": "Outra vida em forma humana",
+    "humanoid-hostile": "Uma figura humana se aproxima",
+    "biological-infectious": "Além do primeiro hospedeiro",
+    "sentient-mind_affecting": "Mentes que alcançam a nossa"
   },
   "pl": {
     "humanoid": "Niemal ludzie",
@@ -117,7 +161,11 @@
     "sentient": "Własna wola",
     "mind_affecting-biological": "Jak życie zmienia umysł",
     "humanoid-mind_affecting": "Znajoma twarz w twoich myślach",
-    "sentient-hostile": "Wróg ma plan"
+    "sentient-hostile": "Wróg ma plan",
+    "humanoid-biological": "Inne życie w ludzkiej postaci",
+    "humanoid-hostile": "Zbliża się ludzka sylwetka",
+    "biological-infectious": "Poza ciałem pierwszego żywiciela",
+    "sentient-mind_affecting": "Umysły, które przenikają do naszych myśli"
   },
   "cs": {
     "humanoid": "Téměř lidé",
@@ -127,7 +175,11 @@
     "sentient": "Vlastní vůle",
     "mind_affecting-biological": "Když život mění mysl",
     "humanoid-mind_affecting": "Známá tvář v tvé mysli",
-    "sentient-hostile": "Nepřítel má plán"
+    "sentient-hostile": "Nepřítel má plán",
+    "humanoid-biological": "Jiný život v lidské podobě",
+    "humanoid-hostile": "Blíží se lidská postava",
+    "biological-infectious": "Za hranicemi prvního hostitele",
+    "sentient-mind_affecting": "Mysli, které pronikají do té naší"
   },
   "vi": {
     "humanoid": "Gần giống con người",
@@ -137,7 +189,11 @@
     "sentient": "Ý chí riêng",
     "mind_affecting-biological": "Khi sinh vật thay đổi tâm trí",
     "humanoid-mind_affecting": "Gương mặt quen thuộc trong tâm trí",
-    "sentient-hostile": "Kẻ thù cũng có kế hoạch"
+    "sentient-hostile": "Kẻ thù cũng có kế hoạch",
+    "humanoid-biological": "Sự sống khác trong hình hài con người",
+    "humanoid-hostile": "Bóng người đang đến gần",
+    "biological-infectious": "Vượt khỏi vật chủ đầu tiên",
+    "sentient-mind_affecting": "Những trí tuệ len vào tâm trí ta"
   },
   "th": {
     "humanoid": "เกือบเป็นมนุษย์",
@@ -147,7 +203,11 @@
     "sentient": "เจตจำนงของตนเอง",
     "mind_affecting-biological": "สิ่งมีชีวิตที่เปลี่ยนจิตใจ",
     "humanoid-mind_affecting": "ใบหน้าคุ้นเคยในห้วงความคิด",
-    "sentient-hostile": "ศัตรูก็มีแผน"
+    "sentient-hostile": "ศัตรูก็มีแผน",
+    "humanoid-biological": "อีกชีวิตในร่างมนุษย์",
+    "humanoid-hostile": "เงาร่างมนุษย์ที่ใกล้เข้ามา",
+    "biological-infectious": "เมื่อเชื้อแพร่พ้นร่างแรก",
+    "sentient-mind_affecting": "จิตที่แทรกเข้ามาในใจเรา"
   },
   "ar": {
     "humanoid": "يشبهون البشر",
@@ -157,7 +217,11 @@
     "sentient": "إرادة مستقلة",
     "mind_affecting-biological": "كائنات تغيّر عقولنا",
     "humanoid-mind_affecting": "وجه مألوف في ذهنك",
-    "sentient-hostile": "للعدو خطة"
+    "sentient-hostile": "للعدو خطة",
+    "humanoid-biological": "حياة أخرى في هيئة إنسان",
+    "humanoid-hostile": "هيئة بشرية تقترب",
+    "biological-infectious": "ما بعد العائل الأول",
+    "sentient-mind_affecting": "عقول تنفذ إلى عقولنا"
   },
   "cy": {
     "humanoid": "Bron yn ddynol",
@@ -167,7 +231,11 @@
     "sentient": "Ewyllys ei hun",
     "mind_affecting-biological": "Pan fydd bywyd yn newid y meddwl",
     "humanoid-mind_affecting": "Wyneb cyfarwydd yn dy feddwl",
-    "sentient-hostile": "Mae gan y gelyn gynllun"
+    "sentient-hostile": "Mae gan y gelyn gynllun",
+    "humanoid-biological": "Bywyd arall ar ffurf ddynol",
+    "humanoid-hostile": "Ffigur dynol yn nesáu",
+    "biological-infectious": "Y tu hwnt i’r lletywr cyntaf",
+    "sentient-mind_affecting": "Meddyliau sy’n treiddio i’n meddyliau ni"
   },
   "da": {
     "humanoid": "Næsten mennesker",
@@ -177,7 +245,11 @@
     "sentient": "En egen vilje",
     "mind_affecting-biological": "Når livet påvirker sindet",
     "humanoid-mind_affecting": "Et kendt ansigt i dine tanker",
-    "sentient-hostile": "Fjenden har en plan"
+    "sentient-hostile": "Fjenden har en plan",
+    "humanoid-biological": "Andet liv i menneskeskikkelse",
+    "humanoid-hostile": "En menneskeskikkelse nærmer sig",
+    "biological-infectious": "Ud over den første vært",
+    "sentient-mind_affecting": "Sind, der trænger ind i vores tanker"
   },
   "el": {
     "humanoid": "Σχεδόν άνθρωποι",
@@ -187,7 +259,11 @@
     "sentient": "Δική τους βούληση",
     "mind_affecting-biological": "Όταν η ζωή αλλάζει τον νου",
     "humanoid-mind_affecting": "Ένα γνώριμο πρόσωπο στο μυαλό σου",
-    "sentient-hostile": "Ο εχθρός έχει σχέδιο"
+    "sentient-hostile": "Ο εχθρός έχει σχέδιο",
+    "humanoid-biological": "Μια άλλη ζωή με ανθρώπινη μορφή",
+    "humanoid-hostile": "Μια ανθρώπινη μορφή πλησιάζει",
+    "biological-infectious": "Πέρα από τον πρώτο ξενιστή",
+    "sentient-mind_affecting": "Νόες που εισχωρούν στον δικό μας"
   },
   "hr": {
     "humanoid": "Gotovo ljudi",
@@ -197,7 +273,11 @@
     "sentient": "Vlastita volja",
     "mind_affecting-biological": "Kad život mijenja um",
     "humanoid-mind_affecting": "Poznato lice u tvojim mislima",
-    "sentient-hostile": "Neprijatelj ima plan"
+    "sentient-hostile": "Neprijatelj ima plan",
+    "humanoid-biological": "Drugi život u ljudskom obliku",
+    "humanoid-hostile": "Približava se ljudski lik",
+    "biological-infectious": "Izvan prvog domaćina",
+    "sentient-mind_affecting": "Umovi koji prodiru u naše misli"
   },
   "hu": {
     "humanoid": "Majdnem emberek",
@@ -207,7 +287,11 @@
     "sentient": "Önálló akarat",
     "mind_affecting-biological": "Amikor az élet megváltoztatja az elmét",
     "humanoid-mind_affecting": "Ismerős arc a gondolataidban",
-    "sentient-hostile": "Az ellenségnek is van terve"
+    "sentient-hostile": "Az ellenségnek is van terve",
+    "humanoid-biological": "Másfajta élet emberi alakban",
+    "humanoid-hostile": "Egy emberalak közeledik",
+    "biological-infectious": "Az első gazdatesten túl",
+    "sentient-mind_affecting": "Elmék, amelyek behatolnak a gondolatainkba"
   },
   "nl": {
     "humanoid": "Bijna menselijk",
@@ -217,7 +301,11 @@
     "sentient": "Een eigen wil",
     "mind_affecting-biological": "Als het leven je geest verandert",
     "humanoid-mind_affecting": "Een bekend gezicht in je gedachten",
-    "sentient-hostile": "De vijand heeft een plan"
+    "sentient-hostile": "De vijand heeft een plan",
+    "humanoid-biological": "Ander leven in menselijke gedaante",
+    "humanoid-hostile": "Een menselijke gestalte komt dichterbij",
+    "biological-infectious": "Voorbij de eerste gastheer",
+    "sentient-mind_affecting": "Gedachten die de onze binnendringen"
   },
   "nb": {
     "humanoid": "Nesten mennesker",
@@ -227,7 +315,11 @@
     "sentient": "En egen vilje",
     "mind_affecting-biological": "Når livet påvirker sinnet",
     "humanoid-mind_affecting": "Et kjent ansikt i tankene dine",
-    "sentient-hostile": "Fienden har en plan"
+    "sentient-hostile": "Fienden har en plan",
+    "humanoid-biological": "Annet liv i menneskeskikkelse",
+    "humanoid-hostile": "En menneskeskikkelse nærmer seg",
+    "biological-infectious": "Utenfor den første verten",
+    "sentient-mind_affecting": "Sinn som trenger inn i tankene våre"
   },
   "ro": {
     "humanoid": "Aproape oameni",
@@ -237,7 +329,11 @@
     "sentient": "O voință proprie",
     "mind_affecting-biological": "Când viața schimbă mintea",
     "humanoid-mind_affecting": "Un chip cunoscut în gândurile tale",
-    "sentient-hostile": "Inamicul are un plan"
+    "sentient-hostile": "Inamicul are un plan",
+    "humanoid-biological": "O altă viață în chip de om",
+    "humanoid-hostile": "O siluetă umană se apropie",
+    "biological-infectious": "Dincolo de prima gazdă",
+    "sentient-mind_affecting": "Minți care pătrund în gândurile noastre"
   },
   "sl": {
     "humanoid": "Skoraj ljudje",
@@ -247,7 +343,11 @@
     "sentient": "Lastna volja",
     "mind_affecting-biological": "Ko življenje spreminja um",
     "humanoid-mind_affecting": "Znan obraz v tvojih mislih",
-    "sentient-hostile": "Sovražnik ima načrt"
+    "sentient-hostile": "Sovražnik ima načrt",
+    "humanoid-biological": "Drugačno življenje v človeški podobi",
+    "humanoid-hostile": "Približuje se človeška postava",
+    "biological-infectious": "Onkraj prvega gostitelja",
+    "sentient-mind_affecting": "Umi, ki prodirajo v naše misli"
   },
   "sv": {
     "humanoid": "Nästan människor",
@@ -257,7 +357,11 @@
     "sentient": "En egen vilja",
     "mind_affecting-biological": "När livet påverkar sinnet",
     "humanoid-mind_affecting": "Ett bekant ansikte i dina tankar",
-    "sentient-hostile": "Fienden har en plan"
+    "sentient-hostile": "Fienden har en plan",
+    "humanoid-biological": "Annat liv i mänsklig gestalt",
+    "humanoid-hostile": "En mänsklig gestalt närmar sig",
+    "biological-infectious": "Bortom den första värden",
+    "sentient-mind_affecting": "Sinnen som tränger in i våra tankar"
   },
   "tr": {
     "humanoid": "Neredeyse insan",
@@ -267,6 +371,10 @@
     "sentient": "Kendi iradesiyle",
     "mind_affecting-biological": "Zihni değiştiren canlılar",
     "humanoid-mind_affecting": "Zihnindeki tanıdık yüz",
-    "sentient-hostile": "Düşmanın bir planı var"
+    "sentient-hostile": "Düşmanın bir planı var",
+    "humanoid-biological": "İnsan biçiminde başka bir yaşam",
+    "humanoid-hostile": "Bir insan silueti yaklaşıyor",
+    "biological-infectious": "İlk konağın ötesinde",
+    "sentient-mind_affecting": "Düşüncelerimize sızan zihinler"
   }
 }

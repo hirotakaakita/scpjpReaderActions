@@ -632,8 +632,8 @@
       "id": "weekly-009",
       "themeId": "humanoid-biological",
       "publishedAt": "2027-01-06T10:00:00.000Z",
-      "title": "Emberalak × Biológia",
-      "introduction": "Fedezze fel a(z) „Emberalak × Biológia” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
+      "title": "Másfajta élet emberi alakban",
+      "introduction": "Két kéz, két láb és egy ismerős arc. Minél többet tudunk meg e lények életéről, annál nehezebb embernek nevezni őket.",
       "coverImage": "features/images/weekly-009-v1.png",
       "articles": [
         {
@@ -725,7 +725,7 @@
       "id": "weekly-010",
       "themeId": "humanoid-hostile",
       "publishedAt": "2027-01-13T10:00:00.000Z",
-      "title": "Emberalak × Ellenségesség",
+      "title": "Egy emberalak közeledik",
       "introduction": "Fedezze fel a(z) „Emberalak × Ellenségesség” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
       "coverImage": "features/images/weekly-010-v1.png",
       "articles": [
@@ -787,7 +787,7 @@
       "id": "weekly-011",
       "themeId": "biological-infectious",
       "publishedAt": "2027-01-20T10:00:00.000Z",
-      "title": "Biológia × Fertőzés",
+      "title": "Az első gazdatesten túl",
       "introduction": "Fedezze fel a(z) „Biológia × Fertőzés” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
       "coverImage": "features/images/weekly-011-v1.png",
       "articles": [
@@ -870,7 +870,7 @@
       "id": "weekly-012",
       "themeId": "sentient-mind_affecting",
       "publishedAt": "2027-01-27T10:00:00.000Z",
-      "title": "Értelem × Elmebefolyásolás",
+      "title": "Elmék, amelyek behatolnak a gondolatainkba",
       "introduction": "Fedezze fel a(z) „Értelem × Elmebefolyásolás” témát, és hasonlítsa össze ezen anomáliák közös és eltérő jellemzőit.",
       "coverImage": "features/images/weekly-012-v1.png",
       "articles": [

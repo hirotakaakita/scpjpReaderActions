@@ -762,8 +762,8 @@
       "id": "weekly-009",
       "themeId": "humanoid-biological",
       "publishedAt": "2027-01-06T10:00:00.000Z",
-      "title": "Humanoidní × Biologické",
-      "introduction": "Prozkoumejte téma „Humanoidní × Biologické“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
+      "title": "Jiný život v lidské podobě",
+      "introduction": "Dvě ruce, dvě nohy, známá tvář. Čím víc ale víme o životě těchto bytostí, tím těžší je nazývat je lidmi.",
       "coverImage": "features/images/weekly-009-v1.png",
       "articles": [
         {
@@ -860,7 +860,7 @@
       "id": "weekly-010",
       "themeId": "humanoid-hostile",
       "publishedAt": "2027-01-13T10:00:00.000Z",
-      "title": "Humanoidní × Nepřátelské",
+      "title": "Blíží se lidská postava",
       "introduction": "Prozkoumejte téma „Humanoidní × Nepřátelské“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
       "coverImage": "features/images/weekly-010-v1.png",
       "articles": [
@@ -958,7 +958,7 @@
       "id": "weekly-011",
       "themeId": "biological-infectious",
       "publishedAt": "2027-01-20T10:00:00.000Z",
-      "title": "Biologické × Infekční",
+      "title": "Za hranicemi prvního hostitele",
       "introduction": "Prozkoumejte téma „Biologické × Infekční“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
       "coverImage": "features/images/weekly-011-v1.png",
       "articles": [
@@ -1053,7 +1053,7 @@
       "id": "weekly-012",
       "themeId": "sentient-mind_affecting",
       "publishedAt": "2027-01-27T10:00:00.000Z",
-      "title": "Vědomé × Ovlivnění mysli",
+      "title": "Mysli, které pronikají do té naší",
       "introduction": "Prozkoumejte téma „Vědomé × Ovlivnění mysli“ a porovnejte podobnosti a rozdíly mezi těmito anomáliemi.",
       "coverImage": "features/images/weekly-012-v1.png",
       "articles": [

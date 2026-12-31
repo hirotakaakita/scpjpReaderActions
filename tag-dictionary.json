@@ -2859,7 +2859,36 @@
       "aliases": [
         "auditory"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Auditory",
+        "ja": "聴覚",
+        "zh": "听觉性",
+        "zh-Hant": "聽覺性",
+        "ko": "청각",
+        "fr": "Auditif",
+        "de": "Akustisch",
+        "es": "Auditivo",
+        "it": "Uditivo",
+        "pt": "Auditivo",
+        "pl": "Słuchowe",
+        "ru": "Слуховой",
+        "uk": "Слуховий",
+        "ar": "سمعي",
+        "cs": "Sluchové",
+        "cy": "Clywedol",
+        "da": "Auditiv",
+        "el": "Ακουστικό",
+        "hr": "Slušno",
+        "hu": "Hallási",
+        "nl": "Auditief",
+        "nb": "Auditiv",
+        "ro": "Auditiv",
+        "sl": "Slušno",
+        "sv": "Auditiv",
+        "th": "การได้ยิน",
+        "tr": "İşitsel",
+        "vi": "Thính giác"
+      }
     },
     "aufzeichnung": {
       "aliases": [
@@ -3003,7 +3032,36 @@
       "aliases": [
         "autonomous"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Autonomous",
+        "ja": "自律",
+        "zh": "自主",
+        "zh-Hant": "自主",
+        "ko": "자율",
+        "fr": "Autonome",
+        "de": "Autonom",
+        "es": "Autónomo",
+        "it": "Autonomo",
+        "pt": "Autônomo",
+        "pl": "Autonomiczne",
+        "ru": "Автономный",
+        "uk": "Автономний",
+        "ar": "مستقل",
+        "cs": "Autonomní",
+        "cy": "Ymreolaethol",
+        "da": "Selvstændig",
+        "el": "Αυτόνομο",
+        "hr": "Autonomno",
+        "hu": "Önálló",
+        "nl": "Autonoom",
+        "nb": "Selvstendig",
+        "ro": "Autonom",
+        "sl": "Samostojno",
+        "sv": "Självständig",
+        "th": "ทำงานได้เอง",
+        "tr": "Özerk",
+        "vi": "Tự chủ"
+      }
     },
     "autonomousyay": {
       "aliases": [
@@ -3471,7 +3529,36 @@
       "aliases": [
         "bezpieczne"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Safe",
+        "ja": "Safe",
+        "zh": "Safe",
+        "zh-Hant": "Safe",
+        "ko": "안전",
+        "fr": "Sûr",
+        "de": "Sicher",
+        "es": "Seguro",
+        "it": "Safe",
+        "pt": "Seguro",
+        "pl": "Bezpieczne",
+        "ru": "Безопасный",
+        "uk": "Безпечний",
+        "ar": "آمن",
+        "cs": "Safe",
+        "cy": "Diogel",
+        "da": "Sikker",
+        "el": "Ασφαλές",
+        "hr": "Sigurno",
+        "hu": "Biztonságos",
+        "nl": "Veilig",
+        "nb": "Trygg",
+        "ro": "Sigur",
+        "sl": "Varno",
+        "sv": "Säker",
+        "th": "Safe",
+        "tr": "Güvenli",
+        "vi": "Safe"
+      }
     },
     "bezpiecznie": {
       "aliases": [
@@ -4370,7 +4457,36 @@
       "aliases": [
         "cadaver"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Cadaver",
+        "ja": "死体",
+        "zh": "尸体",
+        "zh-Hant": "屍體",
+        "ko": "시체",
+        "fr": "Cadavre",
+        "de": "Leiche",
+        "es": "Cadáver",
+        "it": "Cadavere",
+        "pt": "Cadáver",
+        "pl": "Zwłoki",
+        "ru": "Труп",
+        "uk": "Труп",
+        "ar": "جثة",
+        "cs": "Mrtvola",
+        "cy": "Corff marw",
+        "da": "Lig",
+        "el": "Πτώμα",
+        "hr": "Leš",
+        "hu": "Holttest",
+        "nl": "Lijk",
+        "nb": "Lik",
+        "ro": "Cadavru",
+        "sl": "Truplo",
+        "sv": "Lik",
+        "th": "ศพ",
+        "tr": "Ceset",
+        "vi": "Thi thể"
+      }
     },
     "cadavere": {
       "aliases": [
@@ -5533,7 +5649,36 @@
       "aliases": [
         "cognitohazard"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Cognitohazard",
+        "ja": "認識災害",
+        "zh": "认知危害",
+        "zh-Hant": "認知危害",
+        "ko": "인지재해",
+        "fr": "Danger cognitif",
+        "de": "Kognitive Gefahr",
+        "es": "Peligro cognitivo",
+        "it": "Rischio cognitivo",
+        "pt": "Perigo cognitivo",
+        "pl": "Zagrożenie poznawcze",
+        "ru": "Когнитивная угроза",
+        "uk": "Когнітивна загроза",
+        "ar": "خطر إدراكي",
+        "cs": "Kognitivní nebezpečí",
+        "cy": "Perygl gwybyddol",
+        "da": "Kognitiv fare",
+        "el": "Γνωστικός κίνδυνος",
+        "hr": "Kognitivna opasnost",
+        "hu": "Kognitív veszély",
+        "nl": "Cognitief gevaar",
+        "nb": "Kognitiv fare",
+        "ro": "Pericol cognitiv",
+        "sl": "Kognitivna nevarnost",
+        "sv": "Kognitiv fara",
+        "th": "ภัยทางการรับรู้",
+        "tr": "Bilişsel tehlike",
+        "vi": "Nguy cơ nhận thức"
+      }
     },
     "cognitohazardcompulsion": {
       "aliases": [
@@ -5808,7 +5953,36 @@
       "aliases": [
         "computer"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Computer",
+        "ja": "コンピューター",
+        "zh": "计算机",
+        "zh-Hant": "電腦",
+        "ko": "컴퓨터",
+        "fr": "Ordinateur",
+        "de": "Computer",
+        "es": "Computadora",
+        "it": "Computer",
+        "pt": "Computador",
+        "pl": "Komputer",
+        "ru": "Компьютер",
+        "uk": "Комп’ютер",
+        "ar": "حاسوب",
+        "cs": "Počítač",
+        "cy": "Cyfrifiadur",
+        "da": "Computer",
+        "el": "Υπολογιστής",
+        "hr": "Računalo",
+        "hu": "Számítógép",
+        "nl": "Computer",
+        "nb": "Datamaskin",
+        "ro": "Calculator",
+        "sl": "Računalnik",
+        "sv": "Dator",
+        "th": "คอมพิวเตอร์",
+        "tr": "Bilgisayar",
+        "vi": "Máy tính"
+      }
     },
     "con-jam2018": {
       "aliases": [
@@ -11327,19 +11501,106 @@
       "aliases": [
         "euclid"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Euclid",
+        "ja": "Euclid",
+        "zh": "Euclid",
+        "zh-Hant": "Euclid",
+        "ko": "유클리드",
+        "fr": "Euclide",
+        "de": "Euclid",
+        "es": "Euclid",
+        "it": "Euclid",
+        "pt": "Euclídeo",
+        "pl": "Euclid",
+        "ru": "Евклид",
+        "uk": "Евклід",
+        "ar": "إقليدس",
+        "cs": "Euclid",
+        "cy": "Euclid",
+        "da": "Euclid",
+        "el": "Ευκλείδης",
+        "hr": "Euclid",
+        "hu": "Euclid",
+        "nl": "Euclid",
+        "nb": "Euclid",
+        "ro": "Euclid",
+        "sl": "Euclid",
+        "sv": "Euclid",
+        "th": "Euclid",
+        "tr": "Euclid",
+        "vi": "Euclid"
+      }
     },
     "euclide": {
       "aliases": [
         "euclide"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Euclid",
+        "ja": "Euclid",
+        "zh": "Euclid",
+        "zh-Hant": "Euclid",
+        "ko": "유클리드",
+        "fr": "Euclide",
+        "de": "Euclid",
+        "es": "Euclid",
+        "it": "Euclid",
+        "pt": "Euclídeo",
+        "pl": "Euclid",
+        "ru": "Евклид",
+        "uk": "Евклід",
+        "ar": "إقليدس",
+        "cs": "Euclid",
+        "cy": "Euclid",
+        "da": "Euclid",
+        "el": "Ευκλείδης",
+        "hr": "Euclid",
+        "hu": "Euclid",
+        "nl": "Euclid",
+        "nb": "Euclid",
+        "ro": "Euclid",
+        "sl": "Euclid",
+        "sv": "Euclid",
+        "th": "Euclid",
+        "tr": "Euclid",
+        "vi": "Euclid"
+      }
     },
     "euclideo": {
       "aliases": [
         "euclideo"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Euclid",
+        "ja": "Euclid",
+        "zh": "Euclid",
+        "zh-Hant": "Euclid",
+        "ko": "유클리드",
+        "fr": "Euclide",
+        "de": "Euclid",
+        "es": "Euclid",
+        "it": "Euclid",
+        "pt": "Euclídeo",
+        "pl": "Euclid",
+        "ru": "Евклид",
+        "uk": "Евклід",
+        "ar": "إقليدس",
+        "cs": "Euclid",
+        "cy": "Euclid",
+        "da": "Euclid",
+        "el": "Ευκλείδης",
+        "hr": "Euclid",
+        "hu": "Euclid",
+        "nl": "Euclid",
+        "nb": "Euclid",
+        "ro": "Euclid",
+        "sl": "Euclid",
+        "sv": "Euclid",
+        "th": "Euclid",
+        "tr": "Euclid",
+        "vi": "Euclid"
+      }
     },
     "euclidyay": {
       "aliases": [
@@ -11531,7 +11792,36 @@
       "aliases": [
         "extradimensional"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Extradimensional",
+        "ja": "異次元",
+        "zh": "超维度",
+        "zh-Hant": "超維度",
+        "ko": "외차원",
+        "fr": "Extradimensionnel",
+        "de": "Extradimensional",
+        "es": "Extradimensional",
+        "it": "Extradimensionale",
+        "pt": "Extradimensional",
+        "pl": "Pozawymiarowe",
+        "ru": "Внепространственный",
+        "uk": "Позавимірний",
+        "ar": "من بُعد آخر",
+        "cs": "Mimodimenzionální",
+        "cy": "O ddimensiwn arall",
+        "da": "Fra en anden dimension",
+        "el": "Εξωδιαστατικό",
+        "hr": "Iz druge dimenzije",
+        "hu": "Más dimenzióból",
+        "nl": "Uit een andere dimensie",
+        "nb": "Fra en annen dimensjon",
+        "ro": "Extradimensional",
+        "sl": "Iz druge dimenzije",
+        "sv": "Från en annan dimension",
+        "th": "จากมิติอื่น",
+        "tr": "Boyut ötesi",
+        "vi": "Ngoài chiều không gian"
+      }
     },
     "extradimensional-entities": {
       "aliases": [
@@ -14078,7 +14368,36 @@
       "aliases": [
         "historical"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Historical",
+        "ja": "歴史",
+        "zh": "历史性",
+        "zh-Hant": "歷史性",
+        "ko": "역사",
+        "fr": "Historique",
+        "de": "Historisch",
+        "es": "Histórico",
+        "it": "Storico",
+        "pt": "Histórico",
+        "pl": "Historyczne",
+        "ru": "Исторический",
+        "uk": "Історичний",
+        "ar": "تاريخي",
+        "cs": "Historické",
+        "cy": "Hanesyddol",
+        "da": "Historisk",
+        "el": "Ιστορικό",
+        "hr": "Povijesno",
+        "hu": "Történelmi",
+        "nl": "Historisch",
+        "nb": "Historisk",
+        "ro": "Istoric",
+        "sl": "Zgodovinsko",
+        "sv": "Historisk",
+        "th": "ประวัติศาสตร์",
+        "tr": "Tarihî",
+        "vi": "Lịch sử"
+      }
     },
     "historique": {
       "aliases": [
@@ -14450,7 +14769,36 @@
       "aliases": [
         "humanoide"
       ],
-      "labels": {}
+      "labels": {
+        "cs": "Humanoidní",
+        "de": "Humanoid",
+        "en": "Humanoid",
+        "es": "Humanoide",
+        "fr": "Humanoïde",
+        "it": "Umanoide",
+        "ja": "人間型",
+        "ko": "인간형",
+        "pl": "Humanoidalny",
+        "pt": "Humanoide",
+        "th": "รูปร่างมนุษย์",
+        "uk": "Гуманоїд",
+        "vi": "Hình người",
+        "zh": "人形",
+        "zh-Hant": "人形",
+        "ru": "Гуманоид",
+        "ar": "بشري الشكل",
+        "cy": "Dynolffurf",
+        "da": "Menneskelignende",
+        "el": "Ανθρωπόμορφα",
+        "hu": "Emberalak",
+        "nl": "Mensachtig",
+        "nb": "Menneskelignende",
+        "ro": "Umanoid",
+        "hr": "Čovjekoliki",
+        "sl": "Človeku podobni",
+        "sv": "Människoliknande",
+        "tr": "İnsansı"
+      }
     },
     "humoristique": {
       "aliases": [
@@ -16609,7 +16957,36 @@
       "aliases": [
         "keter"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Keter",
+        "ja": "Keter",
+        "zh": "Keter",
+        "zh-Hant": "Keter",
+        "ko": "케테르",
+        "fr": "Keter",
+        "de": "Keter",
+        "es": "Keter",
+        "it": "Keter",
+        "pt": "Keter",
+        "pl": "Keter",
+        "ru": "Кетер",
+        "uk": "Кетер",
+        "ar": "كيتر",
+        "cs": "Keter",
+        "cy": "Keter",
+        "da": "Keter",
+        "el": "Keter",
+        "hr": "Keter",
+        "hu": "Keter",
+        "nl": "Keter",
+        "nb": "Keter",
+        "ro": "Keter",
+        "sl": "Keter",
+        "sv": "Keter",
+        "th": "Keter",
+        "tr": "Keter",
+        "vi": "Keter"
+      }
     },
     "key": {
       "aliases": [
@@ -17868,7 +18245,36 @@
       "aliases": [
         "location"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Location",
+        "ja": "場所",
+        "zh": "地点",
+        "zh-Hant": "地點",
+        "ko": "장소",
+        "fr": "Lieu",
+        "de": "Ort",
+        "es": "Lugar",
+        "it": "Luogo",
+        "pt": "Local",
+        "pl": "Miejsce",
+        "ru": "Место",
+        "uk": "Місце",
+        "ar": "موقع",
+        "cs": "Místo",
+        "cy": "Lleoliad",
+        "da": "Sted",
+        "el": "Τοποθεσία",
+        "hr": "Lokacija",
+        "hu": "Helyszín",
+        "nl": "Locatie",
+        "nb": "Sted",
+        "ro": "Loc",
+        "sl": "Lokacija",
+        "sv": "Plats",
+        "th": "สถานที่",
+        "tr": "Konum",
+        "vi": "Địa điểm"
+      }
     },
     "lofia": {
       "aliases": [
@@ -18876,7 +19282,36 @@
       "aliases": [
         "memory-affecting"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Memory-affecting",
+        "ja": "記憶影響",
+        "zh": "记忆影响",
+        "zh-Hant": "記憶影響",
+        "ko": "기억 영향",
+        "fr": "Affecte la mémoire",
+        "de": "Gedächtnisbeeinflussend",
+        "es": "Afecta a la memoria",
+        "it": "Altera la memoria",
+        "pt": "Afeta a memória",
+        "pl": "Wpływ na pamięć",
+        "ru": "Влияние на память",
+        "uk": "Вплив на пам’ять",
+        "ar": "يؤثر في الذاكرة",
+        "cs": "Ovlivňuje paměť",
+        "cy": "Yn effeithio ar y cof",
+        "da": "Påvirker hukommelsen",
+        "el": "Επίδραση στη μνήμη",
+        "hr": "Utjecaj na pamćenje",
+        "hu": "Emlékezetre ható",
+        "nl": "Beïnvloedt het geheugen",
+        "nb": "Påvirker hukommelsen",
+        "ro": "Afectează memoria",
+        "sl": "Vpliv na spomin",
+        "sv": "Påverkar minnet",
+        "th": "ส่งผลต่อความทรงจำ",
+        "tr": "Hafızayı etkileyen",
+        "vi": "Ảnh hưởng trí nhớ"
+      }
     },
     "memory-invloed": {
       "aliases": [
@@ -20101,13 +20536,71 @@
       "aliases": [
         "neutralizado"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Neutralized",
+        "ja": "Neutralized",
+        "zh": "无效化",
+        "zh-Hant": "無效化",
+        "ko": "무효",
+        "fr": "Neutralisé",
+        "de": "Neutralisiert",
+        "es": "Neutralizado",
+        "it": "Neutralizzato",
+        "pt": "Neutralizado",
+        "pl": "Zneutralizowane",
+        "ru": "Нейтрализованный",
+        "uk": "Нейтралізований",
+        "ar": "تم تحييده",
+        "cs": "Neutralizováno",
+        "cy": "Wedi’i niwtraleiddio",
+        "da": "Neutraliseret",
+        "el": "Εξουδετερωμένο",
+        "hr": "Neutralizirano",
+        "hu": "Semlegesített",
+        "nl": "Geneutraliseerd",
+        "nb": "Nøytralisert",
+        "ro": "Neutralizat",
+        "sl": "Nevtralizirano",
+        "sv": "Neutraliserad",
+        "th": "ถูกทำให้หมดสภาพ",
+        "tr": "Etkisiz hâle getirilmiş",
+        "vi": "Đã vô hiệu hóa"
+      }
     },
     "neutralized": {
       "aliases": [
         "neutralized"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Neutralized",
+        "ja": "Neutralized",
+        "zh": "无效化",
+        "zh-Hant": "無效化",
+        "ko": "무효",
+        "fr": "Neutralisé",
+        "de": "Neutralisiert",
+        "es": "Neutralizado",
+        "it": "Neutralizzato",
+        "pt": "Neutralizado",
+        "pl": "Zneutralizowane",
+        "ru": "Нейтрализованный",
+        "uk": "Нейтралізований",
+        "ar": "تم تحييده",
+        "cs": "Neutralizováno",
+        "cy": "Wedi’i niwtraleiddio",
+        "da": "Neutraliseret",
+        "el": "Εξουδετερωμένο",
+        "hr": "Neutralizirano",
+        "hu": "Semlegesített",
+        "nl": "Geneutraliseerd",
+        "nb": "Nøytralisert",
+        "ro": "Neutralizat",
+        "sl": "Nevtralizirano",
+        "sv": "Neutraliserad",
+        "th": "ถูกทำให้หมดสภาพ",
+        "tr": "Etkisiz hâle getirilmiş",
+        "vi": "Đã vô hiệu hóa"
+      }
     },
     "neutralizovano": {
       "aliases": [
@@ -20119,7 +20612,36 @@
       "aliases": [
         "neutralizzato"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Neutralized",
+        "ja": "Neutralized",
+        "zh": "无效化",
+        "zh-Hant": "無效化",
+        "ko": "무효",
+        "fr": "Neutralisé",
+        "de": "Neutralisiert",
+        "es": "Neutralizado",
+        "it": "Neutralizzato",
+        "pt": "Neutralizado",
+        "pl": "Zneutralizowane",
+        "ru": "Нейтрализованный",
+        "uk": "Нейтралізований",
+        "ar": "تم تحييده",
+        "cs": "Neutralizováno",
+        "cy": "Wedi’i niwtraleiddio",
+        "da": "Neutraliseret",
+        "el": "Εξουδετερωμένο",
+        "hr": "Neutralizirano",
+        "hu": "Semlegesített",
+        "nl": "Geneutraliseerd",
+        "nb": "Nøytralisert",
+        "ro": "Neutralizat",
+        "sl": "Nevtralizirano",
+        "sv": "Neutraliserad",
+        "th": "ถูกทำให้หมดสภาพ",
+        "tr": "Etkisiz hâle getirilmiş",
+        "vi": "Đã vô hiệu hóa"
+      }
     },
     "neverwere": {
       "aliases": [
@@ -20215,7 +20737,36 @@
       "aliases": [
         "niezabezpieczone"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Uncontained",
+        "ja": "未収容",
+        "zh": "未收容",
+        "zh-Hant": "未收容",
+        "ko": "미격리",
+        "fr": "Non confiné",
+        "de": "Nicht eingedämmt",
+        "es": "Sin contener",
+        "it": "Non contenuto",
+        "pt": "Não contido",
+        "pl": "Niezabezpieczone",
+        "ru": "Не содержится",
+        "uk": "Не утримується",
+        "ar": "غير محتوى",
+        "cs": "Nezajištěno",
+        "cy": "Heb ei gyfyngu",
+        "da": "Ikke indesluttet",
+        "el": "Εκτός περιορισμού",
+        "hr": "Izvan nadzora",
+        "hu": "Nincs elzárva",
+        "nl": "Niet ingesloten",
+        "nb": "Ikke innesluttet",
+        "ro": "Neizolat",
+        "sl": "Nezadržano",
+        "sv": "Inte innesluten",
+        "th": "ยังไม่ได้กักกัน",
+        "tr": "Muhafaza altında değil",
+        "vi": "Chưa quản thúc"
+      }
     },
     "niezniszczalne": {
       "aliases": [
@@ -24211,7 +24762,36 @@
       "aliases": [
         "religious"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Religious",
+        "ja": "宗教",
+        "zh": "宗教",
+        "zh-Hant": "宗教",
+        "ko": "종교",
+        "fr": "Religieux",
+        "de": "Religiös",
+        "es": "Religioso",
+        "it": "Religioso",
+        "pt": "Religioso",
+        "pl": "Religijne",
+        "ru": "Религиозный",
+        "uk": "Релігійний",
+        "ar": "ديني",
+        "cs": "Náboženské",
+        "cy": "Crefyddol",
+        "da": "Religiøs",
+        "el": "Θρησκευτικό",
+        "hr": "Vjersko",
+        "hu": "Vallási",
+        "nl": "Religieus",
+        "nb": "Religiøs",
+        "ro": "Religios",
+        "sl": "Versko",
+        "sv": "Religiös",
+        "th": "ศาสนา",
+        "tr": "Dinî",
+        "vi": "Tôn giáo"
+      }
     },
     "religious-fiction": {
       "aliases": [
@@ -25093,7 +25673,36 @@
       "aliases": [
         "safe"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Safe",
+        "ja": "Safe",
+        "zh": "Safe",
+        "zh-Hant": "Safe",
+        "ko": "안전",
+        "fr": "Sûr",
+        "de": "Sicher",
+        "es": "Seguro",
+        "it": "Safe",
+        "pt": "Seguro",
+        "pl": "Bezpieczne",
+        "ru": "Безопасный",
+        "uk": "Безпечний",
+        "ar": "آمن",
+        "cs": "Safe",
+        "cy": "Diogel",
+        "da": "Sikker",
+        "el": "Ασφαλές",
+        "hr": "Sigurno",
+        "hu": "Biztonságos",
+        "nl": "Veilig",
+        "nb": "Trygg",
+        "ro": "Sigur",
+        "sl": "Varno",
+        "sv": "Säker",
+        "th": "Safe",
+        "tr": "Güvenli",
+        "vi": "Safe"
+      }
     },
     "saffiro": {
       "aliases": [
@@ -25932,7 +26541,36 @@
       "aliases": [
         "seguro"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Safe",
+        "ja": "Safe",
+        "zh": "Safe",
+        "zh-Hant": "Safe",
+        "ko": "안전",
+        "fr": "Sûr",
+        "de": "Sicher",
+        "es": "Seguro",
+        "it": "Safe",
+        "pt": "Seguro",
+        "pl": "Bezpieczne",
+        "ru": "Безопасный",
+        "uk": "Безпечний",
+        "ar": "آمن",
+        "cs": "Safe",
+        "cy": "Diogel",
+        "da": "Sikker",
+        "el": "Ασφαλές",
+        "hr": "Sigurno",
+        "hu": "Biztonságos",
+        "nl": "Veilig",
+        "nb": "Trygg",
+        "ro": "Sigur",
+        "sl": "Varno",
+        "sv": "Säker",
+        "th": "Safe",
+        "tr": "Güvenli",
+        "vi": "Safe"
+      }
     },
     "sekiryu-club": {
       "aliases": [
@@ -26383,7 +27021,36 @@
       "aliases": [
         "sicher"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Safe",
+        "ja": "Safe",
+        "zh": "Safe",
+        "zh-Hant": "Safe",
+        "ko": "안전",
+        "fr": "Sûr",
+        "de": "Sicher",
+        "es": "Seguro",
+        "it": "Safe",
+        "pt": "Seguro",
+        "pl": "Bezpieczne",
+        "ru": "Безопасный",
+        "uk": "Безпечний",
+        "ar": "آمن",
+        "cs": "Safe",
+        "cy": "Diogel",
+        "da": "Sikker",
+        "el": "Ασφαλές",
+        "hr": "Sigurno",
+        "hu": "Biztonságos",
+        "nl": "Veilig",
+        "nb": "Trygg",
+        "ro": "Sigur",
+        "sl": "Varno",
+        "sv": "Säker",
+        "th": "Safe",
+        "tr": "Güvenli",
+        "vi": "Safe"
+      }
     },
     "sicuro": {
       "aliases": [
@@ -28416,7 +29083,36 @@
       "aliases": [
         "睡眠"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Sleep",
+        "ja": "睡眠",
+        "zh": "睡眠",
+        "zh-Hant": "睡眠",
+        "ko": "수면",
+        "fr": "Sommeil",
+        "de": "Schlaf",
+        "es": "Sueño",
+        "it": "Sonno",
+        "pl": "Sen",
+        "pt": "Sono",
+        "ru": "Сон",
+        "uk": "Сон",
+        "ar": "نوم",
+        "cs": "Spánek",
+        "cy": "Cwsg",
+        "da": "Søvn",
+        "el": "Ύπνος",
+        "hr": "Spavanje",
+        "hu": "Alvás",
+        "nb": "Søvn",
+        "nl": "Slaap",
+        "ro": "Somn",
+        "sl": "Spanje",
+        "sv": "Sömn",
+        "th": "การนอนหลับ",
+        "tr": "Uyku",
+        "vi": "Giấc ngủ"
+      }
     },
     "tag-013f8a0966dca0a01bd2d4c3": {
       "aliases": [
@@ -29105,7 +29801,36 @@
       "aliases": [
         "異次元"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Extradimensional",
+        "ja": "異次元",
+        "zh": "超维度",
+        "zh-Hant": "超維度",
+        "ko": "외차원",
+        "fr": "Extradimensionnel",
+        "de": "Extradimensional",
+        "es": "Extradimensional",
+        "it": "Extradimensionale",
+        "pt": "Extradimensional",
+        "pl": "Pozawymiarowe",
+        "ru": "Внепространственный",
+        "uk": "Позавимірний",
+        "ar": "من بُعد آخر",
+        "cs": "Mimodimenzionální",
+        "cy": "O ddimensiwn arall",
+        "da": "Fra en anden dimension",
+        "el": "Εξωδιαστατικό",
+        "hr": "Iz druge dimenzije",
+        "hu": "Más dimenzióból",
+        "nl": "Uit een andere dimensie",
+        "nb": "Fra en annen dimensjon",
+        "ro": "Extradimensional",
+        "sl": "Iz druge dimenzije",
+        "sv": "Från en annan dimension",
+        "th": "จากมิติอื่น",
+        "tr": "Boyut ötesi",
+        "vi": "Ngoài chiều không gian"
+      }
     },
     "tag-0501834e6d0739e40a91fb3e": {
       "aliases": [
@@ -30754,7 +31479,34 @@
         "класс:нейтрализованный"
       ],
       "labels": {
-        "ru": "класс:нейтрализованный"
+        "ru": "класс:нейтрализованный",
+        "en": "Neutralized",
+        "ja": "Neutralized",
+        "zh": "无效化",
+        "zh-Hant": "無效化",
+        "ko": "무효",
+        "fr": "Neutralisé",
+        "de": "Neutralisiert",
+        "es": "Neutralizado",
+        "it": "Neutralizzato",
+        "pt": "Neutralizado",
+        "pl": "Zneutralizowane",
+        "uk": "Нейтралізований",
+        "ar": "تم تحييده",
+        "cs": "Neutralizováno",
+        "cy": "Wedi’i niwtraleiddio",
+        "da": "Neutraliseret",
+        "el": "Εξουδετερωμένο",
+        "hr": "Neutralizirano",
+        "hu": "Semlegesített",
+        "nl": "Geneutraliseerd",
+        "nb": "Nøytralisert",
+        "ro": "Neutralizat",
+        "sl": "Nevtralizirano",
+        "sv": "Neutraliserad",
+        "th": "ถูกทำให้หมดสภาพ",
+        "tr": "Etkisiz hâle getirilmiş",
+        "vi": "Đã vô hiệu hóa"
       }
     },
     "tag-0da7644fa9c59629882ea54b": {
@@ -31655,7 +32407,36 @@
       "aliases": [
         "übersetzt"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Translation",
+        "ja": "翻訳作品",
+        "zh": "翻译",
+        "zh-Hant": "翻譯",
+        "ko": "번역",
+        "fr": "Traduction",
+        "de": "Übersetzung",
+        "es": "Traducción",
+        "it": "Traduzione",
+        "pt": "Tradução",
+        "pl": "Tłumaczenie",
+        "ru": "Перевод",
+        "uk": "Переклад",
+        "ar": "ترجمة",
+        "cs": "Překlad",
+        "cy": "Cyfieithiad",
+        "da": "Oversættelse",
+        "el": "Μετάφραση",
+        "hr": "Prijevod",
+        "hu": "Fordítás",
+        "nl": "Vertaling",
+        "nb": "Oversettelse",
+        "ro": "Traducere",
+        "sl": "Prevod",
+        "sv": "Översättning",
+        "th": "งานแปล",
+        "tr": "Çeviri",
+        "vi": "Bản dịch"
+      }
     },
     "tag-11fbe70ee020dda84915ecc3": {
       "aliases": [
@@ -31945,7 +32726,36 @@
       "aliases": [
         "敵対的"
       ],
-      "labels": {}
+      "labels": {
+        "cs": "Nepřátelské",
+        "de": "Feindselig",
+        "en": "Hostile",
+        "es": "Hostil",
+        "fr": "Hostile",
+        "it": "Ostile",
+        "ja": "敵対性",
+        "ko": "적대적",
+        "pl": "Wrogi",
+        "pt": "Hostil",
+        "th": "เป็นปรปักษ์",
+        "uk": "Вороже",
+        "vi": "Thù địch",
+        "zh": "敌对性",
+        "zh-Hant": "敵對性",
+        "ru": "Враждебное",
+        "ar": "العداء",
+        "cy": "Gelyniaeth",
+        "da": "Fjendtlighed",
+        "el": "Εχθρότητα",
+        "hu": "Ellenségesség",
+        "nl": "Vijandigheid",
+        "nb": "Fiendtlighet",
+        "ro": "Ostilitate",
+        "hr": "Neprijateljstvo",
+        "sl": "Sovražnost",
+        "sv": "Fientlighet",
+        "tr": "Düşmanlık"
+      }
     },
     "tag-137e8ee1b16f0ed96bc1d8b4": {
       "aliases": [
@@ -32231,7 +33041,36 @@
       "aliases": [
         "視覚"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Visual",
+        "ja": "視覚",
+        "zh": "视觉性",
+        "zh-Hant": "視覺性",
+        "ko": "시각",
+        "fr": "Visuel",
+        "de": "Visuell",
+        "es": "Visual",
+        "it": "Visivo",
+        "pt": "Visual",
+        "pl": "Wzrokowe",
+        "ru": "Зрительный",
+        "uk": "Зоровий",
+        "ar": "بصري",
+        "cs": "Zrakové",
+        "cy": "Gweledol",
+        "da": "Visuel",
+        "el": "Οπτικό",
+        "hr": "Vizualno",
+        "hu": "Vizuális",
+        "nl": "Visueel",
+        "nb": "Visuell",
+        "ro": "Vizual",
+        "sl": "Vidno",
+        "sv": "Visuell",
+        "th": "การมองเห็น",
+        "tr": "Görsel",
+        "vi": "Thị giác"
+      }
     },
     "tag-1507e5b4213f536cabd390e8": {
       "aliases": [
@@ -35590,7 +36429,36 @@
       "aliases": [
         "地点"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Location",
+        "ja": "場所",
+        "zh": "地点",
+        "zh-Hant": "地點",
+        "ko": "장소",
+        "fr": "Lieu",
+        "de": "Ort",
+        "es": "Lugar",
+        "it": "Luogo",
+        "pt": "Local",
+        "pl": "Miejsce",
+        "ru": "Место",
+        "uk": "Місце",
+        "ar": "موقع",
+        "cs": "Místo",
+        "cy": "Lleoliad",
+        "da": "Sted",
+        "el": "Τοποθεσία",
+        "hr": "Lokacija",
+        "hu": "Helyszín",
+        "nl": "Locatie",
+        "nb": "Sted",
+        "ro": "Loc",
+        "sl": "Lokacija",
+        "sv": "Plats",
+        "th": "สถานที่",
+        "tr": "Konum",
+        "vi": "Địa điểm"
+      }
     },
     "tag-254147aab51b14a287e221b9": {
       "aliases": [
@@ -35978,7 +36846,36 @@
       "aliases": [
         "建造物"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Building",
+        "ja": "建造物",
+        "zh": "建筑",
+        "zh-Hant": "建築",
+        "ko": "건축물",
+        "fr": "Bâtiment",
+        "de": "Gebäude",
+        "es": "Edificio",
+        "it": "Edificio",
+        "pl": "Budynek",
+        "pt": "Edifício",
+        "ru": "Здание",
+        "uk": "Будівля",
+        "ar": "مبنى",
+        "cs": "Budova",
+        "cy": "Adeilad",
+        "da": "Bygning",
+        "el": "Κτίριο",
+        "hr": "Zgrada",
+        "hu": "Épület",
+        "nb": "Bygning",
+        "nl": "Gebouw",
+        "ro": "Clădire",
+        "sl": "Stavba",
+        "sv": "Byggnad",
+        "th": "อาคาร",
+        "tr": "Bina",
+        "vi": "Tòa nhà"
+      }
     },
     "tag-2720398b199630461483b1cc": {
       "aliases": [
@@ -36364,7 +37261,36 @@
       "aliases": [
         "truyện"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Tale",
+        "ja": "Tale",
+        "zh": "故事",
+        "zh-Hant": "故事",
+        "ko": "이야기",
+        "fr": "Conte",
+        "de": "Erzählung",
+        "es": "Relato",
+        "it": "Racconto",
+        "pl": "Opowieść",
+        "pt": "Conto",
+        "ru": "Рассказ",
+        "uk": "Оповідання",
+        "ar": "قصة",
+        "cs": "Povídka",
+        "cy": "Stori",
+        "da": "Fortælling",
+        "el": "Διήγημα",
+        "hr": "Priča",
+        "hu": "Történet",
+        "nb": "Fortelling",
+        "nl": "Verhaal",
+        "ro": "Povestire",
+        "sl": "Zgodba",
+        "sv": "Berättelse",
+        "th": "เรื่องเล่า",
+        "tr": "Öykü",
+        "vi": "Truyện"
+      }
     },
     "tag-28fe47f76e2309c388d93f5c": {
       "aliases": [
@@ -37114,7 +38040,36 @@
       "aliases": [
         "计算机"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Computer",
+        "ja": "コンピューター",
+        "zh": "计算机",
+        "zh-Hant": "電腦",
+        "ko": "컴퓨터",
+        "fr": "Ordinateur",
+        "de": "Computer",
+        "es": "Computadora",
+        "it": "Computer",
+        "pt": "Computador",
+        "pl": "Komputer",
+        "ru": "Компьютер",
+        "uk": "Комп’ютер",
+        "ar": "حاسوب",
+        "cs": "Počítač",
+        "cy": "Cyfrifiadur",
+        "da": "Computer",
+        "el": "Υπολογιστής",
+        "hr": "Računalo",
+        "hu": "Számítógép",
+        "nl": "Computer",
+        "nb": "Datamaskin",
+        "ro": "Calculator",
+        "sl": "Računalnik",
+        "sv": "Dator",
+        "th": "คอมพิวเตอร์",
+        "tr": "Bilgisayar",
+        "vi": "Máy tính"
+      }
     },
     "tag-2c796a7ec02d152434e804cf": {
       "aliases": [
@@ -39614,7 +40569,36 @@
       "aliases": [
         "humanoïde"
       ],
-      "labels": {}
+      "labels": {
+        "cs": "Humanoidní",
+        "de": "Humanoid",
+        "en": "Humanoid",
+        "es": "Humanoide",
+        "fr": "Humanoïde",
+        "it": "Umanoide",
+        "ja": "人間型",
+        "ko": "인간형",
+        "pl": "Humanoidalny",
+        "pt": "Humanoide",
+        "th": "รูปร่างมนุษย์",
+        "uk": "Гуманоїд",
+        "vi": "Hình người",
+        "zh": "人形",
+        "zh-Hant": "人形",
+        "ru": "Гуманоид",
+        "ar": "بشري الشكل",
+        "cy": "Dynolffurf",
+        "da": "Menneskelignende",
+        "el": "Ανθρωπόμορφα",
+        "hu": "Emberalak",
+        "nl": "Mensachtig",
+        "nb": "Menneskelignende",
+        "ro": "Umanoid",
+        "hr": "Čovjekoliki",
+        "sl": "Človeku podobni",
+        "sv": "Människoliknande",
+        "tr": "İnsansı"
+      }
     },
     "tag-39f066e93f1bb0f07ed5a005": {
       "aliases": [
@@ -40296,7 +41280,36 @@
       "aliases": [
         "视觉性"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Visual",
+        "ja": "視覚",
+        "zh": "视觉性",
+        "zh-Hant": "視覺性",
+        "ko": "시각",
+        "fr": "Visuel",
+        "de": "Visuell",
+        "es": "Visual",
+        "it": "Visivo",
+        "pt": "Visual",
+        "pl": "Wzrokowe",
+        "ru": "Зрительный",
+        "uk": "Зоровий",
+        "ar": "بصري",
+        "cs": "Zrakové",
+        "cy": "Gweledol",
+        "da": "Visuel",
+        "el": "Οπτικό",
+        "hr": "Vizualno",
+        "hu": "Vizuális",
+        "nl": "Visueel",
+        "nb": "Visuell",
+        "ro": "Vizual",
+        "sl": "Vidno",
+        "sv": "Visuell",
+        "th": "การมองเห็น",
+        "tr": "Görsel",
+        "vi": "Thị giác"
+      }
     },
     "tag-3d30d18af2d8944809ede366": {
       "aliases": [
@@ -41027,7 +42040,36 @@
       "aliases": [
         "认知危害"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Cognitohazard",
+        "ja": "認識災害",
+        "zh": "认知危害",
+        "zh-Hant": "認知危害",
+        "ko": "인지재해",
+        "fr": "Danger cognitif",
+        "de": "Kognitive Gefahr",
+        "es": "Peligro cognitivo",
+        "it": "Rischio cognitivo",
+        "pt": "Perigo cognitivo",
+        "pl": "Zagrożenie poznawcze",
+        "ru": "Когнитивная угроза",
+        "uk": "Когнітивна загроза",
+        "ar": "خطر إدراكي",
+        "cs": "Kognitivní nebezpečí",
+        "cy": "Perygl gwybyddol",
+        "da": "Kognitiv fare",
+        "el": "Γνωστικός κίνδυνος",
+        "hr": "Kognitivna opasnost",
+        "hu": "Kognitív veszély",
+        "nl": "Cognitief gevaar",
+        "nb": "Kognitiv fare",
+        "ro": "Pericol cognitiv",
+        "sl": "Kognitivna nevarnost",
+        "sv": "Kognitiv fara",
+        "th": "ภัยทางการรับรู้",
+        "tr": "Bilişsel tehlike",
+        "vi": "Nguy cơ nhận thức"
+      }
     },
     "tag-414413d8a0c7e78be89dccb8": {
       "aliases": [
@@ -43266,7 +44308,36 @@
       "aliases": [
         "ホラー"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Horror",
+        "ja": "ホラー",
+        "zh": "恐怖",
+        "zh-Hant": "恐怖",
+        "ko": "공포",
+        "fr": "Horreur",
+        "de": "Horror",
+        "es": "Terror",
+        "it": "Orrore",
+        "pl": "Horror",
+        "pt": "Terror",
+        "ru": "Ужасы",
+        "uk": "Жахи",
+        "ar": "رعب",
+        "cs": "Horor",
+        "cy": "Arswyd",
+        "da": "Gys",
+        "el": "Τρόμος",
+        "hr": "Horor",
+        "hu": "Horror",
+        "nb": "Skrekk",
+        "nl": "Horror",
+        "ro": "Groază",
+        "sl": "Grozljivka",
+        "sv": "Skräck",
+        "th": "สยองขวัญ",
+        "tr": "Korku",
+        "vi": "Kinh dị"
+      }
     },
     "tag-4d239fb07d02f7ef0d318155": {
       "aliases": [
@@ -43864,7 +44935,36 @@
       "aliases": [
         "武器"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Weapon",
+        "ja": "武器",
+        "zh": "武器",
+        "zh-Hant": "武器",
+        "ko": "무기",
+        "fr": "Arme",
+        "de": "Waffe",
+        "es": "Arma",
+        "it": "Arma",
+        "pt": "Arma",
+        "pl": "Broń",
+        "ru": "Оружие",
+        "uk": "Зброя",
+        "ar": "سلاح",
+        "cs": "Zbraň",
+        "cy": "Arf",
+        "da": "Våben",
+        "el": "Όπλο",
+        "hr": "Oružje",
+        "hu": "Fegyver",
+        "nl": "Wapen",
+        "nb": "Våpen",
+        "ro": "Armă",
+        "sl": "Orožje",
+        "sv": "Vapen",
+        "th": "อาวุธ",
+        "tr": "Silah",
+        "vi": "Vũ khí"
+      }
     },
     "tag-4febee8a18fc106783b95984": {
       "aliases": [
@@ -44703,7 +45803,34 @@
         "класс:евклид"
       ],
       "labels": {
-        "ru": "класс:евклид"
+        "ru": "класс:евклид",
+        "en": "Euclid",
+        "ja": "Euclid",
+        "zh": "Euclid",
+        "zh-Hant": "Euclid",
+        "ko": "유클리드",
+        "fr": "Euclide",
+        "de": "Euclid",
+        "es": "Euclid",
+        "it": "Euclid",
+        "pt": "Euclídeo",
+        "pl": "Euclid",
+        "uk": "Евклід",
+        "ar": "إقليدس",
+        "cs": "Euclid",
+        "cy": "Euclid",
+        "da": "Euclid",
+        "el": "Ευκλείδης",
+        "hr": "Euclid",
+        "hu": "Euclid",
+        "nl": "Euclid",
+        "nb": "Euclid",
+        "ro": "Euclid",
+        "sl": "Euclid",
+        "sv": "Euclid",
+        "th": "Euclid",
+        "tr": "Euclid",
+        "vi": "Euclid"
       }
     },
     "tag-53d4ce1cc1094441f0c11e7e": {
@@ -44936,7 +46063,36 @@
       "aliases": [
         "共著"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Co-authored",
+        "ja": "共著",
+        "zh": "合著",
+        "zh-Hant": "合著",
+        "ko": "공동 집필",
+        "fr": "Écriture collective",
+        "de": "Gemeinschaftswerk",
+        "es": "Coautoría",
+        "it": "A più mani",
+        "pl": "Współautorstwo",
+        "pt": "Coautoria",
+        "ru": "Соавторство",
+        "uk": "Співавторство",
+        "ar": "تأليف مشترك",
+        "cs": "Spoluautorství",
+        "cy": "Cyd-awduro",
+        "da": "Fællesværk",
+        "el": "Συγγραφική συνεργασία",
+        "hr": "Suautorstvo",
+        "hu": "Közös mű",
+        "nb": "Samskriving",
+        "nl": "Samen geschreven",
+        "ro": "Coautorat",
+        "sl": "Soavtorstvo",
+        "sv": "Samskriven",
+        "th": "เขียนร่วมกัน",
+        "tr": "Ortak yazarlık",
+        "vi": "Đồng tác giả"
+      }
     },
     "tag-54887b3539aa094079c37e6b": {
       "aliases": [
@@ -46406,7 +47562,36 @@
       "aliases": [
         "dạng-người"
       ],
-      "labels": {}
+      "labels": {
+        "cs": "Humanoidní",
+        "de": "Humanoid",
+        "en": "Humanoid",
+        "es": "Humanoide",
+        "fr": "Humanoïde",
+        "it": "Umanoide",
+        "ja": "人間型",
+        "ko": "인간형",
+        "pl": "Humanoidalny",
+        "pt": "Humanoide",
+        "th": "รูปร่างมนุษย์",
+        "uk": "Гуманоїд",
+        "vi": "Hình người",
+        "zh": "人形",
+        "zh-Hant": "人形",
+        "ru": "Гуманоид",
+        "ar": "بشري الشكل",
+        "cy": "Dynolffurf",
+        "da": "Menneskelignende",
+        "el": "Ανθρωπόμορφα",
+        "hu": "Emberalak",
+        "nl": "Mensachtig",
+        "nb": "Menneskelignende",
+        "ro": "Umanoid",
+        "hr": "Čovjekoliki",
+        "sl": "Človeku podobni",
+        "sv": "Människoliknande",
+        "tr": "İnsansı"
+      }
     },
     "tag-5c40557d76a083edddc94b7f": {
       "aliases": [
@@ -46970,7 +48155,36 @@
       "aliases": [
         "無效化"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Neutralized",
+        "ja": "Neutralized",
+        "zh": "无效化",
+        "zh-Hant": "無效化",
+        "ko": "무효",
+        "fr": "Neutralisé",
+        "de": "Neutralisiert",
+        "es": "Neutralizado",
+        "it": "Neutralizzato",
+        "pt": "Neutralizado",
+        "pl": "Zneutralizowane",
+        "ru": "Нейтрализованный",
+        "uk": "Нейтралізований",
+        "ar": "تم تحييده",
+        "cs": "Neutralizováno",
+        "cy": "Wedi’i niwtraleiddio",
+        "da": "Neutraliseret",
+        "el": "Εξουδετερωμένο",
+        "hr": "Neutralizirano",
+        "hu": "Semlegesített",
+        "nl": "Geneutraliseerd",
+        "nb": "Nøytralisert",
+        "ro": "Neutralizat",
+        "sl": "Nevtralizirano",
+        "sv": "Neutraliserad",
+        "th": "ถูกทำให้หมดสภาพ",
+        "tr": "Etkisiz hâle getirilmiş",
+        "vi": "Đã vô hiệu hóa"
+      }
     },
     "tag-5ecf04c0090e98eb598b0c86": {
       "aliases": [
@@ -47202,7 +48416,36 @@
       "aliases": [
         "コンピュータ"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Computer",
+        "ja": "コンピューター",
+        "zh": "计算机",
+        "zh-Hant": "電腦",
+        "ko": "컴퓨터",
+        "fr": "Ordinateur",
+        "de": "Computer",
+        "es": "Computadora",
+        "it": "Computer",
+        "pt": "Computador",
+        "pl": "Komputer",
+        "ru": "Компьютер",
+        "uk": "Комп’ютер",
+        "ar": "حاسوب",
+        "cs": "Počítač",
+        "cy": "Cyfrifiadur",
+        "da": "Computer",
+        "el": "Υπολογιστής",
+        "hr": "Računalo",
+        "hu": "Számítógép",
+        "nl": "Computer",
+        "nb": "Datamaskin",
+        "ro": "Calculator",
+        "sl": "Računalnik",
+        "sv": "Dator",
+        "th": "คอมพิวเตอร์",
+        "tr": "Bilgisayar",
+        "vi": "Máy tính"
+      }
     },
     "tag-5fea3c087ec937de44cec5b5": {
       "aliases": [
@@ -47636,7 +48879,36 @@
       "aliases": [
         "нейтралізований"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Neutralized",
+        "ja": "Neutralized",
+        "zh": "无效化",
+        "zh-Hant": "無效化",
+        "ko": "무효",
+        "fr": "Neutralisé",
+        "de": "Neutralisiert",
+        "es": "Neutralizado",
+        "it": "Neutralizzato",
+        "pt": "Neutralizado",
+        "pl": "Zneutralizowane",
+        "ru": "Нейтрализованный",
+        "uk": "Нейтралізований",
+        "ar": "تم تحييده",
+        "cs": "Neutralizováno",
+        "cy": "Wedi’i niwtraleiddio",
+        "da": "Neutraliseret",
+        "el": "Εξουδετερωμένο",
+        "hr": "Neutralizirano",
+        "hu": "Semlegesített",
+        "nl": "Geneutraliseerd",
+        "nb": "Nøytralisert",
+        "ro": "Neutralizat",
+        "sl": "Nevtralizirano",
+        "sv": "Neutraliserad",
+        "th": "ถูกทำให้หมดสภาพ",
+        "tr": "Etkisiz hâle getirilmiş",
+        "vi": "Đã vô hiệu hóa"
+      }
     },
     "tag-62291320c2c9d2fbaaf72c76": {
       "aliases": [
@@ -48190,7 +49462,36 @@
       "aliases": [
         "自律"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Autonomous",
+        "ja": "自律",
+        "zh": "自主",
+        "zh-Hant": "自主",
+        "ko": "자율",
+        "fr": "Autonome",
+        "de": "Autonom",
+        "es": "Autónomo",
+        "it": "Autonomo",
+        "pt": "Autônomo",
+        "pl": "Autonomiczne",
+        "ru": "Автономный",
+        "uk": "Автономний",
+        "ar": "مستقل",
+        "cs": "Autonomní",
+        "cy": "Ymreolaethol",
+        "da": "Selvstændig",
+        "el": "Αυτόνομο",
+        "hr": "Autonomno",
+        "hu": "Önálló",
+        "nl": "Autonoom",
+        "nb": "Selvstendig",
+        "ro": "Autonom",
+        "sl": "Samostojno",
+        "sv": "Självständig",
+        "th": "ทำงานได้เอง",
+        "tr": "Özerk",
+        "vi": "Tự chủ"
+      }
     },
     "tag-651e0369563f561302a9616c": {
       "aliases": [
@@ -49898,7 +51199,36 @@
       "aliases": [
         "时间影响"
       ],
-      "labels": {}
+      "labels": {
+        "cs": "Časové",
+        "de": "Zeitlich",
+        "en": "Temporal",
+        "es": "Temporal",
+        "fr": "Temporel",
+        "it": "Temporale",
+        "ja": "時間",
+        "ko": "시간",
+        "pl": "Czasowy",
+        "pt": "Temporal",
+        "th": "เวลา",
+        "uk": "Часове",
+        "vi": "Thời gian",
+        "zh": "时间",
+        "zh-Hant": "時間",
+        "ru": "Время",
+        "ar": "الزمن",
+        "cy": "Amser",
+        "da": "Tid",
+        "el": "Χρόνος",
+        "hu": "Idő",
+        "nl": "Tijd",
+        "nb": "Tid",
+        "ro": "Timp",
+        "hr": "Vrijeme",
+        "sl": "Čas",
+        "sv": "Tid",
+        "tr": "Zaman"
+      }
     },
     "tag-6d7a3d76f2df861cacf9c91f": {
       "aliases": [
@@ -52085,7 +53415,36 @@
       "aliases": [
         "尸体"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Cadaver",
+        "ja": "死体",
+        "zh": "尸体",
+        "zh-Hant": "屍體",
+        "ko": "시체",
+        "fr": "Cadavre",
+        "de": "Leiche",
+        "es": "Cadáver",
+        "it": "Cadavere",
+        "pt": "Cadáver",
+        "pl": "Zwłoki",
+        "ru": "Труп",
+        "uk": "Труп",
+        "ar": "جثة",
+        "cs": "Mrtvola",
+        "cy": "Corff marw",
+        "da": "Lig",
+        "el": "Πτώμα",
+        "hr": "Leš",
+        "hu": "Holttest",
+        "nl": "Lijk",
+        "nb": "Lik",
+        "ro": "Cadavru",
+        "sl": "Truplo",
+        "sv": "Lik",
+        "th": "ศพ",
+        "tr": "Ceset",
+        "vi": "Thi thể"
+      }
     },
     "tag-78a07cfeaebab3ae40a8b4f5": {
       "aliases": [
@@ -52383,7 +53742,36 @@
       "aliases": [
         "恐怖"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Horror",
+        "ja": "ホラー",
+        "zh": "恐怖",
+        "zh-Hant": "恐怖",
+        "ko": "공포",
+        "fr": "Horreur",
+        "de": "Horror",
+        "es": "Terror",
+        "it": "Orrore",
+        "pl": "Horror",
+        "pt": "Terror",
+        "ru": "Ужасы",
+        "uk": "Жахи",
+        "ar": "رعب",
+        "cs": "Horor",
+        "cy": "Arswyd",
+        "da": "Gys",
+        "el": "Τρόμος",
+        "hr": "Horor",
+        "hu": "Horror",
+        "nb": "Skrekk",
+        "nl": "Horror",
+        "ro": "Groază",
+        "sl": "Grozljivka",
+        "sv": "Skräck",
+        "th": "สยองขวัญ",
+        "tr": "Korku",
+        "vi": "Kinh dị"
+      }
     },
     "tag-7a0ec07de71a06ca2bcd02d1": {
       "aliases": [
@@ -52573,7 +53961,36 @@
       "aliases": [
         "타우미엘"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Thaumiel",
+        "ja": "Thaumiel",
+        "zh": "Thaumiel",
+        "zh-Hant": "Thaumiel",
+        "ko": "타우미엘",
+        "fr": "Thaumiel",
+        "de": "Thaumiel",
+        "es": "Taumiel",
+        "it": "Thaumiel",
+        "pt": "Taumiel",
+        "pl": "Thaumiel",
+        "ru": "Таумиэль",
+        "uk": "Тауміель",
+        "ar": "ثاومييل",
+        "cs": "Thaumiel",
+        "cy": "Thaumiel",
+        "da": "Thaumiel",
+        "el": "Thaumiel",
+        "hr": "Thaumiel",
+        "hu": "Thaumiel",
+        "nl": "Thaumiel",
+        "nb": "Thaumiel",
+        "ro": "Thaumiel",
+        "sl": "Thaumiel",
+        "sv": "Thaumiel",
+        "th": "Thaumiel",
+        "tr": "Thaumiel",
+        "vi": "Thaumiel"
+      }
     },
     "tag-7b12d70eb76c16f40e9fe74b": {
       "aliases": [
@@ -52657,7 +54074,36 @@
       "aliases": [
         "케테르"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Keter",
+        "ja": "Keter",
+        "zh": "Keter",
+        "zh-Hant": "Keter",
+        "ko": "케테르",
+        "fr": "Keter",
+        "de": "Keter",
+        "es": "Keter",
+        "it": "Keter",
+        "pt": "Keter",
+        "pl": "Keter",
+        "ru": "Кетер",
+        "uk": "Кетер",
+        "ar": "كيتر",
+        "cs": "Keter",
+        "cy": "Keter",
+        "da": "Keter",
+        "el": "Keter",
+        "hr": "Keter",
+        "hu": "Keter",
+        "nl": "Keter",
+        "nb": "Keter",
+        "ro": "Keter",
+        "sl": "Keter",
+        "sv": "Keter",
+        "th": "Keter",
+        "tr": "Keter",
+        "vi": "Keter"
+      }
     },
     "tag-7b783237acef791606f35ea6": {
       "aliases": [
@@ -53009,7 +54455,36 @@
       "aliases": [
         "인간형"
       ],
-      "labels": {}
+      "labels": {
+        "cs": "Humanoidní",
+        "de": "Humanoid",
+        "en": "Humanoid",
+        "es": "Humanoide",
+        "fr": "Humanoïde",
+        "it": "Umanoide",
+        "ja": "人間型",
+        "ko": "인간형",
+        "pl": "Humanoidalny",
+        "pt": "Humanoide",
+        "th": "รูปร่างมนุษย์",
+        "uk": "Гуманоїд",
+        "vi": "Hình người",
+        "zh": "人形",
+        "zh-Hant": "人形",
+        "ru": "Гуманоид",
+        "ar": "بشري الشكل",
+        "cy": "Dynolffurf",
+        "da": "Menneskelignende",
+        "el": "Ανθρωπόμορφα",
+        "hu": "Emberalak",
+        "nl": "Mensachtig",
+        "nb": "Menneskelignende",
+        "ro": "Umanoid",
+        "hr": "Čovjekoliki",
+        "sl": "Človeku podobni",
+        "sv": "Människoliknande",
+        "tr": "İnsansı"
+      }
     },
     "tag-7d1f253b614c9f7f90bd3aa3": {
       "aliases": [
@@ -53577,7 +55052,34 @@
         "класс:безопасный"
       ],
       "labels": {
-        "ru": "класс:безопасный"
+        "ru": "класс:безопасный",
+        "en": "Safe",
+        "ja": "Safe",
+        "zh": "Safe",
+        "zh-Hant": "Safe",
+        "ko": "안전",
+        "fr": "Sûr",
+        "de": "Sicher",
+        "es": "Seguro",
+        "it": "Safe",
+        "pt": "Seguro",
+        "pl": "Bezpieczne",
+        "uk": "Безпечний",
+        "ar": "آمن",
+        "cs": "Safe",
+        "cy": "Diogel",
+        "da": "Sikker",
+        "el": "Ασφαλές",
+        "hr": "Sigurno",
+        "hu": "Biztonságos",
+        "nl": "Veilig",
+        "nb": "Trygg",
+        "ro": "Sigur",
+        "sl": "Varno",
+        "sv": "Säker",
+        "th": "Safe",
+        "tr": "Güvenli",
+        "vi": "Safe"
       }
     },
     "tag-7fb1ddb5388d94528e5b10f8": {
@@ -53800,7 +55302,36 @@
       "aliases": [
         "euclídio"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Euclid",
+        "ja": "Euclid",
+        "zh": "Euclid",
+        "zh-Hant": "Euclid",
+        "ko": "유클리드",
+        "fr": "Euclide",
+        "de": "Euclid",
+        "es": "Euclid",
+        "it": "Euclid",
+        "pt": "Euclídeo",
+        "pl": "Euclid",
+        "ru": "Евклид",
+        "uk": "Евклід",
+        "ar": "إقليدس",
+        "cs": "Euclid",
+        "cy": "Euclid",
+        "da": "Euclid",
+        "el": "Ευκλείδης",
+        "hr": "Euclid",
+        "hu": "Euclid",
+        "nl": "Euclid",
+        "nb": "Euclid",
+        "ro": "Euclid",
+        "sl": "Euclid",
+        "sv": "Euclid",
+        "th": "Euclid",
+        "tr": "Euclid",
+        "vi": "Euclid"
+      }
     },
     "tag-807d263af36eb4fa5904a691": {
       "aliases": [
@@ -54218,7 +55749,36 @@
       "aliases": [
         "場所"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Location",
+        "ja": "場所",
+        "zh": "地点",
+        "zh-Hant": "地點",
+        "ko": "장소",
+        "fr": "Lieu",
+        "de": "Ort",
+        "es": "Lugar",
+        "it": "Luogo",
+        "pt": "Local",
+        "pl": "Miejsce",
+        "ru": "Место",
+        "uk": "Місце",
+        "ar": "موقع",
+        "cs": "Místo",
+        "cy": "Lleoliad",
+        "da": "Sted",
+        "el": "Τοποθεσία",
+        "hr": "Lokacija",
+        "hu": "Helyszín",
+        "nl": "Locatie",
+        "nb": "Sted",
+        "ro": "Loc",
+        "sl": "Lokacija",
+        "sv": "Plats",
+        "th": "สถานที่",
+        "tr": "Konum",
+        "vi": "Địa điểm"
+      }
     },
     "tag-82949423fdfcbc6b520f304b": {
       "aliases": [
@@ -54967,7 +56527,36 @@
       "aliases": [
         "生物学"
       ],
-      "labels": {}
+      "labels": {
+        "cs": "Biologické",
+        "de": "Biologisch",
+        "en": "Biological",
+        "es": "Biológico",
+        "fr": "Biologique",
+        "it": "Biologico",
+        "ja": "生物",
+        "ko": "생물",
+        "pl": "Biologiczny",
+        "pt": "Biológico",
+        "th": "ชีวภาพ",
+        "uk": "Біологічне",
+        "vi": "Sinh học",
+        "zh": "生物",
+        "zh-Hant": "生物",
+        "ru": "Биологическое",
+        "ar": "الأحياء",
+        "cy": "Bioleg",
+        "da": "Biologi",
+        "el": "Βιολογία",
+        "hu": "Biológia",
+        "nl": "Biologie",
+        "nb": "Biologi",
+        "ro": "Biologie",
+        "hr": "Biologija",
+        "sl": "Biologija",
+        "sv": "Biologi",
+        "tr": "Biyoloji"
+      }
     },
     "tag-865a5ecc56284236a71ef799": {
       "aliases": [
@@ -56273,7 +57862,36 @@
       "aliases": [
         "超维度"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Extradimensional",
+        "ja": "異次元",
+        "zh": "超维度",
+        "zh-Hant": "超維度",
+        "ko": "외차원",
+        "fr": "Extradimensionnel",
+        "de": "Extradimensional",
+        "es": "Extradimensional",
+        "it": "Extradimensionale",
+        "pt": "Extradimensional",
+        "pl": "Pozawymiarowe",
+        "ru": "Внепространственный",
+        "uk": "Позавимірний",
+        "ar": "من بُعد آخر",
+        "cs": "Mimodimenzionální",
+        "cy": "O ddimensiwn arall",
+        "da": "Fra en anden dimension",
+        "el": "Εξωδιαστατικό",
+        "hr": "Iz druge dimenzije",
+        "hu": "Más dimenzióból",
+        "nl": "Uit een andere dimensie",
+        "nb": "Fra en annen dimensjon",
+        "ro": "Extradimensional",
+        "sl": "Iz druge dimenzije",
+        "sv": "Från en annan dimension",
+        "th": "จากมิติอื่น",
+        "tr": "Boyut ötesi",
+        "vi": "Ngoài chiều không gian"
+      }
     },
     "tag-8c45c887047f5d7f95d12978": {
       "aliases": [
@@ -57184,7 +58802,36 @@
       "aliases": [
         "原创"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Original work",
+        "ja": "オリジナル作品",
+        "zh": "原创",
+        "zh-Hant": "原創",
+        "ko": "창작",
+        "fr": "Œuvre originale",
+        "de": "Originalwerk",
+        "es": "Obra original",
+        "it": "Opera originale",
+        "pt": "Obra original",
+        "pl": "Oryginał",
+        "ru": "Оригинал",
+        "uk": "Оригінал",
+        "ar": "عمل أصلي",
+        "cs": "Původní dílo",
+        "cy": "Gwaith gwreiddiol",
+        "da": "Originalværk",
+        "el": "Πρωτότυπο έργο",
+        "hr": "Izvorno djelo",
+        "hu": "Eredeti mű",
+        "nl": "Oorspronkelijk werk",
+        "nb": "Originalverk",
+        "ro": "Operă originală",
+        "sl": "Izvirno delo",
+        "sv": "Originalverk",
+        "th": "ผลงานต้นฉบับ",
+        "tr": "Özgün eser",
+        "vi": "Tác phẩm gốc"
+      }
     },
     "tag-91c24fa8115e64ba3fe24eab": {
       "aliases": [
@@ -59112,7 +60759,36 @@
       "aliases": [
         "кетер"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Keter",
+        "ja": "Keter",
+        "zh": "Keter",
+        "zh-Hant": "Keter",
+        "ko": "케테르",
+        "fr": "Keter",
+        "de": "Keter",
+        "es": "Keter",
+        "it": "Keter",
+        "pt": "Keter",
+        "pl": "Keter",
+        "ru": "Кетер",
+        "uk": "Кетер",
+        "ar": "كيتر",
+        "cs": "Keter",
+        "cy": "Keter",
+        "da": "Keter",
+        "el": "Keter",
+        "hr": "Keter",
+        "hu": "Keter",
+        "nl": "Keter",
+        "nb": "Keter",
+        "ro": "Keter",
+        "sl": "Keter",
+        "sv": "Keter",
+        "th": "Keter",
+        "tr": "Keter",
+        "vi": "Keter"
+      }
     },
     "tag-9b4e63bc98616de5c919766e": {
       "aliases": [
@@ -59854,7 +61530,36 @@
       "aliases": [
         "記憶影響"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Memory-affecting",
+        "ja": "記憶影響",
+        "zh": "记忆影响",
+        "zh-Hant": "記憶影響",
+        "ko": "기억 영향",
+        "fr": "Affecte la mémoire",
+        "de": "Gedächtnisbeeinflussend",
+        "es": "Afecta a la memoria",
+        "it": "Altera la memoria",
+        "pt": "Afeta a memória",
+        "pl": "Wpływ na pamięć",
+        "ru": "Влияние на память",
+        "uk": "Вплив на пам’ять",
+        "ar": "يؤثر في الذاكرة",
+        "cs": "Ovlivňuje paměť",
+        "cy": "Yn effeithio ar y cof",
+        "da": "Påvirker hukommelsen",
+        "el": "Επίδραση στη μνήμη",
+        "hr": "Utjecaj na pamćenje",
+        "hu": "Emlékezetre ható",
+        "nl": "Beïnvloedt het geheugen",
+        "nb": "Påvirker hukommelsen",
+        "ro": "Afectează memoria",
+        "sl": "Vpliv na spomin",
+        "sv": "Påverkar minnet",
+        "th": "ส่งผลต่อความทรงจำ",
+        "tr": "Hafızayı etkileyen",
+        "vi": "Ảnh hưởng trí nhớ"
+      }
     },
     "tag-9ebcfd499ee1a9e426fe53e1": {
       "aliases": [
@@ -60688,7 +62393,36 @@
       "aliases": [
         "未収容"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Uncontained",
+        "ja": "未収容",
+        "zh": "未收容",
+        "zh-Hant": "未收容",
+        "ko": "미격리",
+        "fr": "Non confiné",
+        "de": "Nicht eingedämmt",
+        "es": "Sin contener",
+        "it": "Non contenuto",
+        "pt": "Não contido",
+        "pl": "Niezabezpieczone",
+        "ru": "Не содержится",
+        "uk": "Не утримується",
+        "ar": "غير محتوى",
+        "cs": "Nezajištěno",
+        "cy": "Heb ei gyfyngu",
+        "da": "Ikke indesluttet",
+        "el": "Εκτός περιορισμού",
+        "hr": "Izvan nadzora",
+        "hu": "Nincs elzárva",
+        "nl": "Niet ingesloten",
+        "nb": "Ikke innesluttet",
+        "ro": "Neizolat",
+        "sl": "Nezadržano",
+        "sv": "Inte innesluten",
+        "th": "ยังไม่ได้กักกัน",
+        "tr": "Muhafaza altında değil",
+        "vi": "Chưa quản thúc"
+      }
     },
     "tag-a30ce2fe172e390a22ce69ea": {
       "aliases": [
@@ -61734,7 +63468,36 @@
       "aliases": [
         "生物性"
       ],
-      "labels": {}
+      "labels": {
+        "cs": "Biologické",
+        "de": "Biologisch",
+        "en": "Biological",
+        "es": "Biológico",
+        "fr": "Biologique",
+        "it": "Biologico",
+        "ja": "生物",
+        "ko": "생물",
+        "pl": "Biologiczny",
+        "pt": "Biológico",
+        "th": "ชีวภาพ",
+        "uk": "Біологічне",
+        "vi": "Sinh học",
+        "zh": "生物",
+        "zh-Hant": "生物",
+        "ru": "Биологическое",
+        "ar": "الأحياء",
+        "cy": "Bioleg",
+        "da": "Biologi",
+        "el": "Βιολογία",
+        "hu": "Biológia",
+        "nl": "Biologie",
+        "nb": "Biologi",
+        "ro": "Biologie",
+        "hr": "Biologija",
+        "sl": "Biologija",
+        "sv": "Biologi",
+        "tr": "Biyoloji"
+      }
     },
     "tag-a7e5e35fac23a95261843b92": {
       "aliases": [
@@ -61752,7 +63515,36 @@
       "aliases": [
         "지성"
       ],
-      "labels": {}
+      "labels": {
+        "cs": "Vědomé",
+        "de": "Intelligent",
+        "en": "Sentient",
+        "es": "Consciente",
+        "fr": "Intelligent",
+        "it": "Senziente",
+        "ja": "知性",
+        "ko": "지성",
+        "pl": "Świadomy",
+        "pt": "Senciente",
+        "th": "มีสติปัญญา",
+        "uk": "Розумне",
+        "vi": "Có tri giác",
+        "zh": "智能",
+        "zh-Hant": "智能",
+        "ru": "Разумное",
+        "ar": "ذكي",
+        "cy": "Ymdeimladol",
+        "da": "Intelligens",
+        "el": "Νοημοσύνη",
+        "hu": "Értelem",
+        "nl": "Bewustzijn",
+        "nb": "Intelligens",
+        "ro": "Inteligență",
+        "hr": "Inteligencija",
+        "sl": "Inteligenca",
+        "sv": "Intelligens",
+        "tr": "Zekâ"
+      }
     },
     "tag-a7fcce46159b2f6dd0503912": {
       "aliases": [
@@ -62631,7 +64423,36 @@
       "aliases": [
         "euclídeo"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Euclid",
+        "ja": "Euclid",
+        "zh": "Euclid",
+        "zh-Hant": "Euclid",
+        "ko": "유클리드",
+        "fr": "Euclide",
+        "de": "Euclid",
+        "es": "Euclid",
+        "it": "Euclid",
+        "pt": "Euclídeo",
+        "pl": "Euclid",
+        "ru": "Евклид",
+        "uk": "Евклід",
+        "ar": "إقليدس",
+        "cs": "Euclid",
+        "cy": "Euclid",
+        "da": "Euclid",
+        "el": "Ευκλείδης",
+        "hr": "Euclid",
+        "hu": "Euclid",
+        "nl": "Euclid",
+        "nb": "Euclid",
+        "ro": "Euclid",
+        "sl": "Euclid",
+        "sv": "Euclid",
+        "th": "Euclid",
+        "tr": "Euclid",
+        "vi": "Euclid"
+      }
     },
     "tag-acab89b8d7ac57f275c8874f": {
       "aliases": [
@@ -63005,7 +64826,36 @@
       "aliases": [
         "tłumaczenie"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Translation",
+        "ja": "翻訳作品",
+        "zh": "翻译",
+        "zh-Hant": "翻譯",
+        "ko": "번역",
+        "fr": "Traduction",
+        "de": "Übersetzung",
+        "es": "Traducción",
+        "it": "Traduzione",
+        "pt": "Tradução",
+        "pl": "Tłumaczenie",
+        "ru": "Перевод",
+        "uk": "Переклад",
+        "ar": "ترجمة",
+        "cs": "Překlad",
+        "cy": "Cyfieithiad",
+        "da": "Oversættelse",
+        "el": "Μετάφραση",
+        "hr": "Prijevod",
+        "hu": "Fordítás",
+        "nl": "Vertaling",
+        "nb": "Oversettelse",
+        "ro": "Traducere",
+        "sl": "Prevod",
+        "sv": "Översättning",
+        "th": "งานแปล",
+        "tr": "Çeviri",
+        "vi": "Bản dịch"
+      }
     },
     "tag-aec5f6386764be368cc1b196": {
       "aliases": [
@@ -63133,7 +64983,36 @@
       "aliases": [
         "翻譯"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Translation",
+        "ja": "翻訳作品",
+        "zh": "翻译",
+        "zh-Hant": "翻譯",
+        "ko": "번역",
+        "fr": "Traduction",
+        "de": "Übersetzung",
+        "es": "Traducción",
+        "it": "Traduzione",
+        "pt": "Tradução",
+        "pl": "Tłumaczenie",
+        "ru": "Перевод",
+        "uk": "Переклад",
+        "ar": "ترجمة",
+        "cs": "Překlad",
+        "cy": "Cyfieithiad",
+        "da": "Oversættelse",
+        "el": "Μετάφραση",
+        "hr": "Prijevod",
+        "hu": "Fordítás",
+        "nl": "Vertaling",
+        "nb": "Oversettelse",
+        "ro": "Traducere",
+        "sl": "Prevod",
+        "sv": "Översättning",
+        "th": "งานแปล",
+        "tr": "Çeviri",
+        "vi": "Bản dịch"
+      }
     },
     "tag-af51395b67d2709c1e1b5837": {
       "aliases": [
@@ -63491,7 +65370,36 @@
       "aliases": [
         "宗教"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Religious",
+        "ja": "宗教",
+        "zh": "宗教",
+        "zh-Hant": "宗教",
+        "ko": "종교",
+        "fr": "Religieux",
+        "de": "Religiös",
+        "es": "Religioso",
+        "it": "Religioso",
+        "pt": "Religioso",
+        "pl": "Religijne",
+        "ru": "Религиозный",
+        "uk": "Релігійний",
+        "ar": "ديني",
+        "cs": "Náboženské",
+        "cy": "Crefyddol",
+        "da": "Religiøs",
+        "el": "Θρησκευτικό",
+        "hr": "Vjersko",
+        "hu": "Vallási",
+        "nl": "Religieus",
+        "nb": "Religiøs",
+        "ro": "Religios",
+        "sl": "Versko",
+        "sv": "Religiös",
+        "th": "ศาสนา",
+        "tr": "Dinî",
+        "vi": "Tôn giáo"
+      }
     },
     "tag-b0f7aaa3ffd66a894fa558c6": {
       "aliases": [
@@ -63751,7 +65659,36 @@
       "aliases": [
         "现实扭曲"
       ],
-      "labels": {}
+      "labels": {
+        "cs": "Změna reality",
+        "de": "Realitätsverändernd",
+        "en": "Reality-altering",
+        "es": "Alteración de la realidad",
+        "fr": "Altération de la réalité",
+        "it": "Alterazione della realtà",
+        "ja": "現実改変",
+        "ko": "현실 조작",
+        "pl": "Zmiana rzeczywistości",
+        "pt": "Alteração da realidade",
+        "th": "บิดเบือนความเป็นจริง",
+        "uk": "Зміна реальності",
+        "vi": "Biến đổi thực tại",
+        "zh": "现实扭曲",
+        "zh-Hant": "現實扭曲",
+        "ru": "Изменение реальности",
+        "ar": "تغيير الواقع",
+        "cy": "Newid realiti",
+        "da": "Virkelighedsændring",
+        "el": "Αλλοίωση πραγματικότητας",
+        "hu": "Valóságmódosítás",
+        "nl": "Realiteitsverandering",
+        "nb": "Virkelighetsendring",
+        "ro": "Modificarea realității",
+        "hr": "Promjena stvarnosti",
+        "sl": "Spreminjanje resničnosti",
+        "sv": "Verklighetsförändring",
+        "tr": "Gerçeklik değişimi"
+      }
     },
     "tag-b2a6b2b5acb5abace450ab7c": {
       "aliases": [
@@ -63823,7 +65760,36 @@
       "aliases": [
         "无效化"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Neutralized",
+        "ja": "Neutralized",
+        "zh": "无效化",
+        "zh-Hant": "無效化",
+        "ko": "무효",
+        "fr": "Neutralisé",
+        "de": "Neutralisiert",
+        "es": "Neutralizado",
+        "it": "Neutralizzato",
+        "pt": "Neutralizado",
+        "pl": "Zneutralizowane",
+        "ru": "Нейтрализованный",
+        "uk": "Нейтралізований",
+        "ar": "تم تحييده",
+        "cs": "Neutralizováno",
+        "cy": "Wedi’i niwtraleiddio",
+        "da": "Neutraliseret",
+        "el": "Εξουδετερωμένο",
+        "hr": "Neutralizirano",
+        "hu": "Semlegesített",
+        "nl": "Geneutraliseerd",
+        "nb": "Nøytralisert",
+        "ro": "Neutralizat",
+        "sl": "Nevtralizirano",
+        "sv": "Neutraliserad",
+        "th": "ถูกทำให้หมดสภาพ",
+        "tr": "Etkisiz hâle getirilmiş",
+        "vi": "Đã vô hiệu hóa"
+      }
     },
     "tag-b31cd689ff46aa81530b8eb5": {
       "aliases": [
@@ -63909,7 +65875,36 @@
       "aliases": [
         "传送"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Teleportation",
+        "ja": "瞬間移動",
+        "zh": "瞬间移动",
+        "zh-Hant": "瞬間移動",
+        "ko": "순간이동",
+        "fr": "Téléportation",
+        "de": "Teleportation",
+        "es": "Teletransporte",
+        "it": "Teletrasporto",
+        "pl": "Teleportacja",
+        "pt": "Teletransporte",
+        "ru": "Телепортация",
+        "uk": "Телепортація",
+        "ar": "انتقال آني",
+        "cs": "Teleportace",
+        "cy": "Teleportio",
+        "da": "Teleportation",
+        "el": "Τηλεμεταφορά",
+        "hr": "Teleportacija",
+        "hu": "Teleportáció",
+        "nb": "Teleportering",
+        "nl": "Teleportatie",
+        "ro": "Teleportare",
+        "sl": "Teleportacija",
+        "sv": "Teleportering",
+        "th": "การเคลื่อนย้ายทันที",
+        "tr": "Işınlanma",
+        "vi": "Dịch chuyển tức thời"
+      }
     },
     "tag-b388eaad3e0fdfebe8438180": {
       "aliases": [
@@ -64194,7 +66189,36 @@
       "aliases": [
         "历史性"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Historical",
+        "ja": "歴史",
+        "zh": "历史性",
+        "zh-Hant": "歷史性",
+        "ko": "역사",
+        "fr": "Historique",
+        "de": "Historisch",
+        "es": "Histórico",
+        "it": "Storico",
+        "pt": "Histórico",
+        "pl": "Historyczne",
+        "ru": "Исторический",
+        "uk": "Історичний",
+        "ar": "تاريخي",
+        "cs": "Historické",
+        "cy": "Hanesyddol",
+        "da": "Historisk",
+        "el": "Ιστορικό",
+        "hr": "Povijesno",
+        "hu": "Történelmi",
+        "nl": "Historisch",
+        "nb": "Historisk",
+        "ro": "Istoric",
+        "sl": "Zgodovinsko",
+        "sv": "Historisk",
+        "th": "ประวัติศาสตร์",
+        "tr": "Tarihî",
+        "vi": "Lịch sử"
+      }
     },
     "tag-b4dbd352b626ba39a5cf172b": {
       "aliases": [
@@ -64994,7 +67018,36 @@
       "aliases": [
         "原創"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Original work",
+        "ja": "オリジナル作品",
+        "zh": "原创",
+        "zh-Hant": "原創",
+        "ko": "창작",
+        "fr": "Œuvre originale",
+        "de": "Originalwerk",
+        "es": "Obra original",
+        "it": "Opera originale",
+        "pt": "Obra original",
+        "pl": "Oryginał",
+        "ru": "Оригинал",
+        "uk": "Оригінал",
+        "ar": "عمل أصلي",
+        "cs": "Původní dílo",
+        "cy": "Gwaith gwreiddiol",
+        "da": "Originalværk",
+        "el": "Πρωτότυπο έργο",
+        "hr": "Izvorno djelo",
+        "hu": "Eredeti mű",
+        "nl": "Oorspronkelijk werk",
+        "nb": "Originalverk",
+        "ro": "Operă originală",
+        "sl": "Izvirno delo",
+        "sv": "Originalverk",
+        "th": "ผลงานต้นฉบับ",
+        "tr": "Özgün eser",
+        "vi": "Tác phẩm gốc"
+      }
     },
     "tag-b89366332148614feaecb32e": {
       "aliases": [
@@ -65724,7 +67777,36 @@
       "aliases": [
         "oryginał"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Original work",
+        "ja": "オリジナル作品",
+        "zh": "原创",
+        "zh-Hant": "原創",
+        "ko": "창작",
+        "fr": "Œuvre originale",
+        "de": "Originalwerk",
+        "es": "Obra original",
+        "it": "Opera originale",
+        "pt": "Obra original",
+        "pl": "Oryginał",
+        "ru": "Оригинал",
+        "uk": "Оригінал",
+        "ar": "عمل أصلي",
+        "cs": "Původní dílo",
+        "cy": "Gwaith gwreiddiol",
+        "da": "Originalværk",
+        "el": "Πρωτότυπο έργο",
+        "hr": "Izvorno djelo",
+        "hu": "Eredeti mű",
+        "nl": "Oorspronkelijk werk",
+        "nb": "Originalverk",
+        "ro": "Operă originală",
+        "sl": "Izvirno delo",
+        "sv": "Originalverk",
+        "th": "ผลงานต้นฉบับ",
+        "tr": "Özgün eser",
+        "vi": "Tác phẩm gốc"
+      }
     },
     "tag-bc3803d9d595636741b6c8af": {
       "aliases": [
@@ -66258,7 +68340,36 @@
       "aliases": [
         "안전"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Safe",
+        "ja": "Safe",
+        "zh": "Safe",
+        "zh-Hant": "Safe",
+        "ko": "안전",
+        "fr": "Sûr",
+        "de": "Sicher",
+        "es": "Seguro",
+        "it": "Safe",
+        "pt": "Seguro",
+        "pl": "Bezpieczne",
+        "ru": "Безопасный",
+        "uk": "Безпечний",
+        "ar": "آمن",
+        "cs": "Safe",
+        "cy": "Diogel",
+        "da": "Sikker",
+        "el": "Ασφαλές",
+        "hr": "Sigurno",
+        "hu": "Biztonságos",
+        "nl": "Veilig",
+        "nb": "Trygg",
+        "ro": "Sigur",
+        "sl": "Varno",
+        "sv": "Säker",
+        "th": "Safe",
+        "tr": "Güvenli",
+        "vi": "Safe"
+      }
     },
     "tag-bf007cd3ee5b8d0ae7b2ea69": {
       "aliases": [
@@ -67610,7 +69721,36 @@
       "aliases": [
         "認識災害"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Cognitohazard",
+        "ja": "認識災害",
+        "zh": "认知危害",
+        "zh-Hant": "認知危害",
+        "ko": "인지재해",
+        "fr": "Danger cognitif",
+        "de": "Kognitive Gefahr",
+        "es": "Peligro cognitivo",
+        "it": "Rischio cognitivo",
+        "pt": "Perigo cognitivo",
+        "pl": "Zagrożenie poznawcze",
+        "ru": "Когнитивная угроза",
+        "uk": "Когнітивна загроза",
+        "ar": "خطر إدراكي",
+        "cs": "Kognitivní nebezpečí",
+        "cy": "Perygl gwybyddol",
+        "da": "Kognitiv fare",
+        "el": "Γνωστικός κίνδυνος",
+        "hr": "Kognitivna opasnost",
+        "hu": "Kognitív veszély",
+        "nl": "Cognitief gevaar",
+        "nb": "Kognitiv fare",
+        "ro": "Pericol cognitiv",
+        "sl": "Kognitivna nevarnost",
+        "sv": "Kognitiv fara",
+        "th": "ภัยทางการรับรู้",
+        "tr": "Bilişsel tehlike",
+        "vi": "Nguy cơ nhận thức"
+      }
     },
     "tag-c55a6d639f7d45f5afb1ba2f": {
       "aliases": [
@@ -69060,7 +71200,36 @@
       "aliases": [
         "sûr"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Safe",
+        "ja": "Safe",
+        "zh": "Safe",
+        "zh-Hant": "Safe",
+        "ko": "안전",
+        "fr": "Sûr",
+        "de": "Sicher",
+        "es": "Seguro",
+        "it": "Safe",
+        "pt": "Seguro",
+        "pl": "Bezpieczne",
+        "ru": "Безопасный",
+        "uk": "Безпечний",
+        "ar": "آمن",
+        "cs": "Safe",
+        "cy": "Diogel",
+        "da": "Sikker",
+        "el": "Ασφαλές",
+        "hr": "Sigurno",
+        "hu": "Biztonságos",
+        "nl": "Veilig",
+        "nb": "Trygg",
+        "ro": "Sigur",
+        "sl": "Varno",
+        "sv": "Säker",
+        "th": "Safe",
+        "tr": "Güvenli",
+        "vi": "Safe"
+      }
     },
     "tag-cc6d77dbd9d0eabf71f6f1e6": {
       "aliases": [
@@ -69788,7 +71957,36 @@
       "aliases": [
         "自主"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Autonomous",
+        "ja": "自律",
+        "zh": "自主",
+        "zh-Hant": "自主",
+        "ko": "자율",
+        "fr": "Autonome",
+        "de": "Autonom",
+        "es": "Autónomo",
+        "it": "Autonomo",
+        "pt": "Autônomo",
+        "pl": "Autonomiczne",
+        "ru": "Автономный",
+        "uk": "Автономний",
+        "ar": "مستقل",
+        "cs": "Autonomní",
+        "cy": "Ymreolaethol",
+        "da": "Selvstændig",
+        "el": "Αυτόνομο",
+        "hr": "Autonomno",
+        "hu": "Önálló",
+        "nl": "Autonoom",
+        "nb": "Selvstendig",
+        "ro": "Autonom",
+        "sl": "Samostojno",
+        "sv": "Självständig",
+        "th": "ทำงานได้เอง",
+        "tr": "Özerk",
+        "vi": "Tự chủ"
+      }
     },
     "tag-d04be92d4a8150be63c87478": {
       "aliases": [
@@ -69929,7 +72127,34 @@
         "свойство:локация"
       ],
       "labels": {
-        "ru": "свойство:локация"
+        "ru": "свойство:локация",
+        "en": "Location",
+        "ja": "場所",
+        "zh": "地点",
+        "zh-Hant": "地點",
+        "ko": "장소",
+        "fr": "Lieu",
+        "de": "Ort",
+        "es": "Lugar",
+        "it": "Luogo",
+        "pt": "Local",
+        "pl": "Miejsce",
+        "uk": "Місце",
+        "ar": "موقع",
+        "cs": "Místo",
+        "cy": "Lleoliad",
+        "da": "Sted",
+        "el": "Τοποθεσία",
+        "hr": "Lokacija",
+        "hu": "Helyszín",
+        "nl": "Locatie",
+        "nb": "Sted",
+        "ro": "Loc",
+        "sl": "Lokacija",
+        "sv": "Plats",
+        "th": "สถานที่",
+        "tr": "Konum",
+        "vi": "Địa điểm"
       }
     },
     "tag-d0d8fb7a1134d58078cfe723": {
@@ -70128,7 +72353,36 @@
       "aliases": [
         "무효"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Neutralized",
+        "ja": "Neutralized",
+        "zh": "无效化",
+        "zh-Hant": "無效化",
+        "ko": "무효",
+        "fr": "Neutralisé",
+        "de": "Neutralisiert",
+        "es": "Neutralizado",
+        "it": "Neutralizzato",
+        "pt": "Neutralizado",
+        "pl": "Zneutralizowane",
+        "ru": "Нейтрализованный",
+        "uk": "Нейтралізований",
+        "ar": "تم تحييده",
+        "cs": "Neutralizováno",
+        "cy": "Wedi’i niwtraleiddio",
+        "da": "Neutraliseret",
+        "el": "Εξουδετερωμένο",
+        "hr": "Neutralizirano",
+        "hu": "Semlegesített",
+        "nl": "Geneutraliseerd",
+        "nb": "Nøytralisert",
+        "ro": "Neutralizat",
+        "sl": "Nevtralizirano",
+        "sv": "Neutraliserad",
+        "th": "ถูกทำให้หมดสภาพ",
+        "tr": "Etkisiz hâle getirilmiş",
+        "vi": "Đã vô hiệu hóa"
+      }
     },
     "tag-d1e890559995df01abd2bb25": {
       "aliases": [
@@ -70596,7 +72850,36 @@
       "aliases": [
         "未收容"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Uncontained",
+        "ja": "未収容",
+        "zh": "未收容",
+        "zh-Hant": "未收容",
+        "ko": "미격리",
+        "fr": "Non confiné",
+        "de": "Nicht eingedämmt",
+        "es": "Sin contener",
+        "it": "Non contenuto",
+        "pt": "Não contido",
+        "pl": "Niezabezpieczone",
+        "ru": "Не содержится",
+        "uk": "Не утримується",
+        "ar": "غير محتوى",
+        "cs": "Nezajištěno",
+        "cy": "Heb ei gyfyngu",
+        "da": "Ikke indesluttet",
+        "el": "Εκτός περιορισμού",
+        "hr": "Izvan nadzora",
+        "hu": "Nincs elzárva",
+        "nl": "Niet ingesloten",
+        "nb": "Ikke innesluttet",
+        "ro": "Neizolat",
+        "sl": "Nezadržano",
+        "sv": "Inte innesluten",
+        "th": "ยังไม่ได้กักกัน",
+        "tr": "Muhafaza altında değil",
+        "vi": "Chưa quản thúc"
+      }
     },
     "tag-d453dc396df13c37c6271b43": {
       "aliases": [
@@ -71200,7 +73483,34 @@
         "свойство:гуманоид"
       ],
       "labels": {
-        "ru": "свойство:гуманоид"
+        "ru": "свойство:гуманоид",
+        "cs": "Humanoidní",
+        "de": "Humanoid",
+        "en": "Humanoid",
+        "es": "Humanoide",
+        "fr": "Humanoïde",
+        "it": "Umanoide",
+        "ja": "人間型",
+        "ko": "인간형",
+        "pl": "Humanoidalny",
+        "pt": "Humanoide",
+        "th": "รูปร่างมนุษย์",
+        "uk": "Гуманоїд",
+        "vi": "Hình người",
+        "zh": "人形",
+        "zh-Hant": "人形",
+        "ar": "بشري الشكل",
+        "cy": "Dynolffurf",
+        "da": "Menneskelignende",
+        "el": "Ανθρωπόμορφα",
+        "hu": "Emberalak",
+        "nl": "Mensachtig",
+        "nb": "Menneskelignende",
+        "ro": "Umanoid",
+        "hr": "Čovjekoliki",
+        "sl": "Človeku podobni",
+        "sv": "Människoliknande",
+        "tr": "İnsansı"
       }
     },
     "tag-d6f07b673801dbe8c5e01e79": {
@@ -71344,7 +73654,34 @@
         "структура:рассказ"
       ],
       "labels": {
-        "ru": "структура:рассказ"
+        "ru": "структура:рассказ",
+        "en": "Tale",
+        "ja": "Tale",
+        "zh": "故事",
+        "zh-Hant": "故事",
+        "ko": "이야기",
+        "fr": "Conte",
+        "de": "Erzählung",
+        "es": "Relato",
+        "it": "Racconto",
+        "pl": "Opowieść",
+        "pt": "Conto",
+        "uk": "Оповідання",
+        "ar": "قصة",
+        "cs": "Povídka",
+        "cy": "Stori",
+        "da": "Fortælling",
+        "el": "Διήγημα",
+        "hr": "Priča",
+        "hu": "Történet",
+        "nb": "Fortelling",
+        "nl": "Verhaal",
+        "ro": "Povestire",
+        "sl": "Zgodba",
+        "sv": "Berättelse",
+        "th": "เรื่องเล่า",
+        "tr": "Öykü",
+        "vi": "Truyện"
       }
     },
     "tag-d7beaab1150a0d75419d32b7": {
@@ -72222,7 +74559,34 @@
         "класс:кетер"
       ],
       "labels": {
-        "ru": "класс:кетер"
+        "ru": "класс:кетер",
+        "en": "Keter",
+        "ja": "Keter",
+        "zh": "Keter",
+        "zh-Hant": "Keter",
+        "ko": "케테르",
+        "fr": "Keter",
+        "de": "Keter",
+        "es": "Keter",
+        "it": "Keter",
+        "pt": "Keter",
+        "pl": "Keter",
+        "uk": "Кетер",
+        "ar": "كيتر",
+        "cs": "Keter",
+        "cy": "Keter",
+        "da": "Keter",
+        "el": "Keter",
+        "hr": "Keter",
+        "hu": "Keter",
+        "nl": "Keter",
+        "nb": "Keter",
+        "ro": "Keter",
+        "sl": "Keter",
+        "sv": "Keter",
+        "th": "Keter",
+        "tr": "Keter",
+        "vi": "Keter"
       }
     },
     "tag-dc505daaf36b8617c1bf0bfb": {
@@ -74847,7 +77211,36 @@
       "aliases": [
         "记忆影响"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Memory-affecting",
+        "ja": "記憶影響",
+        "zh": "记忆影响",
+        "zh-Hant": "記憶影響",
+        "ko": "기억 영향",
+        "fr": "Affecte la mémoire",
+        "de": "Gedächtnisbeeinflussend",
+        "es": "Afecta a la memoria",
+        "it": "Altera la memoria",
+        "pt": "Afeta a memória",
+        "pl": "Wpływ na pamięć",
+        "ru": "Влияние на память",
+        "uk": "Вплив на пам’ять",
+        "ar": "يؤثر في الذاكرة",
+        "cs": "Ovlivňuje paměť",
+        "cy": "Yn effeithio ar y cof",
+        "da": "Påvirker hukommelsen",
+        "el": "Επίδραση στη μνήμη",
+        "hr": "Utjecaj na pamćenje",
+        "hu": "Emlékezetre ható",
+        "nl": "Beïnvloedt het geheugen",
+        "nb": "Påvirker hukommelsen",
+        "ro": "Afectează memoria",
+        "sl": "Vpliv na spomin",
+        "sv": "Påverkar minnet",
+        "th": "ส่งผลต่อความทรงจำ",
+        "tr": "Hafızayı etkileyen",
+        "vi": "Ảnh hưởng trí nhớ"
+      }
     },
     "tag-e995904e02421cc9a9393b7d": {
       "aliases": [
@@ -75515,7 +77908,36 @@
       "aliases": [
         "死体"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Cadaver",
+        "ja": "死体",
+        "zh": "尸体",
+        "zh-Hant": "屍體",
+        "ko": "시체",
+        "fr": "Cadavre",
+        "de": "Leiche",
+        "es": "Cadáver",
+        "it": "Cadavere",
+        "pt": "Cadáver",
+        "pl": "Zwłoki",
+        "ru": "Труп",
+        "uk": "Труп",
+        "ar": "جثة",
+        "cs": "Mrtvola",
+        "cy": "Corff marw",
+        "da": "Lig",
+        "el": "Πτώμα",
+        "hr": "Leš",
+        "hu": "Holttest",
+        "nl": "Lijk",
+        "nb": "Lik",
+        "ro": "Cadavru",
+        "sl": "Truplo",
+        "sv": "Lik",
+        "th": "ศพ",
+        "tr": "Ceset",
+        "vi": "Thi thể"
+      }
     },
     "tag-ecfc421eb5809c38a06b4c5d": {
       "aliases": [
@@ -75539,7 +77961,36 @@
       "aliases": [
         "聴覚"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Auditory",
+        "ja": "聴覚",
+        "zh": "听觉性",
+        "zh-Hant": "聽覺性",
+        "ko": "청각",
+        "fr": "Auditif",
+        "de": "Akustisch",
+        "es": "Auditivo",
+        "it": "Uditivo",
+        "pt": "Auditivo",
+        "pl": "Słuchowe",
+        "ru": "Слуховой",
+        "uk": "Слуховий",
+        "ar": "سمعي",
+        "cs": "Sluchové",
+        "cy": "Clywedol",
+        "da": "Auditiv",
+        "el": "Ακουστικό",
+        "hr": "Slušno",
+        "hu": "Hallási",
+        "nl": "Auditief",
+        "nb": "Auditiv",
+        "ro": "Auditiv",
+        "sl": "Slušno",
+        "sv": "Auditiv",
+        "th": "การได้ยิน",
+        "tr": "İşitsel",
+        "vi": "Thính giác"
+      }
     },
     "tag-ed224a8d63624b14be7ce11c": {
       "aliases": [
@@ -75983,7 +78434,36 @@
       "aliases": [
         "搞笑"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Comedy",
+        "ja": "コメディ",
+        "zh": "喜剧",
+        "zh-Hant": "喜劇",
+        "ko": "코미디",
+        "fr": "Comédie",
+        "de": "Komödie",
+        "es": "Comedia",
+        "it": "Commedia",
+        "pl": "Komedia",
+        "pt": "Comédia",
+        "ru": "Комедия",
+        "uk": "Комедія",
+        "ar": "كوميديا",
+        "cs": "Komedie",
+        "cy": "Comedi",
+        "da": "Komedie",
+        "el": "Κωμωδία",
+        "hr": "Komedija",
+        "hu": "Vígjáték",
+        "nb": "Komedie",
+        "nl": "Komedie",
+        "ro": "Comedie",
+        "sl": "Komedija",
+        "sv": "Komedi",
+        "th": "ตลก",
+        "tr": "Komedi",
+        "vi": "Hài kịch"
+      }
     },
     "tag-ef23e0cb45012e71ba79c7b7": {
       "aliases": [
@@ -76789,7 +79269,36 @@
       "aliases": [
         "유클리드"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Euclid",
+        "ja": "Euclid",
+        "zh": "Euclid",
+        "zh-Hant": "Euclid",
+        "ko": "유클리드",
+        "fr": "Euclide",
+        "de": "Euclid",
+        "es": "Euclid",
+        "it": "Euclid",
+        "pt": "Euclídeo",
+        "pl": "Euclid",
+        "ru": "Евклид",
+        "uk": "Евклід",
+        "ar": "إقليدس",
+        "cs": "Euclid",
+        "cy": "Euclid",
+        "da": "Euclid",
+        "el": "Ευκλείδης",
+        "hr": "Euclid",
+        "hu": "Euclid",
+        "nl": "Euclid",
+        "nb": "Euclid",
+        "ro": "Euclid",
+        "sl": "Euclid",
+        "sv": "Euclid",
+        "th": "Euclid",
+        "tr": "Euclid",
+        "vi": "Euclid"
+      }
     },
     "tag-f339dbb9777968ed43a7cf38": {
       "aliases": [
@@ -79513,7 +82022,36 @@
       "aliases": [
         "taumiel"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Thaumiel",
+        "ja": "Thaumiel",
+        "zh": "Thaumiel",
+        "zh-Hant": "Thaumiel",
+        "ko": "타우미엘",
+        "fr": "Thaumiel",
+        "de": "Thaumiel",
+        "es": "Taumiel",
+        "it": "Thaumiel",
+        "pt": "Taumiel",
+        "pl": "Thaumiel",
+        "ru": "Таумиэль",
+        "uk": "Тауміель",
+        "ar": "ثاومييل",
+        "cs": "Thaumiel",
+        "cy": "Thaumiel",
+        "da": "Thaumiel",
+        "el": "Thaumiel",
+        "hr": "Thaumiel",
+        "hu": "Thaumiel",
+        "nl": "Thaumiel",
+        "nb": "Thaumiel",
+        "ro": "Thaumiel",
+        "sl": "Thaumiel",
+        "sv": "Thaumiel",
+        "th": "Thaumiel",
+        "tr": "Thaumiel",
+        "vi": "Thaumiel"
+      }
     },
     "tav": {
       "aliases": [
@@ -80028,7 +82566,36 @@
       "aliases": [
         "thaumiel"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Thaumiel",
+        "ja": "Thaumiel",
+        "zh": "Thaumiel",
+        "zh-Hant": "Thaumiel",
+        "ko": "타우미엘",
+        "fr": "Thaumiel",
+        "de": "Thaumiel",
+        "es": "Taumiel",
+        "it": "Thaumiel",
+        "pt": "Taumiel",
+        "pl": "Thaumiel",
+        "ru": "Таумиэль",
+        "uk": "Тауміель",
+        "ar": "ثاومييل",
+        "cs": "Thaumiel",
+        "cy": "Thaumiel",
+        "da": "Thaumiel",
+        "el": "Thaumiel",
+        "hr": "Thaumiel",
+        "hu": "Thaumiel",
+        "nl": "Thaumiel",
+        "nb": "Thaumiel",
+        "ro": "Thaumiel",
+        "sl": "Thaumiel",
+        "sv": "Thaumiel",
+        "th": "Thaumiel",
+        "tr": "Thaumiel",
+        "vi": "Thaumiel"
+      }
     },
     "the-administrator": {
       "aliases": [
@@ -80538,7 +83105,36 @@
       "aliases": [
         "traduzido"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Translation",
+        "ja": "翻訳作品",
+        "zh": "翻译",
+        "zh-Hant": "翻譯",
+        "ko": "번역",
+        "fr": "Traduction",
+        "de": "Übersetzung",
+        "es": "Traducción",
+        "it": "Traduzione",
+        "pt": "Tradução",
+        "pl": "Tłumaczenie",
+        "ru": "Перевод",
+        "uk": "Переклад",
+        "ar": "ترجمة",
+        "cs": "Překlad",
+        "cy": "Cyfieithiad",
+        "da": "Oversættelse",
+        "el": "Μετάφραση",
+        "hr": "Prijevod",
+        "hu": "Fordítás",
+        "nl": "Vertaling",
+        "nb": "Oversettelse",
+        "ro": "Traducere",
+        "sl": "Prevod",
+        "sv": "Översättning",
+        "th": "งานแปล",
+        "tr": "Çeviri",
+        "vi": "Bản dịch"
+      }
     },
     "trafigurazione": {
       "aliases": [
@@ -80604,7 +83200,36 @@
       "aliases": [
         "translation"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Translation",
+        "ja": "翻訳作品",
+        "zh": "翻译",
+        "zh-Hant": "翻譯",
+        "ko": "번역",
+        "fr": "Traduction",
+        "de": "Übersetzung",
+        "es": "Traducción",
+        "it": "Traduzione",
+        "pt": "Tradução",
+        "pl": "Tłumaczenie",
+        "ru": "Перевод",
+        "uk": "Переклад",
+        "ar": "ترجمة",
+        "cs": "Překlad",
+        "cy": "Cyfieithiad",
+        "da": "Oversættelse",
+        "el": "Μετάφραση",
+        "hr": "Prijevod",
+        "hu": "Fordítás",
+        "nl": "Vertaling",
+        "nb": "Oversettelse",
+        "ro": "Traducere",
+        "sl": "Prevod",
+        "sv": "Översättning",
+        "th": "งานแปล",
+        "tr": "Çeviri",
+        "vi": "Bản dịch"
+      }
     },
     "transmisja": {
       "aliases": [
@@ -81000,7 +83625,36 @@
       "aliases": [
         "uncontained"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Uncontained",
+        "ja": "未収容",
+        "zh": "未收容",
+        "zh-Hant": "未收容",
+        "ko": "미격리",
+        "fr": "Non confiné",
+        "de": "Nicht eingedämmt",
+        "es": "Sin contener",
+        "it": "Non contenuto",
+        "pt": "Não contido",
+        "pl": "Niezabezpieczone",
+        "ru": "Не содержится",
+        "uk": "Не утримується",
+        "ar": "غير محتوى",
+        "cs": "Nezajištěno",
+        "cy": "Heb ei gyfyngu",
+        "da": "Ikke indesluttet",
+        "el": "Εκτός περιορισμού",
+        "hr": "Izvan nadzora",
+        "hu": "Nincs elzárva",
+        "nl": "Niet ingesloten",
+        "nb": "Ikke innesluttet",
+        "ro": "Neizolat",
+        "sl": "Nezadržano",
+        "sv": "Inte innesluten",
+        "th": "ยังไม่ได้กักกัน",
+        "tr": "Muhafaza altında değil",
+        "vi": "Chưa quản thúc"
+      }
     },
     "uncontainedyay": {
       "aliases": [
@@ -81773,7 +84427,36 @@
       "aliases": [
         "visual"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Visual",
+        "ja": "視覚",
+        "zh": "视觉性",
+        "zh-Hant": "視覺性",
+        "ko": "시각",
+        "fr": "Visuel",
+        "de": "Visuell",
+        "es": "Visual",
+        "it": "Visivo",
+        "pt": "Visual",
+        "pl": "Wzrokowe",
+        "ru": "Зрительный",
+        "uk": "Зоровий",
+        "ar": "بصري",
+        "cs": "Zrakové",
+        "cy": "Gweledol",
+        "da": "Visuel",
+        "el": "Οπτικό",
+        "hr": "Vizualno",
+        "hu": "Vizuális",
+        "nl": "Visueel",
+        "nb": "Visuell",
+        "ro": "Vizual",
+        "sl": "Vidno",
+        "sv": "Visuell",
+        "th": "การมองเห็น",
+        "tr": "Görsel",
+        "vi": "Thị giác"
+      }
     },
     "visuale": {
       "aliases": [
@@ -81809,13 +84492,71 @@
       "aliases": [
         "vivant"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Alive",
+        "ja": "生存",
+        "zh": "活物",
+        "zh-Hant": "活物",
+        "ko": "생물",
+        "fr": "Vivant",
+        "de": "Lebendig",
+        "es": "Vivo",
+        "it": "Vivente",
+        "pl": "Żywy",
+        "pt": "Vivo",
+        "ru": "Живой",
+        "uk": "Живе",
+        "ar": "حي",
+        "cs": "Živý",
+        "cy": "Byw",
+        "da": "Levende",
+        "el": "Ζωντανό",
+        "hr": "Živo",
+        "hu": "Élő",
+        "nb": "Levende",
+        "nl": "Levend",
+        "ro": "Viu",
+        "sl": "Živo",
+        "sv": "Levande",
+        "th": "มีชีวิต",
+        "tr": "Canlı",
+        "vi": "Còn sống"
+      }
     },
     "vivo": {
       "aliases": [
         "vivo"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Alive",
+        "ja": "生存",
+        "zh": "活物",
+        "zh-Hant": "活物",
+        "ko": "생물",
+        "fr": "Vivant",
+        "de": "Lebendig",
+        "es": "Vivo",
+        "it": "Vivente",
+        "pl": "Żywy",
+        "pt": "Vivo",
+        "ru": "Живой",
+        "uk": "Живе",
+        "ar": "حي",
+        "cs": "Živý",
+        "cy": "Byw",
+        "da": "Levende",
+        "el": "Ζωντανό",
+        "hr": "Živo",
+        "hu": "Élő",
+        "nb": "Levende",
+        "nl": "Levend",
+        "ro": "Viu",
+        "sl": "Živo",
+        "sv": "Levande",
+        "th": "มีชีวิต",
+        "tr": "Canlı",
+        "vi": "Còn sống"
+      }
     },
     "vizual": {
       "aliases": [
@@ -82073,7 +84814,36 @@
       "aliases": [
         "weapon"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Weapon",
+        "ja": "武器",
+        "zh": "武器",
+        "zh-Hant": "武器",
+        "ko": "무기",
+        "fr": "Arme",
+        "de": "Waffe",
+        "es": "Arma",
+        "it": "Arma",
+        "pt": "Arma",
+        "pl": "Broń",
+        "ru": "Оружие",
+        "uk": "Зброя",
+        "ar": "سلاح",
+        "cs": "Zbraň",
+        "cy": "Arf",
+        "da": "Våben",
+        "el": "Όπλο",
+        "hr": "Oružje",
+        "hu": "Fegyver",
+        "nl": "Wapen",
+        "nb": "Våpen",
+        "ro": "Armă",
+        "sl": "Orožje",
+        "sv": "Vapen",
+        "th": "อาวุธ",
+        "tr": "Silah",
+        "vi": "Vũ khí"
+      }
     },
     "weather": {
       "aliases": [
@@ -82871,7 +85641,36 @@
       "aliases": [
         "zneutralizowane"
       ],
-      "labels": {}
+      "labels": {
+        "en": "Neutralized",
+        "ja": "Neutralized",
+        "zh": "无效化",
+        "zh-Hant": "無效化",
+        "ko": "무효",
+        "fr": "Neutralisé",
+        "de": "Neutralisiert",
+        "es": "Neutralizado",
+        "it": "Neutralizzato",
+        "pt": "Neutralizado",
+        "pl": "Zneutralizowane",
+        "ru": "Нейтрализованный",
+        "uk": "Нейтралізований",
+        "ar": "تم تحييده",
+        "cs": "Neutralizováno",
+        "cy": "Wedi’i niwtraleiddio",
+        "da": "Neutraliseret",
+        "el": "Εξουδετερωμένο",
+        "hr": "Neutralizirano",
+        "hu": "Semlegesített",
+        "nl": "Geneutraliseerd",
+        "nb": "Nøytralisert",
+        "ro": "Neutralizat",
+        "sl": "Nevtralizirano",
+        "sv": "Neutraliserad",
+        "th": "ถูกทำให้หมดสภาพ",
+        "tr": "Etkisiz hâle getirilmiş",
+        "vi": "Đã vô hiệu hóa"
+      }
     },
     "zombieverso": {
       "aliases": [

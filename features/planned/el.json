@@ -729,8 +729,8 @@
       "id": "weekly-009",
       "themeId": "humanoid-biological",
       "publishedAt": "2027-01-06T10:00:00.000Z",
-      "title": "Ανθρωπόμορφα × Βιολογία",
-      "introduction": "Εξερευνήστε το θέμα «Ανθρωπόμορφα × Βιολογία» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
+      "title": "Μια άλλη ζωή με ανθρώπινη μορφή",
+      "introduction": "Δύο χέρια, δύο πόδια κι ένα γνώριμο πρόσωπο. Όσο περισσότερα μαθαίνουμε για τη ζωή αυτών των όντων, τόσο πιο δύσκολα τα αποκαλούμε ανθρώπους.",
       "coverImage": "features/images/weekly-009-v1.png",
       "articles": [
         {
@@ -825,7 +825,7 @@
       "id": "weekly-010",
       "themeId": "humanoid-hostile",
       "publishedAt": "2027-01-13T10:00:00.000Z",
-      "title": "Ανθρωπόμορφα × Εχθρότητα",
+      "title": "Μια ανθρώπινη μορφή πλησιάζει",
       "introduction": "Εξερευνήστε το θέμα «Ανθρωπόμορφα × Εχθρότητα» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
       "coverImage": "features/images/weekly-010-v1.png",
       "articles": [
@@ -919,7 +919,7 @@
       "id": "weekly-011",
       "themeId": "biological-infectious",
       "publishedAt": "2027-01-20T10:00:00.000Z",
-      "title": "Βιολογία × Μετάδοση",
+      "title": "Πέρα από τον πρώτο ξενιστή",
       "introduction": "Εξερευνήστε το θέμα «Βιολογία × Μετάδοση» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
       "coverImage": "features/images/weekly-011-v1.png",
       "articles": [
@@ -1012,7 +1012,7 @@
       "id": "weekly-012",
       "themeId": "sentient-mind_affecting",
       "publishedAt": "2027-01-27T10:00:00.000Z",
-      "title": "Νοημοσύνη × Επίδραση στον νου",
+      "title": "Νόες που εισχωρούν στον δικό μας",
       "introduction": "Εξερευνήστε το θέμα «Νοημοσύνη × Επίδραση στον νου» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
       "coverImage": "features/images/weekly-012-v1.png",
       "articles": [
@@ -3511,6 +3511,66 @@
           "url": "https://scp-el.wikidot.com/scp-173",
           "sourceTags": [
             "hostile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weekly-047",
+      "themeId": "humanoid-regenerative",
+      "publishedAt": "2027-09-29T10:00:00.000Z",
+      "title": "Ανθρωπόμορφα × Αναγέννηση",
+      "introduction": "Εξερευνήστε το θέμα «Ανθρωπόμορφα × Αναγέννηση» και συγκρίνετε τις ομοιότητες και τις διαφορές αυτών των ανωμαλιών.",
+      "coverImage": "features/images/weekly-047-v1.png",
+      "articles": [
+        {
+          "itemId": "scp-series-781",
+          "title": "Ανυποψίαστος διαμορφωτής ονείρων",
+          "blurb": "Το SCP-781 φαίνεται να είναι ένας άνθρωπος άνδρας μεσογειακής καταγωγής, ηλικίας περίπου [ΑΠΟΡΡΗΤΑ] ετών κατά την █/█/10.Ωστόσο, όταν ανακτήθηκε για πρώτη φορά το █/█/97, φαινόταν να είναι περίπου [ΑΠΟΡΡΗΤΑ] ετών.",
+          "url": "https://scp-el.wikidot.com/scp-781",
+          "sourceTags": [
+            "humanoid",
+            "regenerative"
+          ]
+        },
+        {
+          "itemId": "scp-series-670",
+          "title": "Οικογένεια βαμβακιού",
+          "blurb": "Το SCP-670-1 και το SCP-670-2 φαίνονται να είναι ο «πατέρας» και η «μητέρα» της οικογένειας, κρίνοντας από το ύψος τους και τα σχόλια που έγιναν στις συνεντεύξεις, ενώ το SCP-670-3 και το SCP-670-4 είναι τα «παιδιά» της…",
+          "url": "https://scp-el.wikidot.com/scp-670",
+          "sourceTags": [
+            "humanoid",
+            "regenerative"
+          ]
+        },
+        {
+          "itemId": "scp-series-497",
+          "title": "Το κοχύλι",
+          "blurb": "Το SCP-497 φαίνεται να είναι ένα κοχύλι Eustrombus gigas.Οι ηχογραφήσεις έχουν δείξει ότι το SCP-497 εκπέμπει συνεχώς έναν πολύ αχνό ήχο φωνών που ουρλιάζουν από το κέλυφος του.",
+          "url": "https://scp-el.wikidot.com/scp-497",
+          "sourceTags": [
+            "humanoid",
+            "regenerative"
+          ]
+        },
+        {
+          "itemId": "scp-series-465",
+          "title": "Πάρτι σε ένα κουτί",
+          "blurb": "Το SCP-465-01 είναι ένα μεγάλο κουτί από χαρτόνι δύο τεμαχίων διακοσμημένο με ξεθωριασμένο μοτίβο κομφετί που ήταν δημοφιλές στη δεκαετία του 1970.",
+          "url": "https://scp-el.wikidot.com/scp-465",
+          "sourceTags": [
+            "humanoid",
+            "regenerative"
+          ]
+        },
+        {
+          "itemId": "scp-series-069",
+          "title": "Δεύτερη ευκαιρία",
+          "blurb": "Το SCP-069 είναι μια υποθετικά ανθρωποειδής οντότητα με ποικίλα χαρακτηριστικά και φύλο.",
+          "url": "https://scp-el.wikidot.com/scp-069",
+          "sourceTags": [
+            "humanoid",
+            "regenerative"
           ]
         }
       ]

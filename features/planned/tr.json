@@ -740,8 +740,8 @@
       "id": "weekly-009",
       "themeId": "humanoid-biological",
       "publishedAt": "2027-01-06T10:00:00.000Z",
-      "title": "İnsansı × Biyoloji",
-      "introduction": "“İnsansı × Biyoloji” temasını keşfedin ve bu anomalilerin benzerliklerini ve farklarını karşılaştırın.",
+      "title": "İnsan biçiminde başka bir yaşam",
+      "introduction": "İki el, iki ayak ve tanıdık bir yüz. Bu varlıkların yaşamlarını öğrendikçe onlara insan demek zorlaşıyor.",
       "coverImage": "features/images/weekly-009-v1.png",
       "articles": [
         {
@@ -838,7 +838,7 @@
       "id": "weekly-010",
       "themeId": "humanoid-hostile",
       "publishedAt": "2027-01-13T10:00:00.000Z",
-      "title": "İnsansı × Düşmanlık",
+      "title": "Bir insan silueti yaklaşıyor",
       "introduction": "“İnsansı × Düşmanlık” temasını keşfedin ve bu anomalilerin benzerliklerini ve farklarını karşılaştırın.",
       "coverImage": "features/images/weekly-010-v1.png",
       "articles": [
@@ -931,7 +931,7 @@
       "id": "weekly-011",
       "themeId": "biological-infectious",
       "publishedAt": "2027-01-20T10:00:00.000Z",
-      "title": "Biyoloji × Bulaşma",
+      "title": "İlk konağın ötesinde",
       "introduction": "“Biyoloji × Bulaşma” temasını keşfedin ve bu anomalilerin benzerliklerini ve farklarını karşılaştırın.",
       "coverImage": "features/images/weekly-011-v1.png",
       "articles": [
@@ -1026,7 +1026,7 @@
       "id": "weekly-012",
       "themeId": "sentient-mind_affecting",
       "publishedAt": "2027-01-27T10:00:00.000Z",
-      "title": "Zekâ × Zihinsel etki",
+      "title": "Düşüncelerimize sızan zihinler",
       "introduction": "“Zekâ × Zihinsel etki” temasını keşfedin ve bu anomalilerin benzerliklerini ve farklarını karşılaştırın.",
       "coverImage": "features/images/weekly-012-v1.png",
       "articles": [

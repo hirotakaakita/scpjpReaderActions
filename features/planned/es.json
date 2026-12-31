@@ -762,8 +762,8 @@
       "id": "weekly-009",
       "themeId": "humanoid-biological",
       "publishedAt": "2027-01-06T10:00:00.000Z",
-      "title": "Humanoide × Biológico",
-      "introduction": "Explora el tema «Humanoide × Biológico» y compara las semejanzas y diferencias de estas anomalías.",
+      "title": "Otra vida con forma humana",
+      "introduction": "Dos manos, dos pies y un rostro familiar. Cuanto más sabemos de la vida de estos seres, más dudamos en llamarlos humanos.",
       "coverImage": "features/images/weekly-009-v1.png",
       "articles": [
         {
@@ -860,7 +860,7 @@
       "id": "weekly-010",
       "themeId": "humanoid-hostile",
       "publishedAt": "2027-01-13T10:00:00.000Z",
-      "title": "Humanoide × Hostil",
+      "title": "Se acerca una figura humana",
       "introduction": "Explora el tema «Humanoide × Hostil» y compara las semejanzas y diferencias de estas anomalías.",
       "coverImage": "features/images/weekly-010-v1.png",
       "articles": [
@@ -958,7 +958,7 @@
       "id": "weekly-011",
       "themeId": "biological-infectious",
       "publishedAt": "2027-01-20T10:00:00.000Z",
-      "title": "Biológico × Infeccioso",
+      "title": "Más allá del primer huésped",
       "introduction": "Explora el tema «Biológico × Infeccioso» y compara las semejanzas y diferencias de estas anomalías.",
       "coverImage": "features/images/weekly-011-v1.png",
       "articles": [
@@ -1056,7 +1056,7 @@
       "id": "weekly-012",
       "themeId": "sentient-mind_affecting",
       "publishedAt": "2027-01-27T10:00:00.000Z",
-      "title": "Consciente × Influencia mental",
+      "title": "Mentes que se adentran en la nuestra",
       "introduction": "Explora el tema «Consciente × Influencia mental» y compara las semejanzas y diferencias de estas anomalías.",
       "coverImage": "features/images/weekly-012-v1.png",
       "articles": [

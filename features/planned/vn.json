@@ -762,8 +762,8 @@
       "id": "weekly-009",
       "themeId": "humanoid-biological",
       "publishedAt": "2027-01-06T10:00:00.000Z",
-      "title": "Hình người × Sinh học",
-      "introduction": "Khám phá chủ đề «Hình người × Sinh học» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
+      "title": "Sự sống khác trong hình hài con người",
+      "introduction": "Hai tay, hai chân và một gương mặt quen thuộc. Nhưng càng hiểu cách những sinh vật ấy sống, ta càng ngần ngại gọi chúng là người.",
       "coverImage": "features/images/weekly-009-v1.png",
       "articles": [
         {
@@ -860,7 +860,7 @@
       "id": "weekly-010",
       "themeId": "humanoid-hostile",
       "publishedAt": "2027-01-13T10:00:00.000Z",
-      "title": "Hình người × Thù địch",
+      "title": "Bóng người đang đến gần",
       "introduction": "Khám phá chủ đề «Hình người × Thù địch» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
       "coverImage": "features/images/weekly-010-v1.png",
       "articles": [
@@ -958,7 +958,7 @@
       "id": "weekly-011",
       "themeId": "biological-infectious",
       "publishedAt": "2027-01-20T10:00:00.000Z",
-      "title": "Sinh học × Lây nhiễm",
+      "title": "Vượt khỏi vật chủ đầu tiên",
       "introduction": "Khám phá chủ đề «Sinh học × Lây nhiễm» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
       "coverImage": "features/images/weekly-011-v1.png",
       "articles": [
@@ -1056,7 +1056,7 @@
       "id": "weekly-012",
       "themeId": "sentient-mind_affecting",
       "publishedAt": "2027-01-27T10:00:00.000Z",
-      "title": "Có tri giác × Ảnh hưởng tâm trí",
+      "title": "Những trí tuệ len vào tâm trí ta",
       "introduction": "Khám phá chủ đề «Có tri giác × Ảnh hưởng tâm trí» và so sánh những điểm giống và khác nhau giữa các dị thể này.",
       "coverImage": "features/images/weekly-012-v1.png",
       "articles": [

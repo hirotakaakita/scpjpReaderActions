@@ -29,7 +29,7 @@ test('localize fallback labels without changing a custom label or tag ID',()=>{
  }
 });
 test('reviewed weekly themes cover all non-Japanese display locales',()=>{
- for(const locale of locales.filter(l=>l!=='ja')) for(const week of require('../features/schedule.json').weeks.slice(0,8)){
+ for(const locale of locales.filter(l=>l!=='ja')) for(const week of require('../features/schedule.json').weeks.slice(0,12)){
   assert.ok(localizedFeatureTitle(locale,week.themeId,''),locale+'/'+week.id);
  }
  assert.equal(localizedFeatureTitle('jp','spatial','監修済み'),'監修済み');
@@ -43,4 +43,27 @@ test('missing themes require five real matching articles',()=>{
  const edition=buildEdition('en',theme,rows,new Map(),{});
  assert.equal(edition.articles.length,5);
  assert.equal(edition.title,'Almost human');
+});
+
+test('class translations preserve IDs even if two labels agree',()=>{
+ const dict=readDictionary(path.join(__dirname,'../tag-dictionary.json'));
+ const {localizeTags}=require('../tag-dictionary');
+ const tags=localizeTags(['euclid','euclide'],'ko',dict);
+ assert.deepEqual(tags.map(t=>t.id),['euclid','euclide']);
+ assert.deepEqual(tags.map(t=>t.label),['유클리드','유클리드']);
+});
+
+test('localized weekly introductions cover every UI locale and preserve unedited copy',()=>{
+ const {localizedFeatureIntro}=require('../generate-weekly-features');
+ for(const locale of locales.filter(l=>l!=='ja')) {
+   assert.ok(localizedFeatureIntro(locale,'humanoid-biological','').length>30,locale);
+   assert.equal(localizedFeatureIntro(locale,'unknown','original'),'original');
+ }
+ assert.equal(localizedFeatureIntro('jp','humanoid-biological','既存'),'既存');
+});
+
+test('a shared Korean label alone cannot put a French article in the biology theme',()=>{
+ const {groups}=require('../generate-weekly-features');
+ assert.ok(!groups({tags:['vivant']}).has('biological'));
+ assert.ok(groups({tags:['humanoide']}).has('humanoid'));
 });

@@ -17,6 +17,7 @@ for (const row of pending) assert.deepEqual(byId.get(row.id),row);
 const summary = [];
 const notices = read('feature-notification-messages.json');
 const usage = new Map();
+const {branchLocales} = require('../tag-dictionary');
 let empty = [], planned = 0, mechanical = 0;
 for (const branch of Object.keys(LANGUAGES)) {
   assert.ok(notices[branch]?.trim(), 'Missing feature notification for '+branch);
@@ -27,9 +28,10 @@ for (const branch of Object.keys(LANGUAGES)) {
   for (const row of rows) for (const tag of row.tags || []) {
     const id = tag.id || tag;
     if (!byId.has(id)) continue;
-    if (!usage.has(id)) usage.set(id,{count:0,branches:{}});
+    if (!usage.has(id)) usage.set(id,{count:0,missingUses:0,branches:{}});
     const info=usage.get(id);
     info.count++;
+    if (byId.get(id).missing.includes(branchLocales[branch] || branch)) info.missingUses++;
     info.branches[branch]=(info.branches[branch]||0)+1;
   }
   const plan=read('features/planned/'+branch+'.json');
@@ -50,7 +52,7 @@ for(const id of Object.keys(manga)) {
   }
 }
 const board=require('../research-board/runtime-delivery').loadAudit('local-data');
-const queue=pending.map(({id,aliases,missing})=>({id,aliases,missing,...(usage.get(id)||{count:0})})).sort((a,b)=>b.count-a.count);
+const queue=pending.map(({id,aliases,missing})=>({id,aliases,missing,...(usage.get(id)||{count:0,missingUses:0})})).sort((a,b)=>b.missingUses-a.missingUses || b.count-a.count);
 summary.push('## Translation coverage', 'Tags awaiting at least one translation: '+pending.length+' / '+Object.keys(dictionary.tags).length,
   'Unresolved identity checks: '+board.identityReview.length,
   'Theme pairs awaiting editorial titles: '+mechanical+' / '+planned,

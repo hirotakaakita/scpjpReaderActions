@@ -1,7 +1,7 @@
 'use strict';
 // Reconcile planned editions after catalog refresh; never publish or notify.
 const fs=require('node:fs'),path=require('node:path');
-const {buildEdition,localizedFeatureTitle,loadCatalogs,matches,rankCandidates,featureArticle}=require('./generate-weekly-features');
+const {buildEdition,localizedFeatureIntro,localizedFeatureTitle,loadCatalogs,matches,rankCandidates,featureArticle}=require('./generate-weekly-features');
 
 function reconcile(catalog,rows,weeks,editorials=new Map()) {
  const source=new Map(rows.map(row=>[row.itemId,row])),themes=new Map(weeks.map(t=>[t.id,t]));
@@ -90,6 +90,11 @@ function refresh({root=__dirname,catalogs}={}) {
   for (const feature of result.catalog.features) {
     if(editorials.has(feature.id)) continue;
     const title=localizedFeatureTitle(language,feature.themeId,feature.title);
+    const intro=localizedFeatureIntro(language,feature.themeId,feature.introduction);
+    if(intro!==feature.introduction) {
+      feature.introduction=intro;
+      result.changes.push({featureId:feature.id,localizedIntro:true});
+    }
     if(title!==feature.title) {
       feature.title=title;
       result.changes.push({featureId:feature.id,localizedTitle:true});
