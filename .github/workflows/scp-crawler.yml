@@ -390,7 +390,7 @@ jobs:
 
       - name: Commit and push results
         run: |
-          git add local-data/ features/planned/ tag-dictionary.json tag-translations-pending.json
+          git add local-data/ features/planned/ tag-dictionary.json
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else

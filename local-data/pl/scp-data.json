@@ -1,7 +1,7 @@
 {
   "totalCount": 2121,
   "language": "pl",
-  "timestamp": "2026-12-25T13:47:05.491Z",
+  "timestamp": "2027-01-01T17:01:25.764Z",
   "duration": 1400,
   "status": "completed",
   "statistics": {
@@ -582,7 +582,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miniaturowe",
@@ -951,7 +951,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -1238,7 +1238,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -1514,7 +1514,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -2017,7 +2017,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "reanimacja",
@@ -2315,7 +2315,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "sen",
@@ -2389,7 +2389,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "insekt",
@@ -2533,7 +2533,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -2624,7 +2624,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "lingwistyczne",
@@ -2808,7 +2808,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -3098,7 +3098,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miejsce",
@@ -3348,7 +3348,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "laboratoria-prometeusza",
@@ -3464,7 +3464,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -3533,7 +3533,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -4241,7 +4241,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "lekarz-plagi",
@@ -4393,7 +4393,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "przymus",
@@ -4601,7 +4601,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -4720,7 +4720,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -4858,7 +4858,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "metamorficzne",
@@ -5205,7 +5205,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -5825,7 +5825,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezniszczalne",
@@ -5890,7 +5890,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "metamorficzne",
@@ -5983,7 +5983,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-aec14bccd93843c72dc5ade1",
@@ -6204,7 +6204,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "inskrypcja",
@@ -6431,7 +6431,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "inskrypcja",
@@ -6513,7 +6513,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "inskrypcja",
@@ -6883,7 +6883,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -7087,7 +7087,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "inskrypcja",
@@ -7306,7 +7306,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "korozyjne",
@@ -7399,7 +7399,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-9b1f662ccb65cd643b36aed6",
@@ -7925,7 +7925,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-7d8bf195e745f24fab2ec625",
@@ -8209,7 +8209,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miejsce",
@@ -8431,7 +8431,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "iris-thompson",
@@ -8539,7 +8539,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -8713,7 +8713,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "portal",
@@ -9159,7 +9159,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -9293,7 +9293,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "lingwistyczne",
@@ -9723,7 +9723,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "religijne",
@@ -10005,7 +10005,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nienamacalne",
@@ -10524,7 +10524,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "oko",
@@ -10600,7 +10600,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "medyczne",
@@ -10815,7 +10815,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezniszczalne",
@@ -10883,7 +10883,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -12776,7 +12776,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-f50b5a575dc2e81f203dd624",
@@ -13180,7 +13180,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "mechanizm",
@@ -13581,7 +13581,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nienamacalne",
@@ -13648,7 +13648,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "pozaziemskie",
@@ -13806,7 +13806,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-19b12b70e6dab896efcc484b",
@@ -13876,7 +13876,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -14239,7 +14239,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "prorocze",
@@ -14523,7 +14523,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komputer",
@@ -14848,7 +14848,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -15121,7 +15121,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-aec14bccd93843c72dc5ade1",
@@ -15250,7 +15250,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -15312,7 +15312,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "mechaniczne",
@@ -15384,7 +15384,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -15456,7 +15456,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-9b3c2ec3c2a943372c01f01e",
@@ -15660,7 +15660,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "medyczne",
@@ -15983,7 +15983,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nieaktualne",
@@ -16049,7 +16049,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-aec14bccd93843c72dc5ade1",
@@ -16426,7 +16426,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-aec14bccd93843c72dc5ade1",
@@ -17064,7 +17064,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -17132,7 +17132,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -17549,7 +17549,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -17609,7 +17609,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -18630,7 +18630,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nienamacalne",
@@ -19204,7 +19204,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nieaktualne",
@@ -19737,7 +19737,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-9b1f662ccb65cd643b36aed6",
@@ -19802,7 +19802,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezniszczalne",
@@ -19979,7 +19979,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -20163,7 +20163,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -20677,7 +20677,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "obserwacyjne",
@@ -20813,7 +20813,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "przymus",
@@ -21074,7 +21074,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "reanimacja",
@@ -21275,7 +21275,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -21517,7 +21517,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "religijne",
@@ -21699,7 +21699,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "ontokinetyczne",
@@ -21868,7 +21868,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -22092,7 +22092,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -22174,7 +22174,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -23204,7 +23204,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "pojazd",
@@ -23601,7 +23601,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "reprodukcyjne",
@@ -23882,7 +23882,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "paradoks",
@@ -24348,7 +24348,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-89f6998b88c9ff8159439408",
@@ -25055,7 +25055,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -25256,7 +25256,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-9b1f662ccb65cd643b36aed6",
@@ -25579,7 +25579,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -25645,7 +25645,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -26099,7 +26099,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miejsce",
@@ -26278,7 +26278,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-fb0e67e40c3ef3776c755d46",
@@ -26578,7 +26578,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "pozawymiarowe",
@@ -27113,7 +27113,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miejsce",
@@ -27186,7 +27186,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -27604,7 +27604,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-aec14bccd93843c72dc5ade1",
@@ -27671,7 +27671,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "medyczne",
@@ -27801,7 +27801,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "korozyjne",
@@ -28400,7 +28400,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "muzyczne",
@@ -28643,7 +28643,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -28890,7 +28890,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -29084,7 +29084,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-aec14bccd93843c72dc5ade1",
@@ -29693,7 +29693,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "kot",
@@ -29766,7 +29766,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "przestrzenne",
@@ -30020,7 +30020,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -30158,7 +30158,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "obserwacyjne",
@@ -30312,7 +30312,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "prorocze",
@@ -30443,7 +30443,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-a4fb1b6cd9e716ecb74189d2",
@@ -30506,7 +30506,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -30576,7 +30576,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-b774cb505e1eb6d61d55f2c0",
@@ -31279,7 +31279,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "memetyczne",
@@ -31361,7 +31361,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -31429,7 +31429,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "metamorficzne",
@@ -31511,7 +31511,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -32601,7 +32601,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -32728,7 +32728,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-a4fb1b6cd9e716ecb74189d2",
@@ -32977,7 +32977,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meteorologiczne",
@@ -33048,7 +33048,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komputer",
@@ -33108,7 +33108,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miejsce",
@@ -33712,7 +33712,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -34054,7 +34054,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rebelia-chaosu",
@@ -35479,7 +35479,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "medyczne",
@@ -35608,7 +35608,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -35879,7 +35879,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miejsce",
@@ -35957,7 +35957,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -36040,7 +36040,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "inteligencja-kolektywna",
@@ -36113,7 +36113,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -36247,7 +36247,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -36389,7 +36389,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8cc2f7bcaf86d0637718526a",
@@ -36534,7 +36534,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -36817,7 +36817,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "metamorficzne",
@@ -36930,7 +36930,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -37081,7 +37081,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -37151,7 +37151,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "mechaniczne",
@@ -37355,7 +37355,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "radioaktywne",
@@ -37625,7 +37625,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-b3cdc52282ccda22cd78d4b4",
@@ -37704,7 +37704,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miejsce",
@@ -38098,7 +38098,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -38243,7 +38243,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meteorologiczne",
@@ -38816,7 +38816,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -38976,7 +38976,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-aec14bccd93843c72dc5ade1",
@@ -39035,7 +39035,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -39191,7 +39191,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "marshall-carter-and-dark",
@@ -39327,7 +39327,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "marshall-carter-and-dark",
@@ -39469,7 +39469,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-36002e5db12b5f6d4265f8f6",
@@ -39937,7 +39937,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "neurologiczne",
@@ -40139,7 +40139,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-b41278d5ec2c1ccfa6d407c7",
@@ -40343,7 +40343,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-b774cb505e1eb6d61d55f2c0",
@@ -40469,7 +40469,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-9b1f662ccb65cd643b36aed6",
@@ -40850,7 +40850,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "inskrypcja",
@@ -40905,7 +40905,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -41065,7 +41065,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "powietrzne",
@@ -41257,7 +41257,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-15a5ee76f9d07254a465a625",
@@ -41397,7 +41397,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "inskrypcja",
@@ -41600,7 +41600,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "radioaktywne",
@@ -41911,7 +41911,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "telekinetyczne",
@@ -41965,7 +41965,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nienamacalne",
@@ -42347,7 +42347,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -42906,7 +42906,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-fa496f43510c3886a64f9988",
@@ -43167,7 +43167,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -43322,7 +43322,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komputer",
@@ -43447,7 +43447,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "samopowielanie",
@@ -43515,7 +43515,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -43638,7 +43638,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nieaktualne",
@@ -43949,7 +43949,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -44484,7 +44484,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -44768,7 +44768,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "las",
@@ -44833,7 +44833,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "robot",
@@ -45245,7 +45245,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezniszczalne",
@@ -46004,7 +46004,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -46208,7 +46208,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komputer",
@@ -46396,7 +46396,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-6e395e961f010dca8caf06c2",
@@ -46455,7 +46455,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -46520,7 +46520,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -48022,7 +48022,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "reprodukcyjne",
@@ -48161,7 +48161,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-fa496f43510c3886a64f9988",
@@ -48289,7 +48289,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miejsce",
@@ -48559,7 +48559,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "religijne",
@@ -49256,7 +49256,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -49456,7 +49456,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "klaun",
@@ -49538,7 +49538,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -49952,7 +49952,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -50541,7 +50541,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -50619,7 +50619,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-aec14bccd93843c72dc5ade1",
@@ -50815,7 +50815,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rebelia-chaosu",
@@ -50946,7 +50946,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -51214,7 +51214,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "metamorficzne",
@@ -51289,7 +51289,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -51771,7 +51771,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -51934,7 +51934,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -51994,7 +51994,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "pozaziemskie",
@@ -52075,7 +52075,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -52130,7 +52130,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -52594,7 +52594,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-e7dad34b775ef4a7bb69c601",
@@ -52907,7 +52907,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nienamacalne",
@@ -53111,7 +53111,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -53201,7 +53201,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "judith-low",
@@ -53410,7 +53410,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -53967,7 +53967,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "judith-low",
@@ -54412,7 +54412,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "marshall-carter-and-dark",
@@ -54476,7 +54476,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nienamacalne",
@@ -54773,7 +54773,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "kino",
@@ -54847,7 +54847,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -54922,7 +54922,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -55106,7 +55106,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -55444,7 +55444,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -55954,7 +55954,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "reanimacja",
@@ -56015,7 +56015,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "telekinetyczne",
@@ -56315,7 +56315,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -56567,7 +56567,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miejsce",
@@ -56661,7 +56661,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -56734,7 +56734,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-a4fb1b6cd9e716ecb74189d2",
@@ -57315,7 +57315,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-5d6e589c259e18a1e0d5e933",
@@ -57720,7 +57720,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -57846,7 +57846,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "metamorficzne",
@@ -58375,7 +58375,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "laboratoria-prometeusza",
@@ -58552,7 +58552,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "ontokinetyczne",
@@ -59131,7 +59131,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -59219,7 +59219,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -60120,7 +60120,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -60179,7 +60179,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miejsce",
@@ -61040,7 +61040,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "insekt",
@@ -61127,7 +61127,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "marshall-carter-and-dark",
@@ -61617,7 +61617,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "klaun",
@@ -61959,7 +61959,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "korozyjne",
@@ -62440,7 +62440,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "narracyjne",
@@ -62516,7 +62516,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "inskrypcja",
@@ -64114,7 +64114,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "ruchome",
@@ -64603,7 +64603,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "kot",
@@ -64995,7 +64995,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -65123,7 +65123,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-aec14bccd93843c72dc5ade1",
@@ -65270,7 +65270,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -65735,7 +65735,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -66681,7 +66681,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -67029,7 +67029,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -67537,7 +67537,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -67603,7 +67603,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -67788,7 +67788,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "smakowe",
@@ -67842,7 +67842,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezniszczalne",
@@ -68042,7 +68042,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-fa496f43510c3886a64f9988",
@@ -68502,7 +68502,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-e1c68890789c403c3ba86ac8",
@@ -68909,7 +68909,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nieruchome",
@@ -68987,7 +68987,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "obserwacyjne",
@@ -69239,7 +69239,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -69391,7 +69391,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -69646,7 +69646,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -70137,7 +70137,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "paradoks",
@@ -70269,7 +70269,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -70390,7 +70390,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "muzyczne",
@@ -70456,7 +70456,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -70524,7 +70524,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -70780,7 +70780,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miejsce",
@@ -70928,7 +70928,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -71140,7 +71140,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezniszczalne",
@@ -71374,7 +71374,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "sen",
@@ -71500,7 +71500,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "kot",
@@ -71635,7 +71635,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -72836,7 +72836,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "ijamea",
@@ -73189,7 +73189,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "memetyczne",
@@ -73355,7 +73355,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "memetyczne",
@@ -73655,7 +73655,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "katalog-deepwell",
@@ -73860,7 +73860,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "insekt",
@@ -74303,7 +74303,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -74360,7 +74360,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -74482,7 +74482,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -74602,7 +74602,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -74848,7 +74848,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "katalog-deepwell",
@@ -75400,7 +75400,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "neurologiczne",
@@ -75466,7 +75466,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "mimetyczne",
@@ -75609,7 +75609,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "koncepcyjne",
@@ -75671,7 +75671,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -75748,7 +75748,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "katalog-deepwell",
@@ -75950,7 +75950,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -76031,7 +76031,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "narracyjne",
@@ -76537,7 +76537,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -76882,7 +76882,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -77020,7 +77020,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "krew",
@@ -77220,7 +77220,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -77358,7 +77358,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -77621,7 +77621,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-b3cdc52282ccda22cd78d4b4",
@@ -78300,7 +78300,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "koncepcyjne",
@@ -78447,7 +78447,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "inicjatywa-horyzontu",
@@ -79378,7 +79378,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "insekt",
@@ -79439,7 +79439,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -79552,7 +79552,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-aec14bccd93843c72dc5ade1",
@@ -79866,7 +79866,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miejsce",
@@ -79944,7 +79944,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -80022,7 +80022,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komitet-etyki",
@@ -80234,7 +80234,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -80299,7 +80299,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "pozaziemskie",
@@ -80356,7 +80356,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "katalog-deepwell",
@@ -80432,7 +80432,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -80683,7 +80683,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -80963,7 +80963,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -81173,7 +81173,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -81469,7 +81469,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -81622,7 +81622,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "reanimacja",
@@ -81679,7 +81679,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -81884,7 +81884,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -81992,7 +81992,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -82260,7 +82260,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-aec14bccd93843c72dc5ade1",
@@ -82976,7 +82976,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "maria-jones",
@@ -83039,7 +83039,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "religijne",
@@ -83316,7 +83316,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "ptak",
@@ -83396,7 +83396,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -83711,7 +83711,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -84146,7 +84146,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -84440,7 +84440,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "kierownik-ibanez",
@@ -84741,7 +84741,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "katalog-deepwell",
@@ -85483,7 +85483,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "marshall-carter-and-dark",
@@ -85535,7 +85535,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -86043,7 +86043,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8cc2f7bcaf86d0637718526a",
@@ -86117,7 +86117,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-b77ccda8832210d0fea7e39d",
@@ -86199,7 +86199,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nienamacalne",
@@ -86286,7 +86286,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "maria-jones",
@@ -86351,7 +86351,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "medyczne",
@@ -86477,7 +86477,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "koncepcyjne",
@@ -86811,7 +86811,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -88088,7 +88088,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -88445,7 +88445,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komitet-etyki",
@@ -88715,7 +88715,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "marie-surratt",
@@ -88926,7 +88926,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -88997,7 +88997,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -89629,7 +89629,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-5d6e589c259e18a1e0d5e933",
@@ -89713,7 +89713,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-f50b5a575dc2e81f203dd624",
@@ -89838,7 +89838,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -90260,7 +90260,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "muzyczne",
@@ -90450,7 +90450,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -90649,7 +90649,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komputer",
@@ -90773,7 +90773,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -90860,7 +90860,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -91118,7 +91118,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -91688,7 +91688,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -91781,7 +91781,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -92029,7 +92029,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -92120,7 +92120,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -92495,7 +92495,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "media",
@@ -92584,7 +92584,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "las",
@@ -92807,7 +92807,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -92963,7 +92963,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-9b1f662ccb65cd643b36aed6",
@@ -93023,7 +93023,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -94119,7 +94119,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "ontokinetyczne",
@@ -94335,7 +94335,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "mechaniczne",
@@ -94418,7 +94418,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "mimetyczne",
@@ -94871,7 +94871,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-5f0d24ebfd336a0c152e3a6c",
@@ -95560,7 +95560,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "kot",
@@ -95622,7 +95622,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8c8d6647576a7b319389390f",
@@ -95827,7 +95827,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "metamorficzne",
@@ -96096,7 +96096,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nienamacalne",
@@ -96325,7 +96325,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nienamacalne",
@@ -96602,7 +96602,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miniaturowe",
@@ -96849,7 +96849,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "reanimacja",
@@ -97044,7 +97044,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-aac691310e472e1ea8904205",
@@ -97187,7 +97187,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-fa496f43510c3886a64f9988",
@@ -98931,7 +98931,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "las",
@@ -99136,7 +99136,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -99519,7 +99519,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nienamacalne",
@@ -100010,7 +100010,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -100274,7 +100274,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-3fb2ec930b211129a53bb5fc",
@@ -100388,7 +100388,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "kain-pathos-crow",
@@ -100786,7 +100786,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "inskrypcja",
@@ -101342,7 +101342,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -102017,7 +102017,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "pozaziemskie",
@@ -102211,7 +102211,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -102489,7 +102489,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -102758,7 +102758,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "religijne",
@@ -104101,7 +104101,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -104331,7 +104331,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "just-girly-things",
@@ -104410,7 +104410,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-aec14bccd93843c72dc5ade1",
@@ -104522,7 +104522,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -105069,7 +105069,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "metamorficzne",
@@ -105256,7 +105256,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -105720,7 +105720,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-9b1f662ccb65cd643b36aed6",
@@ -105900,7 +105900,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "obserwacyjne",
@@ -106705,7 +106705,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -106837,7 +106837,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "rozumne",
@@ -106945,7 +106945,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -107004,7 +107004,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -107272,7 +107272,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "program-integracyjny",
@@ -107657,7 +107657,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -107906,7 +107906,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "lista-0",
@@ -108312,7 +108312,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -108524,7 +108524,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meteorologiczne",
@@ -108721,7 +108721,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komitet-etyki",
@@ -109330,7 +109330,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -109472,7 +109472,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "koncepcyjne",
@@ -109642,7 +109642,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8cc2f7bcaf86d0637718526a",
@@ -109716,7 +109716,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "lista-0",
@@ -109775,7 +109775,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -109839,7 +109839,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "lista-0",
@@ -110140,7 +110140,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "lista-0",
@@ -110241,7 +110241,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komitet-etyki",
@@ -110555,7 +110555,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "inskrypcja",
@@ -110625,7 +110625,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "powietrzne",
@@ -110740,7 +110740,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "koncepcyjne",
@@ -111550,7 +111550,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "joke",
@@ -111927,7 +111927,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "joke",
@@ -112622,7 +112622,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "joke",
@@ -112822,7 +112822,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "joke",
@@ -112881,7 +112881,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "joke",
@@ -113056,7 +113056,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "joke",
@@ -113298,7 +113298,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "joke",
@@ -113710,7 +113710,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "joke",
@@ -114163,7 +114163,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "joke",
@@ -114442,7 +114442,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "joke",
@@ -114792,7 +114792,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-19b12b70e6dab896efcc484b",
@@ -114856,7 +114856,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-e1c68890789c403c3ba86ac8",
@@ -115700,7 +115700,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komitet-etyki",
@@ -116031,7 +116031,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -116200,7 +116200,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komitet-etyki",
@@ -116424,7 +116424,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -116550,7 +116550,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -116613,7 +116613,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komitet-etyki",
@@ -116723,7 +116723,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -116774,7 +116774,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -116923,7 +116923,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -116990,7 +116990,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "mimetyczne",
@@ -117120,7 +117120,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "muzyczne",
@@ -117372,7 +117372,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "medyczne",
@@ -117545,7 +117545,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -117604,7 +117604,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -117714,7 +117714,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -117840,7 +117840,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -118096,7 +118096,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "narracyjne",
@@ -118218,7 +118218,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "miasto",
@@ -118332,7 +118332,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -118509,7 +118509,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-8cc2f7bcaf86d0637718526a",
@@ -118631,7 +118631,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -119442,7 +119442,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -119662,7 +119662,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -119764,7 +119764,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nienamacalne",
@@ -120059,7 +120059,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "metamorficzne",
@@ -121250,7 +121250,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -121541,7 +121541,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -121691,7 +121691,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -121864,7 +121864,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "muzyczne",
@@ -122132,7 +122132,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -122458,7 +122458,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -122647,7 +122647,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -122943,7 +122943,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -123061,7 +123061,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -123120,7 +123120,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nienamacalne",
@@ -123340,7 +123340,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -123411,7 +123411,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "mechaniczne",
@@ -123663,7 +123663,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "inteligencja-kolektywna",
@@ -123825,7 +123825,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "mechaniczne",
@@ -123955,7 +123955,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "obserwacyjne",
@@ -124085,7 +124085,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komitet-etyki",
@@ -124270,7 +124270,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "metamorficzne",
@@ -124955,7 +124955,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-5d6e589c259e18a1e0d5e933",
@@ -125199,7 +125199,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-f021d7c6126dddb3d4bda6d0",
@@ -126035,7 +126035,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -126094,7 +126094,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -126405,7 +126405,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meteorologiczne",
@@ -126484,7 +126484,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -126744,7 +126744,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -126807,7 +126807,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -126913,7 +126913,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -127098,7 +127098,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komitet-etyki",
@@ -127212,7 +127212,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -127452,7 +127452,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -127582,7 +127582,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -127673,7 +127673,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -128307,7 +128307,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "muzyczne",
@@ -128441,7 +128441,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "hy-brasil",
@@ -128922,7 +128922,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -129555,7 +129555,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-f021d7c6126dddb3d4bda6d0",
@@ -129965,7 +129965,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "korozyjne",
@@ -130386,7 +130386,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "nienamacalne",
@@ -130441,7 +130441,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -130551,7 +130551,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "niezabezpieczone",
@@ -130638,7 +130638,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -131384,7 +131384,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -131967,7 +131967,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -132030,7 +132030,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "interaktywne",
@@ -132717,7 +132717,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -133438,7 +133438,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "online",
@@ -133540,7 +133540,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -133831,7 +133831,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -133910,7 +133910,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -133977,7 +133977,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -134340,7 +134340,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komputer",
@@ -135366,7 +135366,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "muzyczne",
@@ -135732,7 +135732,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komitet-etyki",
@@ -135803,7 +135803,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "koigarezaki-shinbun",
@@ -136023,7 +136023,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -136232,7 +136232,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "narracyjne",
@@ -136311,7 +136311,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -136634,7 +136634,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "kain",
@@ -137286,7 +137286,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -137507,7 +137507,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "koncepcyjne",
@@ -137809,7 +137809,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -138120,7 +138120,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -139357,7 +139357,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komitet-etyki",
@@ -139424,7 +139424,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -139955,7 +139955,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "komitet-etyki",
@@ -140104,7 +140104,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -140155,7 +140155,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "neurologiczne",
@@ -140226,7 +140226,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -140627,7 +140627,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "meta",
@@ -140765,7 +140765,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",
@@ -140974,7 +140974,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-95c5b6b8dd05389cf0e9aa30",
@@ -141557,7 +141557,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-f50b5a575dc2e81f203dd624",
@@ -142364,7 +142364,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "joke",
@@ -142435,7 +142435,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "joke",
@@ -142624,7 +142624,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "joke",
@@ -142750,7 +142750,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "joke",
@@ -143140,7 +143140,7 @@
         },
         {
           "id": "humanoid",
-          "label": "Humanoidalny"
+          "label": "humanoid"
         },
         {
           "id": "tag-bc34da44d8b873c07e3c8368",

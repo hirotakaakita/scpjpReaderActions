@@ -39,7 +39,7 @@ test('prepare then merge embeds labels and preserves cached object tags and fail
     assert.equal(fs.readFileSync(jpFile, 'utf8'), fs.readFileSync(path.join(output, 'scp-data.json'), 'utf8'));
     const en = JSON.parse(fs.readFileSync(path.join(output, 'en', 'scp-data.json')));
     assert.equal(en.data[0].tags.length, 1);
-    assert.equal(en.data[0].tags[0].label, dictionary.tags.humanoid.labels.en);
+    assert.equal(en.data[0].tags[0].label, 'Previous label');
     assert.equal(JSON.parse(fs.readFileSync(path.join(output, 'jp', 'meta.json'))).lastUpdated, jp.timestamp);
     // The next crawl can reuse object tags without losing IDs or labels.
     const again = prepare(root);

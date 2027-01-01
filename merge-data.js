@@ -4,7 +4,7 @@ const { stringifyAsciiSafe } = require('./local-crawler');
 const { LANGUAGES } = require('./languages');
 const { partialFileName } = require('./partial-file');
 const { deduplicateArticles, validateCatalogs } = require('./catalog-identity');
-const { publicTags, publicTagEntries } = require('./public-tags');
+const { publicTagEntries } = require('./public-tags');
 const { readDictionary, indexDictionary, localizeTags } = require('./tag-dictionary');
 
 /**
@@ -42,7 +42,7 @@ function mergeLanguage(lang, partialDir, baseOutputDir) {
       console.warn(`[${lang}] ${page}.json のdataが空のためスキップします。`);
       return false;
     }
-    results.push(...partial.data.map(item => ({ ...item, tags: publicTags(item.tags) })));
+    results.push(...partial.data.map(item => ({ ...item, tags: publicTagEntries(item.tags) })));
     timestamps.push(partial.timestamp);
     totalDuration += partial.duration || 0;
     console.log(`[${lang}] ${page}: ${partial.data.length}件`);

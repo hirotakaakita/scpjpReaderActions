@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const { JSDOM, VirtualConsole } = require('jsdom');
 const axios = require('axios');
-const { publicTags } = require('./public-tags');
+const { publicTags, publicTagEntries } = require('./public-tags');
 const { LANGUAGES, DEFAULT_ENTRY_PATTERN } = require('./languages');
 const { articleUrl, deduplicateArticles } = require('./catalog-identity');
 const { capture: captureRelatedDocument } = require('./related-documents');
@@ -544,7 +544,7 @@ class LocalSCPCrawler {
         await this.waitForArticleRequestSlot();
         const record=await require('./related-documents').fetchRecord(scpUrl,null,{metadataDirectory:this.metadataDirectory});
         return {fetchSucceeded:true,articleTitle:record.title,objectClass:record.objectClass,rating:record.rating,imageUrl:record.imageUrl,
-          descriptionExcerpt:record.descriptionExcerpt||null,descriptionVersion:record.descriptionVersion,tags:publicTags(record.tags),tagVersion:TAG_RULE_VERSION};
+          descriptionExcerpt:record.descriptionExcerpt||null,descriptionVersion:record.descriptionVersion,tags:publicTagEntries(record.tags),tagVersion:TAG_RULE_VERSION};
       } catch (error) {
         if(error.articleUnavailable)return {fetchSucceeded:false,articleUnavailable:true,unavailableReason:error.message,tags:[]};
         if ([404, 410].includes(error.response?.status)) return { fetchSucceeded: false, articleUnavailable: true, unavailableReason: 'not_found', tags: [] };
@@ -698,7 +698,7 @@ class LocalSCPCrawler {
             rating: rating,
             descriptionExcerpt: descriptionExcerpt,
             descriptionVersion,
-            tags: publicTags(tags),
+            tags: publicTagEntries(tags),
             tagVersion: tagVersion,
             tagFetchStatus: tagFetchStatus,
             isTranslatedJP: !entry.isUntranslated,

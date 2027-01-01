@@ -1,6 +1,6 @@
 const fs = require('node:fs');
 const crypto = require('node:crypto');
-const { publicTags } = require('./public-tags');
+const { publicTags, publicTagEntries } = require('./public-tags');
 
 const locales = ['ru', 'en', 'ja', 'zh', 'cs', 'de', 'es', 'fr', 'it', 'ko', 'pl', 'pt', 'th', 'uk', 'vi', 'zh-Hant'];
 const branchLocales = { jp: 'ja', cn: 'zh', ua: 'uk', vn: 'vi', 'zh-tr': 'zh-Hant', int: 'en' };
@@ -56,45 +56,31 @@ function updateDictionary(dictionary, values) {
   return dictionary;
 }
 function localizeTags(values, branch, dictionary, index = indexDictionary(dictionary)) {
-  const locale = branchLocales[branch] || branch;
   const result = new Map();
-  for (const value of publicTags(values)) {
+  for (const tag of publicTagEntries(values)) {
+    const value = typeof tag === 'string' ? tag : tag.id;
     const id = index.get(value);
-    if (!id) throw new Error(`Prepare tag dictionary before merging: ${value}`);
-    const entry = dictionary.tags[id];
-    const label = entry.labels[locale];
-    // Missing translations remain explicit in the report; never fabricate one.
-    result.set(id, { id, label: label || entry.aliases[0] || id });
+    if (!id) throw new Error('Prepare tag dictionary before merging: '+value);
+    // A Wiki spelling is evidence even when it happens to match the search ID.
+    const label = readable(tag.label) || readable(value) || fallback(dictionary.tags[id], branch, id);
+    if (!result.has(id) || result.get(id).label === id) result.set(id, { id, label });
   }
   return [...result.values()];
 }
-// Retained primary catalogs can contain ID-only tags. Rehydrate their display
-// labels at delivery time without changing tag IDs or explicit source labels.
+function readable(value) {
+  return typeof value === 'string' && value.trim() && !/^tag-[a-f0-9]{24}$/.test(value.trim()) ? value : null;
+}
+function fallback(entry, branch, id) {
+  const alias = entry?.aliases.find(readable);
+  return (readable(id) ? entry?.labels[branchLocales[branch] || branch] : alias) || alias || id;
+}
+// Only legacy ID-only records need dictionary recovery.
 function restoreTagLabels(values, branch, dictionary, index = indexDictionary(dictionary), storedLabels = {}) {
-  const locale = branchLocales[branch] || branch;
   return values.map(value => {
     const id = typeof value === 'string' ? value : value?.id;
-    if (typeof id !== 'string') return value;
-    const translated = dictionary.tags[index.get(id)]?.labels[locale];
-    const embedded = typeof value === 'object' ? value.label : null;
-    // A previous raw alias is a fallback, not an editorial override.
-    if (translated && (!embedded || embedded === id || dictionary.tags[index.get(id)].aliases.includes(embedded))
-        && (!storedLabels?.[id] || storedLabels[id] === id || dictionary.tags[index.get(id)].aliases.includes(storedLabels[id]))) {
-      return { ...(typeof value === 'object' ? value : {}), id, label: translated };
-    }
-    if (typeof embedded === 'string' && embedded.trim() &&
-        !(embedded === id && /^tag-[a-f0-9]{24}$/.test(id))) return value;
-    const entry = dictionary.tags[index.get(id)];
-    const stored = storedLabels?.[id];
-    const label = typeof stored === 'string' && stored.trim() ? stored :
-      entry?.labels[locale] || entry?.aliases[0] || id;
+    if (typeof id !== 'string' || readable(value.label)) return value;
+    const label = readable(storedLabels?.[id]) || fallback(dictionary.tags[index.get(id)], branch, id);
     return typeof value === 'string' ? { id, label } : { ...value, label };
-  });
-}
-function pendingTranslations(dictionary) {
-  return Object.entries(dictionary.tags).flatMap(([id, entry]) => {
-    const missing = locales.filter(locale => !entry.labels[locale]);
-    return missing.length ? [{ id, aliases: entry.aliases, missing }] : [];
   });
 }
 function saveDictionary(file, dictionary) {
@@ -104,4 +90,4 @@ function saveDictionary(file, dictionary) {
   fs.writeFileSync(file, JSON.stringify(sorted, null, 2) + '\n');
 }
 module.exports = { branchLocales, locales, readDictionary, indexDictionary, updateDictionary,
-  localizeTags, restoreTagLabels, pendingTranslations, saveDictionary };
+  localizeTags, restoreTagLabels, saveDictionary };

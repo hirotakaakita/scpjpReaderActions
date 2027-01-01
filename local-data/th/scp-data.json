@@ -1,7 +1,7 @@
 {
   "totalCount": 1119,
   "language": "th",
-  "timestamp": "2026-12-25T13:47:05.491Z",
+  "timestamp": "2027-01-01T17:01:25.929Z",
   "duration": 721,
   "status": "completed",
   "statistics": {
@@ -12636,7 +12636,7 @@
         },
         {
           "id": "biological",
-          "label": "\u0e0a\u0e35\u0e27\u0e20\u0e32\u0e1e"
+          "label": "biological"
         },
         {
           "id": "euclid",
@@ -12656,7 +12656,7 @@
         },
         {
           "id": "plant",
-          "label": "\u0e1e\u0e37\u0e0a"
+          "label": "plant"
         },
         {
           "id": "serpents-hand",
@@ -12795,7 +12795,7 @@
         },
         {
           "id": "self_replicating",
-          "label": "\u0e08\u0e33\u0e25\u0e2d\u0e07\u0e15\u0e31\u0e27\u0e40\u0e2d\u0e07"
+          "label": "self-replicating"
         },
         {
           "id": "transfiguration",
@@ -12874,7 +12874,7 @@
         },
         {
           "id": "spatial",
-          "label": "\u0e21\u0e34\u0e15\u0e34\u0e41\u0e25\u0e30\u0e1e\u0e37\u0e49\u0e19\u0e17\u0e35\u0e48"
+          "label": "spatial"
         }
       ],
       "tagVersion": 3,
@@ -15154,7 +15154,7 @@
         },
         {
           "id": "liquid",
-          "label": "\u0e02\u0e2d\u0e07\u0e40\u0e2b\u0e25\u0e27"
+          "label": "liquid"
         },
         {
           "id": "marshall-carter-and-dark",
@@ -15810,7 +15810,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "metallic",
@@ -15834,7 +15834,7 @@
         },
         {
           "id": "sentient",
-          "label": "\u0e21\u0e35\u0e2a\u0e15\u0e34\u0e1b\u0e31\u0e0d\u0e0d\u0e32"
+          "label": "sentient"
         },
         {
           "id": "statue",
@@ -17368,7 +17368,7 @@
         },
         {
           "id": "mechanical",
-          "label": "\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e08\u0e31\u0e01\u0e23"
+          "label": "mechanical"
         },
         {
           "id": "safe",
@@ -18372,7 +18372,7 @@
         },
         {
           "id": "mind_affecting",
-          "label": "\u0e2a\u0e48\u0e07\u0e1c\u0e25\u0e15\u0e48\u0e2d\u0e08\u0e34\u0e15\u0e43\u0e08"
+          "label": "mind-affecting"
         },
         {
           "id": "safe",
@@ -19748,7 +19748,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "predatory",
@@ -20525,7 +20525,7 @@
         },
         {
           "id": "biological",
-          "label": "\u0e0a\u0e35\u0e27\u0e20\u0e32\u0e1e"
+          "label": "biological"
         },
         {
           "id": "hard-to-destroy-reptile",
@@ -20657,7 +20657,7 @@
         },
         {
           "id": "plant",
-          "label": "\u0e1e\u0e37\u0e0a"
+          "label": "plant"
         },
         {
           "id": "predatory",
@@ -20892,7 +20892,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "marshall-carter-and-dark",
@@ -20916,11 +20916,11 @@
         },
         {
           "id": "sentient",
-          "label": "\u0e21\u0e35\u0e2a\u0e15\u0e34\u0e1b\u0e31\u0e0d\u0e0d\u0e32"
+          "label": "sentient"
         },
         {
           "id": "temporal",
-          "label": "\u0e40\u0e27\u0e25\u0e32"
+          "label": "temporal"
         }
       ],
       "tagVersion": 3,
@@ -26402,7 +26402,7 @@
         },
         {
           "id": "liquid",
-          "label": "\u0e02\u0e2d\u0e07\u0e40\u0e2b\u0e25\u0e27"
+          "label": "liquid"
         },
         {
           "id": "marshall-carter-and-dark",
@@ -29761,7 +29761,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "marshall-carter-and-dark",
@@ -29777,7 +29777,7 @@
         },
         {
           "id": "sentient",
-          "label": "\u0e21\u0e35\u0e2a\u0e15\u0e34\u0e1b\u0e31\u0e0d\u0e0d\u0e32"
+          "label": "sentient"
         },
         {
           "id": "teleportation",
@@ -30128,7 +30128,7 @@
         },
         {
           "id": "mind_affecting",
-          "label": "\u0e2a\u0e48\u0e07\u0e1c\u0e25\u0e15\u0e48\u0e2d\u0e08\u0e34\u0e15\u0e43\u0e08"
+          "label": "mind-affecting"
         },
         {
           "id": "visual",
@@ -30588,7 +30588,7 @@
         },
         {
           "id": "mechanical",
-          "label": "\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e08\u0e31\u0e01\u0e23"
+          "label": "mechanical"
         },
         {
           "id": "safe",
@@ -31489,7 +31489,7 @@
         },
         {
           "id": "spatial",
-          "label": "\u0e21\u0e34\u0e15\u0e34\u0e41\u0e25\u0e30\u0e1e\u0e37\u0e49\u0e19\u0e17\u0e35\u0e48"
+          "label": "spatial"
         },
         {
           "id": "toxic",
@@ -32344,7 +32344,7 @@
         },
         {
           "id": "infohazard",
-          "label": "\u0e20\u0e31\u0e22\u0e08\u0e32\u0e01\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25"
+          "label": "infohazard"
         },
         {
           "id": "neurological",
@@ -33224,7 +33224,7 @@
         },
         {
           "id": "mind_affecting",
-          "label": "\u0e2a\u0e48\u0e07\u0e1c\u0e25\u0e15\u0e48\u0e2d\u0e08\u0e34\u0e15\u0e43\u0e08"
+          "label": "mind-affecting"
         },
         {
           "id": "subterranean",
@@ -34411,7 +34411,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "musical",
@@ -34423,7 +34423,7 @@
         },
         {
           "id": "reality_altering",
-          "label": "\u0e1a\u0e34\u0e14\u0e40\u0e1a\u0e37\u0e2d\u0e19\u0e04\u0e27\u0e32\u0e21\u0e40\u0e1b\u0e47\u0e19\u0e08\u0e23\u0e34\u0e07"
+          "label": "reality-bending"
         },
         {
           "id": "safe",
@@ -35563,7 +35563,7 @@
       "tags": [
         {
           "id": "artifact",
-          "label": "\u0e27\u0e31\u0e15\u0e16\u0e38"
+          "label": "artifact"
         },
         {
           "id": "island",
@@ -35591,7 +35591,7 @@
         },
         {
           "id": "temporal",
-          "label": "\u0e40\u0e27\u0e25\u0e32"
+          "label": "temporal"
         }
       ],
       "tagVersion": 3,
@@ -36734,7 +36734,7 @@
         },
         {
           "id": "infohazard",
-          "label": "\u0e20\u0e31\u0e22\u0e08\u0e32\u0e01\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25"
+          "label": "infohazard"
         },
         {
           "id": "meta",
@@ -43731,7 +43731,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "safe",
@@ -43833,7 +43833,7 @@
       "tags": [
         {
           "id": "artifact",
-          "label": "\u0e27\u0e31\u0e15\u0e16\u0e38"
+          "label": "artifact"
         },
         {
           "id": "radioactive",
@@ -43998,7 +43998,7 @@
         },
         {
           "id": "biological",
-          "label": "\u0e0a\u0e35\u0e27\u0e20\u0e32\u0e1e"
+          "label": "biological"
         },
         {
           "id": "omnivorous",
@@ -44010,7 +44010,7 @@
         },
         {
           "id": "sentient",
-          "label": "\u0e21\u0e35\u0e2a\u0e15\u0e34\u0e1b\u0e31\u0e0d\u0e0d\u0e32"
+          "label": "sentient"
         },
         {
           "id": "telekinetic",
@@ -44214,7 +44214,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -44444,7 +44444,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "light",
@@ -44566,7 +44566,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "metamorphic",
@@ -44629,7 +44629,7 @@
         },
         {
           "id": "biological",
-          "label": "\u0e0a\u0e35\u0e27\u0e20\u0e32\u0e1e"
+          "label": "biological"
         },
         {
           "id": "keter",
@@ -44692,7 +44692,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "scp-th",
@@ -44731,7 +44731,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "love",
@@ -45182,11 +45182,11 @@
         },
         {
           "id": "biological",
-          "label": "\u0e0a\u0e35\u0e27\u0e20\u0e32\u0e1e"
+          "label": "biological"
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "safe",
@@ -45259,7 +45259,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "scp-th",
@@ -45302,7 +45302,7 @@
       "tags": [
         {
           "id": "biological",
-          "label": "\u0e0a\u0e35\u0e27\u0e20\u0e32\u0e1e"
+          "label": "biological"
         },
         {
           "id": "extraterrestrial",
@@ -45314,7 +45314,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -45432,7 +45432,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "scp-th",
@@ -45501,7 +45501,7 @@
         },
         {
           "id": "infohazard",
-          "label": "\u0e20\u0e31\u0e22\u0e08\u0e32\u0e01\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25"
+          "label": "infohazard"
         },
         {
           "id": "knowing-publishing",
@@ -45634,7 +45634,7 @@
       "tags": [
         {
           "id": "biological",
-          "label": "\u0e0a\u0e35\u0e27\u0e20\u0e32\u0e1e"
+          "label": "biological"
         },
         {
           "id": "neutralized",
@@ -45642,7 +45642,7 @@
         },
         {
           "id": "plant",
-          "label": "\u0e1e\u0e37\u0e0a"
+          "label": "plant"
         },
         {
           "id": "scp-th",
@@ -45728,7 +45728,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "scp-th",
@@ -45736,7 +45736,7 @@
         },
         {
           "id": "sentient",
-          "label": "\u0e21\u0e35\u0e2a\u0e15\u0e34\u0e1b\u0e31\u0e0d\u0e0d\u0e32"
+          "label": "sentient"
         },
         {
           "id": "transmission",
@@ -45895,7 +45895,7 @@
       "tags": [
         {
           "id": "artifact",
-          "label": "\u0e27\u0e31\u0e15\u0e16\u0e38"
+          "label": "artifact"
         },
         {
           "id": "association-of-black-magic-power-users",
@@ -45931,15 +45931,15 @@
         },
         {
           "id": "hostile",
-          "label": "\u0e40\u0e1b\u0e47\u0e19\u0e1b\u0e23\u0e1b\u0e31\u0e01\u0e29\u0e4c"
+          "label": "hostile"
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "mind_affecting",
-          "label": "\u0e2a\u0e48\u0e07\u0e1c\u0e25\u0e15\u0e48\u0e2d\u0e08\u0e34\u0e15\u0e43\u0e08"
+          "label": "mind-affecting"
         },
         {
           "id": "predatory",
@@ -45955,7 +45955,7 @@
         },
         {
           "id": "sentient",
-          "label": "\u0e21\u0e35\u0e2a\u0e15\u0e34\u0e1b\u0e31\u0e0d\u0e0d\u0e32"
+          "label": "sentient"
         },
         {
           "id": "statue",
@@ -46022,7 +46022,7 @@
         },
         {
           "id": "sentient",
-          "label": "\u0e21\u0e35\u0e2a\u0e15\u0e34\u0e1b\u0e31\u0e0d\u0e0d\u0e32"
+          "label": "sentient"
         }
       ],
       "tagVersion": 3,
@@ -46417,7 +46417,7 @@
         },
         {
           "id": "biological",
-          "label": "\u0e0a\u0e35\u0e27\u0e20\u0e32\u0e1e"
+          "label": "biological"
         },
         {
           "id": "electromagnetic",
@@ -46429,7 +46429,7 @@
         },
         {
           "id": "mechanical",
-          "label": "\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e08\u0e31\u0e01\u0e23"
+          "label": "mechanical"
         },
         {
           "id": "meteorological",
@@ -46676,7 +46676,7 @@
       "tags": [
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "safe",
@@ -46735,11 +46735,11 @@
         },
         {
           "id": "hostile",
-          "label": "\u0e40\u0e1b\u0e47\u0e19\u0e1b\u0e23\u0e1b\u0e31\u0e01\u0e29\u0e4c"
+          "label": "hostile"
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "predatory",
@@ -46751,7 +46751,7 @@
         },
         {
           "id": "sentient",
-          "label": "\u0e21\u0e35\u0e2a\u0e15\u0e34\u0e1b\u0e31\u0e0d\u0e0d\u0e32"
+          "label": "sentient"
         },
         {
           "id": "teleportation",
@@ -46931,11 +46931,11 @@
         },
         {
           "id": "hostile",
-          "label": "\u0e40\u0e1b\u0e47\u0e19\u0e1b\u0e23\u0e1b\u0e31\u0e01\u0e29\u0e4c"
+          "label": "hostile"
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "predatory",
@@ -47174,7 +47174,7 @@
         },
         {
           "id": "liquid",
-          "label": "\u0e02\u0e2d\u0e07\u0e40\u0e2b\u0e25\u0e27"
+          "label": "liquid"
         },
         {
           "id": "loop",
@@ -47315,7 +47315,7 @@
         },
         {
           "id": "infohazard",
-          "label": "\u0e20\u0e31\u0e22\u0e08\u0e32\u0e01\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25"
+          "label": "infohazard"
         },
         {
           "id": "keter",
@@ -47456,7 +47456,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "memetic",
@@ -47484,7 +47484,7 @@
         },
         {
           "id": "spatial",
-          "label": "\u0e21\u0e34\u0e15\u0e34\u0e41\u0e25\u0e30\u0e1e\u0e37\u0e49\u0e19\u0e17\u0e35\u0e48"
+          "label": "spatial"
         },
         {
           "id": "vehicle",
@@ -47596,7 +47596,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "lost",
@@ -47663,7 +47663,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "religious",
@@ -47679,7 +47679,7 @@
         },
         {
           "id": "sentient",
-          "label": "\u0e21\u0e35\u0e2a\u0e15\u0e34\u0e1b\u0e31\u0e0d\u0e0d\u0e32"
+          "label": "sentient"
         },
         {
           "id": "telepathic",
@@ -47722,7 +47722,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "predatory",
@@ -47765,7 +47765,7 @@
       "tags": [
         {
           "id": "artifact",
-          "label": "\u0e27\u0e31\u0e15\u0e16\u0e38"
+          "label": "artifact"
         },
         {
           "id": "hallucination",
@@ -47773,7 +47773,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "religious",
@@ -47910,7 +47910,7 @@
         },
         {
           "id": "hostile",
-          "label": "\u0e40\u0e1b\u0e47\u0e19\u0e1b\u0e23\u0e1b\u0e31\u0e01\u0e29\u0e4c"
+          "label": "hostile"
         },
         {
           "id": "sapient",
@@ -47961,7 +47961,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "location",
@@ -48060,7 +48060,7 @@
         },
         {
           "id": "hostile",
-          "label": "\u0e40\u0e1b\u0e47\u0e19\u0e1b\u0e23\u0e1b\u0e31\u0e01\u0e29\u0e4c"
+          "label": "hostile"
         },
         {
           "id": "indestructible",
@@ -48127,11 +48127,11 @@
         },
         {
           "id": "hostile",
-          "label": "\u0e40\u0e1b\u0e47\u0e19\u0e1b\u0e23\u0e1b\u0e31\u0e01\u0e29\u0e4c"
+          "label": "hostile"
         },
         {
           "id": "infohazard",
-          "label": "\u0e20\u0e31\u0e22\u0e08\u0e32\u0e01\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25"
+          "label": "infohazard"
         },
         {
           "id": "keter",
@@ -48314,7 +48314,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "keter",
@@ -48326,7 +48326,7 @@
         },
         {
           "id": "sentient",
-          "label": "\u0e21\u0e35\u0e2a\u0e15\u0e34\u0e1b\u0e31\u0e0d\u0e0d\u0e32"
+          "label": "sentient"
         },
         {
           "id": "teleportation",
@@ -48438,7 +48438,7 @@
         },
         {
           "id": "sentient",
-          "label": "\u0e21\u0e35\u0e2a\u0e15\u0e34\u0e1b\u0e31\u0e0d\u0e0d\u0e32"
+          "label": "sentient"
         },
         {
           "id": "visual",
@@ -48571,7 +48571,7 @@
         },
         {
           "id": "biological",
-          "label": "\u0e0a\u0e35\u0e27\u0e20\u0e32\u0e1e"
+          "label": "biological"
         },
         {
           "id": "cadaver",
@@ -48591,7 +48591,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "location",
@@ -48677,7 +48677,7 @@
         },
         {
           "id": "sentient",
-          "label": "\u0e21\u0e35\u0e2a\u0e15\u0e34\u0e1b\u0e31\u0e0d\u0e0d\u0e32"
+          "label": "sentient"
         },
         {
           "id": "spacetime",
@@ -48740,7 +48740,7 @@
         },
         {
           "id": "mechanical",
-          "label": "\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e08\u0e31\u0e01\u0e23"
+          "label": "mechanical"
         },
         {
           "id": "physics",
@@ -48787,7 +48787,7 @@
       "tags": [
         {
           "id": "artifact",
-          "label": "\u0e27\u0e31\u0e15\u0e16\u0e38"
+          "label": "artifact"
         },
         {
           "id": "artistic",
@@ -48799,11 +48799,11 @@
         },
         {
           "id": "hostile",
-          "label": "\u0e40\u0e1b\u0e47\u0e19\u0e1b\u0e23\u0e1b\u0e31\u0e01\u0e29\u0e4c"
+          "label": "hostile"
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "mind-affectingneurological",
@@ -48909,11 +48909,11 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "liquid",
-          "label": "\u0e02\u0e2d\u0e07\u0e40\u0e2b\u0e25\u0e27"
+          "label": "liquid"
         },
         {
           "id": "organic",
@@ -48933,7 +48933,7 @@
         },
         {
           "id": "sentient",
-          "label": "\u0e21\u0e35\u0e2a\u0e15\u0e34\u0e1b\u0e31\u0e0d\u0e0d\u0e32"
+          "label": "sentient"
         }
       ],
       "tagVersion": 3,
@@ -49062,7 +49062,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "scp-th",
@@ -49198,7 +49198,7 @@
         },
         {
           "id": "reality_altering",
-          "label": "\u0e1a\u0e34\u0e14\u0e40\u0e1a\u0e37\u0e2d\u0e19\u0e04\u0e27\u0e32\u0e21\u0e40\u0e1b\u0e47\u0e19\u0e08\u0e23\u0e34\u0e07"
+          "label": "reality-bending"
         },
         {
           "id": "religious",
@@ -49241,7 +49241,7 @@
         },
         {
           "id": "biological",
-          "label": "\u0e0a\u0e35\u0e27\u0e20\u0e32\u0e1e"
+          "label": "biological"
         },
         {
           "id": "euclid",
@@ -49257,7 +49257,7 @@
         },
         {
           "id": "humanoid",
-          "label": "\u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e21\u0e19\u0e38\u0e29\u0e22\u0e4c"
+          "label": "humanoid"
         },
         {
           "id": "parasitic",
@@ -49330,7 +49330,7 @@
         },
         {
           "id": "infohazard",
-          "label": "\u0e20\u0e31\u0e22\u0e08\u0e32\u0e01\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25"
+          "label": "infohazard"
         },
         {
           "id": "joke",

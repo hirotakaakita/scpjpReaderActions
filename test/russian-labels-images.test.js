@@ -4,7 +4,7 @@ const path = require('node:path');
 const fs = require('node:fs');
 const os = require('node:os');
 const { extractImageUrl } = require('../rufoundation-crawler');
-const { localizeTags, readDictionary, pendingTranslations } = require('../tag-dictionary');
+const { localizeTags, readDictionary } = require('../tag-dictionary');
 const { prepare } = require('../prepare-tag-dictionary');
 
 test('Russian attachment paths include their page, cross-page and absolute images survive', () => {
@@ -18,12 +18,11 @@ test('Russian attachment paths include their page, cross-page and absolute image
     'https://scpfoundation.net/local--files/scp-003/photo.jpg');
 });
 
-test('Russian tag labels are embedded in catalogs and missing translations remain trackable', () => {
+test('English source spelling survives on a Russian page', () => {
   const dictionary = readDictionary(path.join(__dirname, '../tag-dictionary.json'));
   const tags = localizeTags(['humanoid', 'mind-affecting'], 'ru', dictionary);
   assert.equal(tags.length, 2);
-  assert.ok(tags.every(tag => /[а-яА-ЯёЁ]/.test(tag.label)));
-  assert.ok(pendingTranslations(dictionary).some(entry => entry.missing.includes('ru')));
+  assert.deepEqual(tags.map(t=>t.label), ['humanoid', 'mind-affecting']);
 });
 
 test('dictionary preparation preserves native labels from retained and fresh Russian tags', t => {

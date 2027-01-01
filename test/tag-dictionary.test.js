@@ -1,6 +1,6 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { readDictionary, indexDictionary, updateDictionary, localizeTags, restoreTagLabels, pendingTranslations } = require('../tag-dictionary');
+const { readDictionary, indexDictionary, updateDictionary, localizeTags, restoreTagLabels } = require('../tag-dictionary');
 const path = require('node:path');
 
 function seed() { return readDictionary(path.join(__dirname, '../tag-dictionary.json')); }
@@ -10,16 +10,16 @@ test('localized labels keep the same ID and merge aliases', () => {
   assert.deepEqual(localizeTags(['humanoid', '人間型', '_cc', 'en', 'scp'], 'jp', dictionary),
     [{ id: 'humanoid', label: '人間型' }]);
   assert.deepEqual(localizeTags(['人型'], 'en', dictionary),
-    [{ id: 'humanoid', label: dictionary.tags.humanoid.labels.en }]);
+    [{ id: 'humanoid', label: '人型' }]);
   assert.equal(localizeTags(['humanoid'], 'zh-tr', dictionary)[0].label,
-    dictionary.tags.humanoid.labels['zh-Hant']);
+    'humanoid');
 });
 
-test('unknown tags get stable IDs and a missing translation report', () => {
+test('unknown tags get stable IDs without requiring translations', () => {
   const a = updateDictionary(seed(), ['new-tag-for-test', '未知テストタグ', 'jp', '_hidden']);
   const b = updateDictionary(seed(), ['未知テストタグ', 'new-tag-for-test']);
   assert.deepEqual(localizeTags(['未知テストタグ'], 'jp', a), localizeTags(['未知テストタグ'], 'jp', b));
-  assert.ok(pendingTranslations(a).some(entry => entry.id === 'new-tag-for-test'));
+  assert.deepEqual(a.tags['new-tag-for-test'].labels, {});
   assert.equal(a.tags.jp, undefined);
   const objectTags = localizeTags(['未知テストタグ', 'humanoid'], 'jp', a);
   updateDictionary(a, objectTags);

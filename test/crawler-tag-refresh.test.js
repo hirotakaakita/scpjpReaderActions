@@ -136,3 +136,12 @@ test('legacy empty tags at current version are fetched again to repair poisoned 
   assert.deepEqual(recovered.tags, ['humanoid']);
   assert.equal(recovered.tagFetchStatus, 'success');
 });
+
+test('failed tag refresh retains the exact Wiki spelling and stable ID', async t => {
+  const f = fixture(t);
+  const original = await f.crawl();
+  const tags = [{ id: 'humanoid', label: '人型' }];
+  f.setFailure(true);
+  const retained = await f.crawl({ ...original, tags, tagVersion: original.tagVersion - 1 });
+  assert.deepEqual(retained.tags, tags);
+});

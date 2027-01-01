@@ -20,13 +20,11 @@ test('review retry only includes collected pages',()=>{
  assert.deepEqual(result.pages.map(p=>p.url),[url]);
  assert.deepEqual(selectTargets({nodes:[n],identityReview:[{url}],hiddenRetiredPageUrls:[url]}).pages,[]);
 });
-test('localize fallback labels without changing a custom label or tag ID',()=>{
+test('preserve source labels without changing a custom label or tag ID',()=>{
  const dict=readDictionary(path.join(__dirname,'../tag-dictionary.json'));
  const tags=restoreTagLabels([{id:'animal',label:'animal'},{id:'animal',label:'編集済み'}],'jp',dict);
- assert.deepEqual(tags,[{id:'animal',label:'動物'},{id:'animal',label:'編集済み'}]);
- for(const [key,row] of Object.entries(require('../tag-localizations.json'))) {
-  for(const locale of locales) assert.ok(row[locale]?.trim(),key+'/'+locale);
- }
+ assert.deepEqual(tags,[{id:'animal',label:'animal'},{id:'animal',label:'編集済み'}]);
+ assert.equal(restoreTagLabels(['animal'],'jp',dict,undefined,{animal:'animal'})[0].label,'animal');
 });
 test('reviewed weekly themes cover all non-Japanese display locales',()=>{
  for(const locale of locales.filter(l=>l!=='ja')) for(const week of require('../features/schedule.json').weeks.slice(0,12)){
@@ -45,12 +43,12 @@ test('missing themes require five real matching articles',()=>{
  assert.equal(edition.title,'Almost human');
 });
 
-test('class translations preserve IDs even if two labels agree',()=>{
+test('class names retain their own spellings and IDs',()=>{
  const dict=readDictionary(path.join(__dirname,'../tag-dictionary.json'));
  const {localizeTags}=require('../tag-dictionary');
  const tags=localizeTags(['euclid','euclide'],'ko',dict);
  assert.deepEqual(tags.map(t=>t.id),['euclid','euclide']);
- assert.deepEqual(tags.map(t=>t.label),['유클리드','유클리드']);
+ assert.deepEqual(tags.map(t=>t.label),['euclid','euclide']);
 });
 
 test('localized weekly introductions cover every UI locale and preserve unedited copy',()=>{
