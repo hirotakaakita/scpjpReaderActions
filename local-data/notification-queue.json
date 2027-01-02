@@ -420,53 +420,8 @@
       "lastSentWindow": "2026-11-08"
     },
     "zh-tr": {
-      "items": [
-        {
-          "itemId": "scp-series-zh-348",
-          "titleJP": "[禁止訪問]"
-        },
-        {
-          "itemId": "scp-series-zh-370",
-          "titleJP": "[禁止訪問]"
-        },
-        {
-          "itemId": "scp-series-zh-746",
-          "titleJP": "[禁止訪問]"
-        },
-        {
-          "itemId": "scp-series-zh-834",
-          "titleJP": "[禁止訪問]"
-        },
-        {
-          "itemId": "scp-series-zh-963",
-          "titleJP": "[禁止訪問]"
-        },
-        {
-          "itemId": "scp-series-eo-416",
-          "titleJP": "SCP-EO-416 - 鬼魂"
-        },
-        {
-          "itemId": "scp-series-4585",
-          "titleJP": "就只是個漢堡"
-        },
-        {
-          "itemId": "scp-series-zh-513",
-          "titleJP": "《第II版誤傳部新進人員測驗》"
-        },
-        {
-          "itemId": "scp-series-9178",
-          "titleJP": "[ACCESS DENIED]"
-        },
-        {
-          "itemId": "scp-series-9426",
-          "titleJP": "[ACCESS DENIED]"
-        },
-        {
-          "itemId": "scp-series-9635",
-          "titleJP": "[ACCESS DENIED]"
-        }
-      ],
-      "lastSentWindow": "2026-11-08"
+      "items": [],
+      "lastSentWindow": "2027-01-02"
     },
     "ru": {
       "items": [],
