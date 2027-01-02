@@ -4900,6 +4900,60 @@
       "startedAt": "2027-01-02T11:30:57.955Z",
       "messageName": "projects/scpjp-reader/messages/6538803201152378250",
       "sentAt": "2027-01-02T11:31:00.945Z"
+    },
+    {
+      "id": "zh-tr/2027-01-02",
+      "lang": "zh-tr",
+      "window": "2027-01-02",
+      "items": [
+        {
+          "itemId": "scp-series-zh-348",
+          "titleJP": "[禁止訪問]"
+        },
+        {
+          "itemId": "scp-series-zh-370",
+          "titleJP": "[禁止訪問]"
+        },
+        {
+          "itemId": "scp-series-zh-746",
+          "titleJP": "[禁止訪問]"
+        },
+        {
+          "itemId": "scp-series-zh-834",
+          "titleJP": "[禁止訪問]"
+        },
+        {
+          "itemId": "scp-series-zh-963",
+          "titleJP": "[禁止訪問]"
+        },
+        {
+          "itemId": "scp-series-eo-416",
+          "titleJP": "SCP-EO-416 - 鬼魂"
+        },
+        {
+          "itemId": "scp-series-4585",
+          "titleJP": "就只是個漢堡"
+        },
+        {
+          "itemId": "scp-series-zh-513",
+          "titleJP": "《第II版誤傳部新進人員測驗》"
+        },
+        {
+          "itemId": "scp-series-9178",
+          "titleJP": "[ACCESS DENIED]"
+        },
+        {
+          "itemId": "scp-series-9426",
+          "titleJP": "[ACCESS DENIED]"
+        },
+        {
+          "itemId": "scp-series-9635",
+          "titleJP": "[ACCESS DENIED]"
+        }
+      ],
+      "attempts": 1,
+      "status": "sending",
+      "startedAt": "2027-01-02T11:30:57.955Z"
     }
   ]
 }
